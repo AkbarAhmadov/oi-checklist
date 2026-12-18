@@ -1,6 +1,6 @@
 import path from 'path';
 import dotenv from 'dotenv';
-import { spawnSync } from 'child_process';
+import { spawn, spawnSync, SpawnOptions } from 'child_process';
 import nodemailer from 'nodemailer';
 
 export const Olympiads = new Set([
@@ -64,22 +64,40 @@ export const GmailUsername = validateEnv('GMAIL_USER', false);
 export const GmailPassword = validateEnv('GMAIL_PASS', false);
 export const RootUrl = validateEnv('ROOT_URL');
 
-function validatePython() {
-  // check runtime
-  const check = spawnSync('python3', ['--version']);
-  if (check.error) {
-    throw new Error('`python3` not found. Please ensure `python3` is installed and available in PATH');
+// Command used to run the Python scraper scripts, e.g. ['python3'] or ['py', '-3'].
+// PYTHON_BIN in .env overrides the search; otherwise the first working Python 3 wins.
+// On Windows, `python3`/`python` may be Microsoft Store stubs, so the version output is checked too.
+function findPython(): string[] {
+  const configured = validateEnv('PYTHON_BIN', false);
+  const candidates = configured ? [configured.split(' ')]
+    : process.platform == 'win32' ? [['python3'], ['python'], ['py', '-3']] : [['python3'], ['python']];
+  for (const cmd of candidates) {
+    const check = spawnSync(cmd[0], [...cmd.slice(1), '--version'], { encoding: 'utf8' });
+    const version = `${check.stdout ?? ''}${check.stderr ?? ''}`.match(/Python (3\.\d+(?:\.\d+)?)/);
+    if (!check.error && check.status == 0 && version) {
+      console.log(`[ok] python runtime: ${cmd.join(' ')} (Python ${version[1]})`);
+      return cmd;
+    }
   }
-  const version = `v${check.stdout.toString().trim().split(' ')[1]}`;
-  console.log(`[ok] python3 runtime: ${version}`);
+  throw new Error(`Python 3 not found (tried: ${candidates.map(c => c.join(' ')).join(', ')}). ` +
+    'Install Python 3 and make sure it is on your PATH, or set PYTHON_BIN in your .env (e.g. PYTHON_BIN=py -3 on Windows)');
+}
+
+export const Python = findPython();
+
+export function spawnPython(args: string[], options?: SpawnOptions) {
+  return spawn(Python[0], [...Python.slice(1), ...args], options);
+}
+
+function validatePython() {
   // check deps
-  const verify = spawnSync('python3', [path.resolve(root, 'src/verify.py')], { encoding: 'utf8' });
+  const verify = spawnSync(Python[0], [...Python.slice(1), path.resolve(root, 'src/verify.py')], { encoding: 'utf8' });
   if (verify.error) {
     throw new Error('Failed to run verify.py. Does the file exist?');
   }
   if (verify.status != 0) {
     console.error(verify.stderr);
-    throw new Error('Python dependency check failed');
+    throw new Error(`Python dependency check failed. Install the packages for this interpreter with: ${Python.join(' ')} -m pip install bs4 requests cloudscraper`);
   }
   console.log(verify.stdout);
 }

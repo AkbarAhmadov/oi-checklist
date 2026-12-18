@@ -1,12 +1,11 @@
-import { spawn } from 'child_process';
-import { root } from '@config';
+import { root, spawnPython } from '@config';
 import path from 'path';
 import type { Prisma, UserProblemData, VirtualSubmission } from '@prisma/client';
 
 export const codechef = {
   async verify(session: string) {
     return new Promise<{ error?: string, username?: string }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/codechef/verify.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
@@ -23,7 +22,7 @@ export const codechef = {
 
   async fetchProblemScores(cookie: string, username: string, problems: Prisma.ProblemGetPayload<{ include: { problemLinks: true } }>[]) {
     return new Promise<{ error?: string, scores?: UserProblemData[] }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/codechef/fetchProblemScores.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
@@ -54,7 +53,7 @@ export const codechef = {
     }
   }>) {
     return new Promise<{ error?: string, submissions?: VirtualSubmission[] }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/codechef/fetchContestScores.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );

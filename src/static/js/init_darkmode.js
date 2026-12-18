@@ -563,6 +563,42 @@ body.dark-mode .md-line pre {
   background-color: ${vcStart};
 }
 
+.dark-mode .custom-problem-item {
+  background-color: ${vcDarker};
+  border-color: #444;
+}
+
+.dark-mode .custom-problem-meta,
+.dark-mode .custom-duration-unit,
+.dark-mode .custom-problem-empty,
+.dark-mode .custom-search-hint,
+.dark-mode .live-scores-total {
+  color: #aaa;
+}
+
+.dark-mode .custom-search-results {
+  background-color: ${vcInput};
+  border-color: #444;
+}
+
+.dark-mode .custom-search-result {
+  color: #f0f0f0;
+  border-bottom-color: #333;
+}
+
+.dark-mode .custom-search-result:hover,
+.dark-mode .custom-search-result:focus {
+  background-color: #2f3b4a;
+}
+
+.dark-mode .custom-search-result .result-meta {
+  color: #aaa;
+}
+
+.dark-mode .live-scores h3 {
+  color: #f0f0f0;
+}
+
 .dark-mode .stat-card,
 .dark-mode .vc-history-item {
   background-color: ${vcDarker};

@@ -25,7 +25,8 @@ export async function summary(app: FastifyInstance) {
       include: {
         activeVirtualContest: {
           include: {
-            contest: true
+            contest: true,
+            submissions: { orderBy: { time: 'asc' } }
           }
         },
         virtualContests: {
@@ -35,7 +36,24 @@ export async function summary(app: FastifyInstance) {
       }
     });
 
-    const contests = await db.contest.findMany({ include: { problems: true } });
+    // official contests, plus the user's own custom contests (with the problem details the
+    // frontend can't infer from the contest's source/year for those)
+    const contests: Contest[] = [
+      ...await db.contest.findMany({ where: { ownerId: null }, include: { problems: true } }),
+      ...await db.contest.findMany({
+        where: { ownerId: session.userId },
+        include: {
+          problems: {
+            orderBy: { problemIndex: 'asc' },
+            include: {
+              problem: {
+                select: { id: true, name: true, source: true, year: true, number: true, extra: true, problemLinks: { select: { platform: true, url: true } } }
+              }
+            }
+          }
+        }
+      })
+    ];
 
     interface Virtual {
       activeContest?: ActiveVirtualContest;

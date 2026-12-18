@@ -35,7 +35,8 @@ export async function stats(app: FastifyInstance) {
       throw createError.NotFound('Contest not found; have you attempted it / does it exist?');
     }
     // rank per problem = #people that did better than us + 1
-    const scores = contest.contest.scores.problemScores as Record<string, number[]>;
+    // (custom contests have no official results at all)
+    const scores = contest.contest.scores?.problemScores as Record<string, number[]> | undefined;
     if (!scores) {
       return {};
     }

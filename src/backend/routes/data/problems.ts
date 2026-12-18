@@ -9,20 +9,25 @@ export async function problems(app: FastifyInstance) {
   const schema = {
     body: {
       type: 'object',
-      required: ['sources'],
       properties: {
         sources: {
           type: 'array',
           items: { type: 'string' }
         },
+        all: { type: 'boolean' }, // every olympiad; used by the custom contest problem search
         token: { type: 'string' },
         username: { type: 'string' },
         allLinks: { type: 'boolean' } // legacy, every response now includes all links
-      }
+      },
+      anyOf: [
+        { required: ['sources'] },
+        { required: ['all'] }
+      ]
     }
   };
-  app.post<{ Body: { sources: string[]; token?: string; username?: string; allLinks?: boolean; } }>('/problems', { schema }, async (req) => {
-    const { sources, token, username } = req.body;
+  app.post<{ Body: { sources?: string[]; all?: boolean; token?: string; username?: string; allLinks?: boolean; } }>('/problems', { schema }, async (req) => {
+    const { all, token, username } = req.body;
+    const sources = all ? Array.from(Olympiads) : req.body.sources ?? [];
     const invalid = sources.find(i => !Olympiads.has(i));
     if (invalid) {
       throw createError.BadRequest(`Invalid olympiad: ${invalid}`);

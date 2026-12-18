@@ -31,8 +31,13 @@ export async function submit(app: FastifyInstance) {
       where: { userId },
       include: {
         contest: {
-          include: { problems: true }
-        }
+          include: {
+            problems: {
+              include: { problem: { include: { userProblemsData: { where: { userId } } } } }
+            }
+          }
+        },
+        submissions: { orderBy: { time: 'asc' } }
       }
     });
     if (!activeContest) {
@@ -60,7 +65,39 @@ export async function submit(app: FastifyInstance) {
       perProblemScores: scores
     };
     // move the contest
-    await db.userVirtualContest.create({ data });
+    const contest = await db.userVirtualContest.create({ data });
+    // scores entered while the contest was running were stored as submissions; where the final
+    // score differs from the last live entry, record the correction at the end time
+    const lastLive: Record<number, number> = {};
+    for (const s of activeContest.submissions) {
+      lastLive[s.contestProblemId] = s.score;
+    }
+    for (const p of activeContest.contest.problems) {
+      const final = scores[p.problemIndex];
+      if (final != (lastLive[p.id] ?? 0)) {
+        await db.virtualSubmission.create({
+          data: { activeVirtualContestUserId: userId, contestProblemId: p.id, time: activeContest.endedAt, score: final, subtaskScores: [final] }
+        });
+      }
+    }
+    await db.virtualSubmission.updateMany({
+      where: { activeVirtualContestUserId: userId },
+      data: { virtualContestId: contest.id, activeVirtualContestUserId: null }
+    });
+    // custom contests update the main checklist here, keeping the higher of the existing and contest score
+    // (official manual contests are updated by the frontend with the entered scores, as before)
+    if (activeContest.contest.ownerId != null) {
+      for (const p of activeContest.contest.problems) {
+        const existing = p.problem.userProblemsData[0];
+        const best = Math.max(existing?.score ?? 0, scores[p.problemIndex]);
+        const status = best == 100 ? 2 : best > 0 ? 1 : existing?.status ?? 0;
+        await db.userProblemData.upsert({
+          where: { userId_problemId: { userId, problemId: p.problemId } },
+          create: { userId, problemId: p.problemId, score: best, status },
+          update: { score: best, status }
+        });
+      }
+    }
     await db.activeVirtualContest.delete({ where: { userId } });
     return { success: true };
   });

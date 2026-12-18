@@ -8,21 +8,25 @@ function convertData(newData) {
     if (!contestsDict[source]) contestsDict[source] = {};
     if (!contestsDict[source][year]) contestsDict[source][year] = [];
     const c = {
+      id: contest.id,
       name: contest.name,
       stage: contest.stage || null,
       source,
       year,
+      custom: contest.source === 'custom',
       duration_minutes: contest.duration ?? null,
       location: contest.location ?? '',
       website: contest.website ?? '',
       link: contest.link ?? '',
       date: contest.date ?? '',
       notes: contest.note ?? '',
+      // custom contests carry each problem's own details, since their problems come from any olympiad
       problems: (contest.problems || []).map((p) => ({
-        source,
-        year: contest.year,
+        source: p.problem?.source ? p.problem.source.toUpperCase() : source,
+        year: p.problem?.year ?? contest.year,
         problemId: p.problemId,
         index: p.problemIndex + 1,
+        ...(p.problem?.number != null ? { number: p.problem.number } : {}),
         ...(p.extra ? { extra: p.extra } : {}),
       })),
     };
@@ -35,6 +39,8 @@ function convertData(newData) {
       id: ac.contestId,
       contest_name: ac.contest.name ?? '',
       contest_stage: ac.contest.stage ?? '',
+      contest_year: ac.contest.year ?? null,
+      custom: ac.contest.source === 'custom',
       start_time: ac.startedAt ?? null,
       end_time: ac.endedAt ?? null,
       autosynced: ac.autosynced ?? false,
@@ -46,6 +52,7 @@ function convertData(newData) {
     };
   }
   const recent = (newData.recent || []).map((v) => ({
+    contest_id: v.contestId,
     contest_name: v.contest?.name ?? v.name ?? '',
     contest_stage: v.contest?.stage ?? v.stage ?? '',
     contest_source: v.contest?.source ?? v.source ?? '',
@@ -143,14 +150,28 @@ document.addEventListener('DOMContentLoaded', async () => {
     document.getElementById('past-vc-loading').style.display = 'none';
     return;
   }
-  const data = convertData(await response.json());
+  const summary = await response.json();
+  const data = convertData(summary);
   let contestData = data.contests;
+  // problem data is needed for every olympiad that has contests, plus the olympiads that the
+  // user's custom contests borrow problems from ('custom' itself is not an olympiad)
+  const problemSources = new Set(
+    Object.keys(contestData)
+      .filter((i) => i !== 'CUSTOM')
+      .map((i) => i.toLowerCase()),
+  );
+  for (const contest of summary.contests || []) {
+    if (contest.source !== 'custom') continue;
+    for (const p of contest.problems || []) {
+      if (p.problem?.source) problemSources.add(p.problem.source);
+    }
+  }
   const problemsResponse = await fetch(`${apiUrl}/data/problems`, {
     method: 'POST',
     credentials: 'include',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      sources: Object.keys(contestData).map((i) => i.toLowerCase()),
+      sources: [...problemSources],
       token: sessionToken,
       allLinks: true,
     }),
@@ -169,9 +190,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     for (let [year, data2] of Object.entries(years)) {
       for (let contest of data2) {
         for (let problem2 of contest.problems) {
-          problem2.number = flatData.find(
+          problem2.number ??= flatData.find(
             (i) => i.id == problem2.problemId,
-          ).number;
+          )?.number;
         }
       }
     }
@@ -377,11 +398,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     const scoreTbody = document.getElementById('score-problems-tbody');
     scoreTbody.innerHTML = '';
     const problemData = [];
-    if (contestProblems.length > 0 && problemsData) {
+    if (currentActiveContest.custom) {
+      problemData.push(...customProblemData());
+    } else if (contestProblems.length > 0 && problemsData) {
       contestProblems.forEach((prob, index) => {
         const olympiadProblems = problemsData[prob.source];
         if (olympiadProblems && olympiadProblems[prob.year]) {
           const problem2 = olympiadProblems[prob.year].find((p) => {
+            if (prob.problemId != null && p.id === prob.problemId) return true;
             const basicMatch = p.year === prob.year && p.number === prob.number;
             if (
               prob.source.toLowerCase().includes('usaco') &&
@@ -477,6 +501,14 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
       }
     }
+    if (!isReadOnly && currentActiveContest.custom) {
+      // start from the scores recorded while the contest was running
+      const latest = latestLiveScores(problemData.length);
+      problemData.forEach((problem2, i) => {
+        problem2.score = latest[i] ?? 0;
+        problem2.status = statusForScore(problem2.score);
+      });
+    }
     const row = document.createElement('tr');
     problemData.forEach((problem2, index) => {
       const cell = document.createElement('td');
@@ -522,6 +554,132 @@ document.addEventListener('DOMContentLoaded', async () => {
     scoreTbody.appendChild(row);
     activeContest.style.display = 'none';
     scoreEntry.style.display = 'block';
+  }
+  // ---- custom contests: problems come with their own details from the summary ----
+  function statusForScore(score) {
+    return score == 100 ? 2 : score > 0 ? 1 : 0;
+  }
+  function customProblemData() {
+    return (currentActiveContest.problems || [])
+      .slice()
+      .sort((a, b) => a.problemIndex - b.problemIndex)
+      .map((cp, i) => {
+        const p = cp.problem || {};
+        const links = Object.fromEntries(
+          (p.problemLinks || []).map((l) => [l.platform, l.url]),
+        );
+        return {
+          id: cp.problemId,
+          contestProblemId: cp.id,
+          name: p.name || `Problem ${i + 1}`,
+          link: chooseUrlFromLinksDict(links) || '#',
+          source: (p.source || 'custom').toUpperCase(),
+          year: p.year || currentActiveContest.contest_year,
+          score: 0,
+          status: 0,
+          index: cp.problemIndex + 1,
+        };
+      });
+  }
+  // latest manually recorded score per problem index (from the stored live submissions)
+  let liveScores = [];
+  function latestLiveScores(n) {
+    const latest = Array(n).fill(null);
+    const byIndex = {};
+    (currentActiveContest.problems || []).forEach((cp) => {
+      byIndex[cp.id] = cp.problemIndex;
+    });
+    const subs = (currentActiveContest.ojuz_data || [])
+      .slice()
+      .sort((a, b) => new Date(a.time) - new Date(b.time));
+    for (const s of subs) {
+      const idx = byIndex[s.contestProblemId];
+      if (idx != null && idx < n) latest[idx] = s.score;
+    }
+    liveScores.forEach((score, i) => {
+      if (score != null && i < n) latest[i] = score;
+    });
+    return latest;
+  }
+  const liveSaveTimers = {};
+  function scheduleLiveSave(cell, index) {
+    clearTimeout(liveSaveTimers[index]);
+    liveSaveTimers[index] = setTimeout(() => saveLiveScore(cell, index), 400);
+  }
+  async function saveLiveScore(cell, index) {
+    const status = parseInt(cell.dataset.status) || 0;
+    let score = parseFloat(cell.dataset.score) || 0;
+    // the status popup settles these on close; mirror it so a quick status click is recorded correctly
+    if (status === 2) score = 100;
+    else if (status === 0) score = 0;
+    score = Math.max(0, Math.min(100, score));
+    if (liveScores[index] === score) return;
+    liveScores[index] = score;
+    updateLiveTotal();
+    try {
+      const res = await fetch(`${apiUrl}/user/virtual/score`, {
+        method: 'POST',
+        credentials: 'include',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: sessionToken, problemIndex: index, score }),
+      });
+      if (!res.ok) {
+        const error = await res.json();
+        showMessage(`Failed to save score: ${error.error}`);
+      }
+    } catch (error) {
+      showMessage(`Failed to save score: ${error.message}`);
+    }
+  }
+  function updateLiveTotal() {
+    const total = liveScores.reduce((a, b) => a + (b || 0), 0);
+    document.getElementById('live-scores-total').textContent =
+      `Total: ${total}/${liveScores.length * 100}`;
+  }
+  function renderLiveScores() {
+    const container = document.getElementById('live-scores');
+    const tbody = document.getElementById('live-scores-tbody');
+    if (!currentActiveContest?.custom || currentActiveContest.autosynced) {
+      container.style.display = 'none';
+      return;
+    }
+    const problems = customProblemData();
+    const latest = latestLiveScores(problems.length);
+    liveScores = latest.map((score) => score ?? 0);
+    tbody.innerHTML = '';
+    const row = document.createElement('tr');
+    problems.forEach((problem2, i) => {
+      const score = liveScores[i];
+      const status = statusForScore(score);
+      const cell = document.createElement('td');
+      cell.className = `problem-cell ${getStatusColor(status)}`;
+      cell.dataset.id = String(problem2.id);
+      cell.dataset.status = String(status);
+      cell.dataset.problemId = problem2.name;
+      cell.dataset.source = problem2.source;
+      cell.dataset.year = problem2.year;
+      cell.dataset.score = String(score);
+      const cellContent = document.createElement('div');
+      cellContent.className = 'problem-cell-content';
+      const link = document.createElement('a');
+      link.href = problem2.link;
+      link.target = '_blank';
+      link.textContent = problem2.name;
+      cellContent.appendChild(link);
+      cell.appendChild(cellContent);
+      cell.addEventListener('click', (e) =>
+        handleCellClick(cell, problem2.name, problem2.source, problem2.year, e),
+      );
+      // the shared status popup writes into data-score / data-status; persist those changes
+      new MutationObserver(() => scheduleLiveSave(cell, i)).observe(cell, {
+        attributes: true,
+        attributeFilter: ['data-score', 'data-status'],
+      });
+      row.appendChild(cell);
+    });
+    tbody.appendChild(row);
+    updateLiveTotal();
+    container.style.display = 'block';
   }
   function showForm() {
     localStorage.setItem('contest_ongoing', 'false');
@@ -605,6 +763,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       );
       const remainingMinutes = Math.floor(remainingSeconds / 60);
       startTimerWithSeconds(remainingSeconds, cappedElapsedSeconds);
+      renderLiveScores();
     }
   }
   if (!currentActiveContest) {
@@ -615,6 +774,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const usacoDivisions = [];
     const otherOlympiads = [];
     Object.keys(contestData).forEach((source) => {
+      if (source === 'CUSTOM') return;
       if (
         ['USACOSILVER', 'USACOBRONZE', 'USACOPLATINUM', 'USACOGOLD'].includes(
           source,
@@ -671,13 +831,22 @@ document.addEventListener('DOMContentLoaded', async () => {
         month: 'short',
         day: 'numeric',
       });
+      const isCustom = contest.contest_source === 'custom';
+      const title = isCustom
+        ? contest.contest_name
+        : `${formatContestSourceDisplay(contest.contest_source)} ${contest.contest_year}${contest.contest_stage ? ` ${contest.contest_stage}` : ''}`;
       item.innerHTML = `
-              <div class="past-vc-title">${formatContestSourceDisplay(contest.contest_source)} ${contest.contest_year}${contest.contest_stage ? ` ${contest.contest_stage}` : ''}</div>
+              <div class="past-vc-title"></div>
               <div class="past-vc-score">${contest.score}/${numProblems * 100}</div>
               <div class="past-vc-date">${formattedDate}</div>
           `;
+      item.querySelector('.past-vc-title').textContent = title;
       item.addEventListener('click', (e) => {
         if (e.target.tagName === 'A' || e.target.closest('a')) {
+          return;
+        }
+        if (isCustom) {
+          window.location.href = `virtual-contest-detail?id=${contest.contest_id}`;
           return;
         }
         const slug = (contest.contest_name + (contest.contest_stage || ''))
@@ -1437,6 +1606,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (activeContestElement.style.display !== 'none' && currentActiveContest) {
       if (currentActiveContest.link) {
         window.open(currentActiveContest.link, '_blank');
+      } else if (currentActiveContest.custom) {
+        showLinks(customProblemData());
       } else {
         let links = [];
         for (let prob of currentActiveContest.problems) {
@@ -1634,8 +1805,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         totalScore += score;
       }
       try {
-        for (let i = 0; i < problemCells.length; i++) {
-          const cell = problemCells[i];
+        // custom contests are merged into the checklist by the server (keeping the higher score)
+        const cellsToSync = currentActiveContest.custom ? [] : problemCells;
+        for (let i = 0; i < cellsToSync.length; i++) {
+          const cell = cellsToSync[i];
           const id = parseInt(cell.dataset.id);
           const problemName = cell.dataset.problemId;
           const score = parseFloat(cell.dataset.score) || 0;
@@ -1673,6 +1846,258 @@ document.addEventListener('DOMContentLoaded', async () => {
         showMessage('Failed to submit scores: ' + error.message);
       }
     });
+  // ---- custom contest builder ----
+  (function setupCustomBuilder() {
+    const officialPanel = document.getElementById('official-contest-panel');
+    const customPanel = document.getElementById('custom-contest-panel');
+    const modeButtons = document.querySelectorAll('.vc-mode-switch .tab');
+    const nameInput = document.getElementById('custom-name');
+    const hoursInput = document.getElementById('custom-hours');
+    const minutesInput = document.getElementById('custom-minutes');
+    const list = document.getElementById('custom-problem-list');
+    const emptyNote = document.getElementById('custom-problem-empty');
+    const addBtn = document.getElementById('custom-add-problem');
+    const search = document.getElementById('custom-search');
+    const searchInput = document.getElementById('custom-search-input');
+    const results = document.getElementById('custom-search-results');
+    const startCustomBtn = document.getElementById('start-custom-btn');
+    if (!customPanel || !officialPanel) return;
+    const picked = [];
+    let allProblems = null;
+    let loadingProblems = null;
+    modeButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.mode;
+        modeButtons.forEach((b) => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-selected', String(b === btn));
+        });
+        officialPanel.style.display = mode === 'official' ? 'block' : 'none';
+        customPanel.style.display = mode === 'custom' ? 'block' : 'none';
+        if (mode !== 'custom') closeSearch();
+      });
+    });
+    function normalize(s) {
+      return String(s)
+        .normalize('NFKD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
+    }
+    function metaLabel(p) {
+      return `${formatContestSourceDisplay(p.source)} ${p.year}${p.extra ? ` · ${p.extra}` : ''}${p.number != null ? ` · #${p.number}` : ''}`;
+    }
+    function loadAllProblems() {
+      if (allProblems) return Promise.resolve(allProblems);
+      loadingProblems ??= (async () => {
+        const res = await fetch(`${apiUrl}/data/problems`, {
+          method: 'POST',
+          credentials: 'include',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ token: sessionToken, all: true }),
+        });
+        if (!res.ok) throw new Error('Failed to load the problem list');
+        const data2 = await res.json();
+        const flat = [];
+        for (const [source, years] of Object.entries(data2)) {
+          for (const problems of Object.values(years)) {
+            for (const p of problems) {
+              const entry = {
+                id: p.id,
+                name: p.name,
+                source,
+                year: p.year,
+                number: p.number,
+                extra: p.extra || '',
+              };
+              entry.meta = metaLabel(entry);
+              entry.haystack = normalize(
+                `${p.name} ${entry.meta} ${getFullOlympiadName(source)}`,
+              );
+              flat.push(entry);
+            }
+          }
+        }
+        allProblems = flat;
+        return flat;
+      })();
+      return loadingProblems;
+    }
+    function duration() {
+      const h = parseInt(hoursInput.value, 10) || 0;
+      const m = parseInt(minutesInput.value, 10) || 0;
+      return h * 60 + m;
+    }
+    function validate() {
+      startCustomBtn.disabled = !(
+        nameInput.value.trim().length > 0 &&
+        duration() > 0 &&
+        picked.length > 0
+      );
+    }
+    [nameInput, hoursInput, minutesInput].forEach((el) =>
+      el.addEventListener('input', validate),
+    );
+    function renderPicked() {
+      list.innerHTML = '';
+      picked.forEach((p, i) => {
+        const li = document.createElement('li');
+        li.className = 'custom-problem-item';
+        const index = document.createElement('span');
+        index.className = 'custom-problem-index';
+        index.textContent = `${i + 1}.`;
+        const name = document.createElement('span');
+        name.className = 'custom-problem-name';
+        name.textContent = p.name;
+        const meta = document.createElement('span');
+        meta.className = 'custom-problem-meta';
+        meta.textContent = p.meta;
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'custom-problem-remove';
+        remove.setAttribute('aria-label', `Remove ${p.name}`);
+        remove.textContent = '×';
+        remove.addEventListener('click', () => {
+          picked.splice(i, 1);
+          renderPicked();
+        });
+        li.append(index, name, meta, remove);
+        list.appendChild(li);
+      });
+      emptyNote.style.display = picked.length ? 'none' : 'block';
+      validate();
+    }
+    function closeSearch() {
+      search.style.display = 'none';
+      results.innerHTML = '';
+    }
+    function hint(text) {
+      results.innerHTML = '';
+      const div = document.createElement('div');
+      div.className = 'custom-search-hint';
+      div.textContent = text;
+      results.appendChild(div);
+    }
+    addBtn.addEventListener('click', async () => {
+      search.style.display = 'block';
+      searchInput.value = '';
+      searchInput.focus();
+      hint('Loading problems…');
+      try {
+        await loadAllProblems();
+        hint('Start typing to search.');
+      } catch (error) {
+        hint(error.message);
+      }
+    });
+    let searchTimer = null;
+    searchInput.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(runSearch, 120);
+    });
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeSearch();
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        results.querySelector('.custom-search-result:not(.added)')?.click();
+      }
+    });
+    function runSearch() {
+      if (!allProblems) return;
+      const raw = normalize(searchInput.value.trim());
+      if (!raw) {
+        hint('Start typing to search.');
+        return;
+      }
+      const tokens = raw.split(/\s+/);
+      const matches = allProblems.filter((p) =>
+        tokens.every((t) => p.haystack.includes(t)),
+      );
+      matches.sort((a, b) => {
+        const an = normalize(a.name).startsWith(raw) ? 0 : 1;
+        const bn = normalize(b.name).startsWith(raw) ? 0 : 1;
+        return (
+          an - bn ||
+          b.year - a.year ||
+          a.source.localeCompare(b.source) ||
+          (a.number ?? 0) - (b.number ?? 0)
+        );
+      });
+      results.innerHTML = '';
+      if (!matches.length) {
+        hint('No problems found.');
+        return;
+      }
+      const shown = matches.slice(0, 40);
+      for (const p of shown) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'custom-search-result';
+        btn.setAttribute('role', 'option');
+        const already = picked.some((x) => x.id === p.id);
+        if (already) btn.classList.add('added');
+        const name = document.createElement('span');
+        name.className = 'result-name';
+        name.textContent = p.name;
+        const meta = document.createElement('span');
+        meta.className = 'result-meta';
+        meta.textContent = already ? `${p.meta} · added` : p.meta;
+        btn.append(name, meta);
+        btn.addEventListener('click', () => {
+          if (already) return;
+          picked.push(p);
+          renderPicked();
+          closeSearch();
+        });
+        results.appendChild(btn);
+      }
+      if (matches.length > shown.length) {
+        const more = document.createElement('div');
+        more.className = 'custom-search-hint';
+        more.textContent = `${matches.length - shown.length} more… keep typing to narrow down.`;
+        results.appendChild(more);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (
+        search.style.display !== 'none' &&
+        !search.contains(e.target) &&
+        !addBtn.contains(e.target)
+      ) {
+        closeSearch();
+      }
+    });
+    startCustomBtn.addEventListener('click', async () => {
+      startCustomBtn.disabled = true;
+      try {
+        const res = await fetch(`${apiUrl}/user/virtual/custom`, {
+          method: 'POST',
+          credentials: 'include',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            token: sessionToken,
+            name: nameInput.value.trim(),
+            duration: duration(),
+            problemIds: picked.map((p) => p.id),
+          }),
+        });
+        if (!res.ok) {
+          const error = await res.json();
+          showMessage(
+            'Failed to start contest: ' + (error.message ?? error.error),
+          );
+          validate();
+          return;
+        }
+        localStorage.setItem('contest_ongoing', 'true');
+        localStorage.removeItem('is_synced');
+        localStorage.removeItem('ojuz_username');
+        window.location.reload();
+      } catch (error) {
+        showMessage('Failed to start contest: ' + error.message);
+        validate();
+      }
+    });
+  })();
   function startTimerWithSeconds(remainingSeconds, alreadyElapsedSeconds = 0) {
     const timerStartTime = Date.now();
     const initialTimeRemaining = remainingSeconds;

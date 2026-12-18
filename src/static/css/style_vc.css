@@ -297,6 +297,180 @@ body.dark-mode .segment.active {
     background-color: #218838;
 }
 
+/* Custom contest builder */
+.vc-mode-switch {
+    margin-bottom: 1.5rem;
+}
+
+.custom-duration {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.custom-duration .vc-input {
+    width: 6rem;
+    text-align: center;
+}
+
+.custom-duration-unit {
+    color: #666;
+    margin-right: 0.75rem;
+}
+
+.custom-problem-list {
+    list-style: none;
+    margin: 0 0 0.75rem;
+    padding: 0;
+}
+
+.custom-problem-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #ddd;
+    background-color: #f8f9fa;
+    margin-bottom: 0.4rem;
+}
+
+.custom-problem-index {
+    font-weight: bold;
+    color: #007bff;
+    min-width: 1.5rem;
+}
+
+.custom-problem-name {
+    font-weight: 600;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.custom-problem-meta {
+    color: #666;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.custom-problem-remove {
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 0.25rem;
+}
+
+.custom-problem-remove:hover {
+    color: #dc3545;
+}
+
+.custom-problem-empty {
+    color: #888;
+    font-style: italic;
+    margin-bottom: 0.75rem;
+}
+
+.add-problem-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.custom-search {
+    position: relative;
+    margin-top: 0.75rem;
+}
+
+.custom-search-results {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    z-index: 20;
+    max-height: 320px;
+    overflow-y: auto;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-top: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.custom-search-results:empty {
+    display: none;
+}
+
+.custom-search-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: none;
+    border-bottom: 1px solid #eee;
+    background: none;
+    color: #333;
+    font-size: 0.95rem;
+    text-align: left;
+    cursor: pointer;
+}
+
+.custom-search-result:hover,
+.custom-search-result:focus {
+    background-color: #e9f2ff;
+    outline: none;
+}
+
+.custom-search-result.added {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.custom-search-result .result-name {
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.custom-search-result .result-meta {
+    color: #666;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.custom-search-hint {
+    padding: 0.6rem 0.75rem;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Live score entry during a contest */
+.live-scores {
+    margin: 1.5rem 0;
+}
+
+.live-scores h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.live-scores .score-subtitle {
+    margin-bottom: 0.75rem;
+}
+
+.live-scores-total {
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: #555;
+    text-align: right;
+}
+
 /* Active Contest */
 .active-contest {
     border: 2px solid #28a745;

@@ -66,6 +66,49 @@
       <div class="vc-form">
         <h2>Start Virtual Contest</h2>
 
+        <div class="tab-switcher vc-mode-switch" role="tablist" aria-label="Contest type">
+          <button type="button" class="tab active" id="mode-official" role="tab" aria-selected="true" data-mode="official">Official contest</button>
+          <button type="button" class="tab" id="mode-custom" role="tab" aria-selected="false" data-mode="custom">Custom contest</button>
+        </div>
+
+        <div id="custom-contest-panel" class="custom-contest-panel" style="display: none">
+          <div class="form-row">
+            <label for="custom-name">Contest name</label>
+            <input type="text" id="custom-name" class="vc-input" maxlength="80" placeholder="e.g. Weekend practice #1" autocomplete="off" />
+          </div>
+
+          <div class="form-row">
+            <label for="custom-hours">Duration</label>
+            <div class="custom-duration">
+              <input type="number" id="custom-hours" class="vc-input" min="0" max="168" step="1" value="5" aria-label="Hours" />
+              <span class="custom-duration-unit">h</span>
+              <input type="number" id="custom-minutes" class="vc-input" min="0" max="59" step="1" value="0" aria-label="Minutes" />
+              <span class="custom-duration-unit">min</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Problems</label>
+            <ol id="custom-problem-list" class="custom-problem-list"></ol>
+            <div class="custom-problem-empty" id="custom-problem-empty">No problems added yet.</div>
+            <button type="button" id="custom-add-problem" class="vc-button add-problem-btn">+ Add problem</button>
+            <div class="custom-search" id="custom-search" style="display: none">
+              <input type="text" id="custom-search-input" class="vc-input" placeholder="Type a problem name, e.g. Dango, or an olympiad and year, e.g. IZhO 2018" autocomplete="off" />
+              <div class="custom-search-results" id="custom-search-results" role="listbox"></div>
+            </div>
+          </div>
+
+          <div class="form-note">
+            Scores are entered by you: click a problem while the contest runs to record your current score, and
+            confirm the final scores at the end. The checklist keeps the higher of your existing and contest score.
+          </div>
+
+          <button id="start-custom-btn" class="vc-button start-btn" disabled>
+            Start Custom Contest
+          </button>
+        </div>
+
+        <div id="official-contest-panel">
         <div class="form-row">
           <label for="olympiad-select">Olympiad</label>
           <select id="olympiad-select" class="vc-select">
@@ -134,6 +177,7 @@
         <button id="start-contest-btn" class="vc-button start-btn" disabled>
           Start Virtual Contest
         </button>
+        </div>
       </div>
 
       <div class="active-contest" id="active-contest" style="display: none">
@@ -155,6 +199,18 @@
             <div class="progress-fill" id="progress-fill"></div>
           </div>
           <div class="progress-text" id="progress-text"></div>
+        </div>
+        <div class="live-scores" id="live-scores" style="display: none">
+          <h3>Your Scores</h3>
+          <div class="score-subtitle">
+            Click a problem to record your current score. You can change it anytime until the contest ends.
+          </div>
+          <div class="score-problems-table">
+            <table class="problem-table">
+              <tbody id="live-scores-tbody"></tbody>
+            </table>
+          </div>
+          <div class="live-scores-total" id="live-scores-total"></div>
         </div>
         <div class="contest-actions">
           <a href="#" class="vc-button open-btn" id="open-contest-btn">Open Contest</a>

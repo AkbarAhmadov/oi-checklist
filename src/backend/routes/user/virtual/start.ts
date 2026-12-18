@@ -30,6 +30,9 @@ export async function start(app: FastifyInstance) {
     if (!contest) {
       throw createError.NotFound('Contest not found');
     }
+    if (contest.ownerId != null && contest.ownerId != session.userId) {
+      throw createError.Forbidden(`You can't start someone else's custom contest`);
+    }
     if (await db.userVirtualContest.findUnique({ where: { userId_contestId: { userId: session.userId, contestId: contest.id } } })) {
       throw createError.BadRequest(`You've already completed this virtual contest`);
     }

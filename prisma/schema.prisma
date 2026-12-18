@@ -23,6 +23,7 @@ model User {
   resetPasswordToken ResetPasswordToken?
   following Follow[] @relation("UserFollows")
   followers Follow[] @relation("UserFollowedBy")
+  customContests Contest[]
 }
 
 model PendingEmail {
@@ -126,6 +127,8 @@ model Contest {
   note String?
   userContext String?
   contextData Json?
+  ownerId Int? // set for user-created (custom) contests, null for official ones
+  owner User? @relation(fields: [ownerId], references: [id], onDelete: Cascade)
   scores ContestScores?
   problems ContestProblem[]
   userVirtualContests UserVirtualContest[]

@@ -34,7 +34,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (vcResponse.ok) {
       const vcData = await vcResponse.json();
       contestData = vcData.contests;
-      const contestSources = [...new Set(contestData.map((i) => i.source))];
+      // 'custom' is not an olympiad; custom contests carry their own problem details instead
+      const contestSources = [
+        ...new Set(
+          contestData.map((i) => i.source).filter((i) => i !== 'custom'),
+        ),
+      ];
       const problemsResponse = await fetch(`${apiUrl}/data/problems`, {
         method: 'POST',
         credentials: 'include',
@@ -220,20 +225,27 @@ function createContestItem(contest, contestData, problemsData, contestScores) {
   if (problemScores.length > 0) {
     const maxScore2 = Math.max(...problemScores);
     const maxIndex = problemScores.indexOf(maxScore2);
-    let id = contest.contest.problems.find(
+    const contestProblem = contest.contest.problems.find(
       (i) => i.problemIndex == maxIndex,
-    ).problemId;
-    let problemName = problemsData[contest.contest.source.toUpperCase()][
-      contest.contest.year
-    ].find((i) => i.id == id).name;
+    );
+    let problemName =
+      contestProblem?.problem?.name ??
+      problemsData[contest.contest.source.toUpperCase()]?.[
+        contest.contest.year
+      ]?.find((i) => i.id == contestProblem?.problemId)?.name ??
+      `Problem ${maxIndex + 1}`;
     bestProblem = `${problemName}: ${maxScore2}pts`;
   }
+  const isCustom = contest.contest.source === 'custom';
+  const title = isCustom
+    ? contest.contestName
+    : `${formatContestSourceDisplay(contest.contest.source)} ${contest.contest.year}${contest.contestStage ? ` ${contest.contestStage}` : ''}`;
   let contestLocation = contest.contest.location;
   let contestWebsite = contest.contest.website;
   item.innerHTML = `
     <div class="vc-history-item-header">
       <div>
-        <div class="vc-history-title">${formatContestSourceDisplay(contest.contest.source)} ${contest.contest.year}${contest.contestStage ? ` ${contest.contestStage}` : ''}</div>
+        <div class="vc-history-title"></div>
         <div class="vc-history-date">${formattedDate} | ${problemCount} problems</div>
         <div class="vc-history-metadata">${contestLocation || contestWebsite ? `${contestLocation}${contestLocation && contestWebsite ? ' | ' : ''}${contestWebsite ? `<a href="${contestWebsite}" target="_blank">${contestWebsite}</a>` : ''}` : ''}</div>
       </div>
@@ -263,8 +275,13 @@ function createContestItem(contest, contestData, problemsData, contestScores) {
       </div>
     </div>
   `;
+  item.querySelector('.vc-history-title').textContent = title;
   item.addEventListener('click', (e) => {
     if (e.target.tagName === 'A' || e.target.closest('a')) {
+      return;
+    }
+    if (isCustom) {
+      window.location.href = `virtual-contest-detail?id=${contest.contestId}`;
       return;
     }
     const slug = (contest.contestName + (contest.contestStage || ''))
@@ -334,10 +351,11 @@ function setupFilters(contests, contestScores) {
     if (olympiad === 'USACO') {
       value = usacoOlympiads.join(',');
     }
+    const display = olympiad === 'CUSTOM' ? 'Custom' : olympiad;
     label.innerHTML = `
-      <input type="checkbox" value="${value}" checked data-display="${olympiad}">
+      <input type="checkbox" value="${value}" checked data-display="${display}">
       <span class="checkmark-compact"></span>
-      ${olympiad}
+      ${display}
     `;
     olympiadFilters.appendChild(label);
   });
@@ -551,13 +569,18 @@ function applyFilters(contestScores) {
     if (searchTerm) {
       const contestMatch =
         contest.contest.source.toLowerCase().includes(searchTerm) ||
+        (contest.contest.source === 'custom' &&
+          contest.contestName.toLowerCase().includes(searchTerm)) ||
         contest.contest.year.toString().includes(searchTerm) ||
         (contest.contestStage &&
           contest.contestStage.toLowerCase().includes(searchTerm)) ||
         (contest.contest.location &&
           contest.contest.location.toLowerCase().includes(searchTerm));
-      let problemMatch = false;
+      let problemMatch = (contest.contest?.problems || []).some((p) =>
+        p.problem?.name?.toLowerCase().includes(searchTerm),
+      );
       if (
+        !problemMatch &&
         window.problemsDataGlobal &&
         contest.contest &&
         contest.contest.problems

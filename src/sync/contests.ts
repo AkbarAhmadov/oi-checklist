@@ -118,9 +118,9 @@ async function main() {
 
   console.log(`Found ${contests.length} contests in .yaml files`);
 
-  // so we don't nuke contests without warning
+  // so we don't nuke contests without warning (user-created custom contests are never in yaml)
   const keys = new Set(contests.map(i => i.stage ? `${i.name}|${i.stage}` : i.name));
-  const dbKeys = (await db.contest.findMany({ select: { name: true, stage: true } })).map(i => ({
+  const dbKeys = (await db.contest.findMany({ where: { ownerId: null }, select: { name: true, stage: true } })).map(i => ({
     name: i.name, stage: i.stage,
     key: i.stage ? `${i.name}|${i.stage}` : i.name
   }));

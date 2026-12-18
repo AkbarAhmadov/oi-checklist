@@ -9,6 +9,7 @@ Try it live: [https://checklist.spoi.org.in](https://checklist.spoi.org.in) or e
 - Mark problems as solved, partially solved, or assign exact scores out of 100.
 - The checklist currently contains ~2,700 problems from 26 different sources.
 - Start official past contests with a live timer and full performance tracking.
+- Build custom virtual contests from any problems in the checklist (your own name, duration and problem list), record your scores while the contest runs, and have them merged into your checklist afterwards.
 - For contests on [oj.uz](https://oj.uz) and [qoj.ac](https://qoj.ac), submissions are auto-synced and scored per subtask.
 - Post-contest screens show rank, percentile, medal, and more. Based on actual historical results.
 - oj.uz, qoj.ac, and codechef.com sync: Automatically update your checklist progress using your past submissions from three platforms.
@@ -134,6 +135,7 @@ Create a `.env` file with the following values:
 | `QOJ_PASS` | Password for the same qoj.ac account |
 | `GMAIL_USER` | Email address for a Google account that will be used to send automated emails |
 | `GMAIL_PASS` | App password for that Google account, can be generated after enabling two-factor authentication |
+| `PYTHON_BIN` | Optional. Command used to run the Python scraper scripts, e.g. `py -3` on Windows. By default the first working Python 3 among `python3`, `python` (and `py -3` on Windows) is used |
 
 Note that every variable other than the first two isn't strictly required for the app to work. The client IDs and secrets are only needed for OAuth (which you may not need if you're running this locally). The qoj.ac username and password variables are needed for qoj.ac virtual contest scraping (which, again, you may or may not need).
 

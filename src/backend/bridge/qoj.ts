@@ -1,7 +1,6 @@
 import { Mutex } from 'async-mutex';
-import { spawn } from 'child_process';
 import path from 'path';
-import { root, QojUsername, QojPassword } from '@config';
+import { root, QojUsername, QojPassword, spawnPython } from '@config';
 import { Prisma, UserProblemData, VirtualSubmission } from '@prisma/client';
 import { db } from '@db';
 
@@ -10,7 +9,7 @@ const tokenLock = new Mutex();
 async function getValidSession(oldSession: string): Promise<{ session?: string, error?: string }> {
   return tokenLock.runExclusive(async () => {
     return new Promise<{ session?: string, error?: string }>((res) => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/qoj/refresh.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
@@ -29,7 +28,7 @@ async function getValidSession(oldSession: string): Promise<{ session?: string, 
 export const qoj = {
   async verify(cookie: string) {
     return new Promise<{ error?: string, username?: string }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/qoj/verify.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
@@ -46,7 +45,7 @@ export const qoj = {
 
   async fetchProblemScores(cookie: string, username: string, problems: Prisma.ProblemGetPayload<{ include: { problemLinks: true } }>[]) {
     return new Promise<{ error?: string, scores?: UserProblemData[] }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/qoj/fetchProblemScores.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
@@ -88,7 +87,7 @@ export const qoj = {
     });
     let cookie = res.session;
     return new Promise<{ error?: string, submissions?: VirtualSubmission[] }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/qoj/fetchContestScores.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );

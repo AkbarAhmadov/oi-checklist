@@ -16,23 +16,27 @@ document.addEventListener('DOMContentLoaded', async () => {
   const sessionToken = localStorage.getItem('sessionToken');
   const urlParams = new URLSearchParams(window.location.search);
   const slug = urlParams.get('contest');
-  if (!slug) {
+  const contestId = parseInt(urlParams.get('id'), 10);
+  if (!slug && !Number.isFinite(contestId)) {
     showError();
     return;
   }
   check_session();
   const username = localStorage.getItem('username');
   document.getElementById('welcome-message').innerHTML = `Welcome, ${username}`;
-  await loadContestDetails(slug);
+  await loadContestDetails(slug, contestId);
 });
-async function loadContestDetails(slug) {
+async function loadContestDetails(slug, contestId) {
   const sessionToken = localStorage.getItem('sessionToken');
   try {
     const response = await fetch(`${apiUrl}/data/virtual/detail`, {
       method: 'POST',
       credentials: 'include',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ token: sessionToken, slug }),
+      // custom contests have arbitrary names, so they are addressed by id instead of a slug
+      body: JSON.stringify(
+        slug ? { token: sessionToken, slug } : { token: sessionToken, contestId },
+      ),
     });
     if (!response.ok) {
       showError();
@@ -66,17 +70,19 @@ async function fetchAdditionalData(contest) {
         contestStage: fullContest.stage,
         ...contest,
       };
-      const problemsResponse = await fetch(`${apiUrl}/data/problems`, {
-        method: 'POST',
-        credentials: 'include',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          token: sessionToken,
-          sources: [contest.contest.source],
-        }),
-      });
-      if (problemsResponse.ok) {
-        problemsData = await problemsResponse.json();
+      if (contest.contest.source !== 'custom') {
+        const problemsResponse = await fetch(`${apiUrl}/data/problems`, {
+          method: 'POST',
+          credentials: 'include',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            token: sessionToken,
+            sources: [contest.contest.source],
+          }),
+        });
+        if (problemsResponse.ok) {
+          problemsData = await problemsResponse.json();
+        }
       }
       contestMetadata = contest.contest;
     }
@@ -402,12 +408,16 @@ function displayContestDetails(
       .filter((p) => p.score === 100)
       .map((p) => p.idx);
   }
+  const isCustom = contest.contest.source === 'custom';
+  const title = isCustom
+    ? contest.contest.name
+    : `${formatContestSourceDisplay(contest.contest.source)} ${contest.contest.year}${contest.contest.stage ? ` ${contest.contest.stage}` : ''}`;
   const content = `
     <div class="vc-detail-main ${medalClass}">
       <div class="vc-detail-header-section">
         <div>
-          <div class="vc-detail-title">${formatContestSourceDisplay(contest.contest.source)} ${contest.contest.year}${contest.contest.stage ? ` ${contest.contest.stage}` : ''}</div>
-          <div class="vc-detail-subtitle">${problemCount} problems</div>
+          <div class="vc-detail-title"></div>
+          <div class="vc-detail-subtitle">${isCustom ? 'Custom contest · ' : ''}${problemCount} problems</div>
           ${contestMetadata.location || contestMetadata.website ? `<div class="vc-detail-location">${contestMetadata.location || ''}${contestMetadata.location && contestMetadata.website ? ' | ' : ''}${contestMetadata.website ? `<a href="${contestMetadata.website}" target="_blank">${contestMetadata.website}</a>` : ''}</div>` : ''}
         </div>
         ${medalClass ? `<div class="vc-detail-medal-ribbon ${medalClass}"></div>` : ''}
@@ -423,10 +433,16 @@ function displayContestDetails(
             <span class="score-percentage">${scoreRate}% score rate</span>
           </div>
         </div>
+        ${
+          isCustom
+            ? ''
+            : `
         <div class="vc-detail-rank">
           <div class="rank-number">#${rank !== 'N/A' && totalParticipants !== 'N/A' ? Math.min(rank, totalParticipants) : '-'}</div>
           <div class="rank-text">out of ${totalParticipants !== 'N/A' ? totalParticipants : '-'}</div>
         </div>
+        `
+        }
       </div>
       
       <div class="vc-detail-metadata">
@@ -439,7 +455,7 @@ function displayContestDetails(
           <div class="vc-detail-meta-value">${timeUsed}</div>
         </div>
         ${
-          !contest.contest.source.toUpperCase().includes('USACO')
+          !isCustom && !contest.contest.source.toUpperCase().includes('USACO')
             ? `
         <div class="vc-detail-meta-item">
           <div class="vc-detail-meta-label">Medal</div>
@@ -448,10 +464,21 @@ function displayContestDetails(
         `
             : ''
         }
+        ${
+          isCustom
+            ? `
+        <div class="vc-detail-meta-item">
+          <div class="vc-detail-meta-label">Duration</div>
+          <div class="vc-detail-meta-value">${formatDuration(contest.contest.duration)}</div>
+        </div>
+        `
+            : `
         <div class="vc-detail-meta-item">
           <div class="vc-detail-meta-label">Percentile</div>
           <div class="vc-detail-meta-value">${participantPercentile !== null ? formatOrdinal(participantPercentile) : '-'}</div>
         </div>
+        `
+        }
         ${
           qualificationLabel
             ? `
@@ -530,6 +557,10 @@ function displayContestDetails(
             : ``
         }
 
+        ${
+          isCustom
+            ? ''
+            : `
         <div class="contest-comparison">
           <div class="comparison-header">
             <span class="comparison-title">Performance</span>
@@ -576,6 +607,8 @@ function displayContestDetails(
           `
           }
         </div>
+        `
+        }
         ${
           !hasSubs
             ? `
@@ -598,6 +631,7 @@ function displayContestDetails(
     };
   });
   document.getElementById('vc-detail-content').innerHTML = content;
+  document.querySelector('.vc-detail-title').textContent = title;
   try {
     const hasSubs2 = contest.submissions.length > 0;
     if (hasSubs2) {
@@ -947,12 +981,14 @@ function getProblemNameByIndex(index, contest, contestMetadata, problemsData) {
       return `Problem ${index}`;
     const meta = contestMetadata.problems[index - 1];
     if (!meta) return `Problem ${index}`;
-    let id = contest.contest.problems.find(
+    const contestProblem = contest.contest.problems.find(
       (i) => i.problemIndex == index - 1,
-    ).problemId;
+    );
+    // custom contests embed their problems' details; official ones are looked up by olympiad/year
+    if (contestProblem.problem?.name) return contestProblem.problem.name;
     let problemName = problemsData[contest.contest.source.toUpperCase()][
       contest.contest.year
-    ].find((i) => i.id == id).name;
+    ].find((i) => i.id == contestProblem.problemId).name;
     return problemName;
   } catch {
     return `Problem ${index}`;

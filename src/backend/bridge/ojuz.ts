@@ -1,12 +1,11 @@
-import { spawn } from 'child_process';
-import { root } from '@config';
+import { root, spawnPython } from '@config';
 import path from 'path';
 import type { Prisma, UserProblemData, VirtualSubmission } from '@prisma/client';
 
 export const ojuz = {
   async verify(cookie: string) {
     return new Promise<{ error?: string, username?: string }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/ojuz/verify.py'), cookie],
         { stdio: ['ignore', 'pipe', 'pipe'] }
       );
@@ -21,7 +20,7 @@ export const ojuz = {
 
   async fetchProblemScores(cookie: string, username: string, problems: Prisma.ProblemGetPayload<{ include: { problemLinks: true } }>[]) {
     return new Promise<{ error?: string, scores?: UserProblemData[] }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/ojuz/fetchProblemScores.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
@@ -52,7 +51,7 @@ export const ojuz = {
     }
   }>) {
     return new Promise<{ error?: string, submissions?: VirtualSubmission[] }>(res => {
-      const proc = spawn('python3',
+      const proc = spawnPython(
         [path.resolve(root, 'src/backend/python/ojuz/fetchContestScores.py')],
         { stdio: ['pipe', 'pipe', 'pipe'] }
       );
