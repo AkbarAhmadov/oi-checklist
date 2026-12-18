@@ -1,9 +1,15 @@
 - name: Cherries Mesh
   number: 13
-  link: https://www.acmicpc.net/problem/23941
+  links:
+  - https://www.acmicpc.net/problem/23941
+  - https://qoj.ac/problem/24711
 - name: Code-Eat Switcher
   number: 14
-  link: https://www.acmicpc.net/problem/23942
+  links:
+  - https://www.acmicpc.net/problem/23942
+  - https://qoj.ac/problem/24712
 - name: Street Checkers
   number: 15
-  link: https://www.acmicpc.net/problem/23943
+  links:
+  - https://www.acmicpc.net/problem/23943
+  - https://qoj.ac/problem/24713

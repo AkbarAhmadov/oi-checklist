@@ -1,9 +1,15 @@
 - name: Island Vacation
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1380
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1380
+  - https://qoj.ac/problem/8533
 - name: Merging Cells
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1381
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1381
+  - https://qoj.ac/problem/8534
 - name: Mooball Teams III
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1382
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1382
+  - https://qoj.ac/problem/8535

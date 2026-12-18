@@ -1,9 +1,15 @@
 - name: 262144 Revisited
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1236
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1236
+  - https://qoj.ac/problem/3549
 - name: Hoof and Brain
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1237
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1237
+  - https://qoj.ac/problem/3550
 - name: Up Down Subsequence
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1238
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1238
+  - https://qoj.ac/problem/3551

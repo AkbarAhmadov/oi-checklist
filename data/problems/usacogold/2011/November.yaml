@@ -1,9 +1,15 @@
 - name: Above the Median
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=91
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=91
+  - https://qoj.ac/problem/21245
 - name: Binary Sudoku
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=92
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=92
+  - https://qoj.ac/problem/21246
 - name: Cow Steeplechase
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=93
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=93
+  - https://qoj.ac/problem/21247

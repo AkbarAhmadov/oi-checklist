@@ -1,9 +1,15 @@
 - name: Izbori
   number: 1
-  link: https://dmoj.ca/problem/coi08p1
+  links:
+  - https://dmoj.ca/problem/coi08p1
+  - https://qoj.ac/problem/18853
 - name: Otoci
   number: 2
-  link: https://dmoj.ca/problem/coi08p2
+  links:
+  - https://dmoj.ca/problem/coi08p2
+  - https://qoj.ac/problem/18854
 - name: Plahte
   number: 3
-  link: https://dmoj.ca/problem/coi08p3
+  links:
+  - https://dmoj.ca/problem/coi08p3
+  - https://qoj.ac/problem/18855

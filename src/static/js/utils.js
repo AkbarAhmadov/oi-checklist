@@ -121,6 +121,25 @@ function generateSkeletonRows(numRows) {
   }
   return skeletonHTML;
 }
+const knownPlatforms = [
+  { key: 'oj.uz', label: 'oj.uz', icon: '/images/ojuz-logo.ico' },
+  { key: 'qoj.ac', label: 'qoj.ac', icon: '/images/dummy-icon.svg' },
+  { key: 'codeforces', label: 'Codeforces', icon: '/images/codeforces-icon.png' },
+  { key: 'atcoder', label: 'AtCoder', icon: '/images/atcoder-icon.png' },
+  { key: 'usaco', label: 'USACO', icon: '/images/usaco-icon.png' },
+  { key: 'baekjoon', label: 'Baekjoon', icon: '/images/acmicpc-icon.png' },
+  { key: 'cms', label: 'CMS', icon: '/images/cms-icon.ico' },
+  { key: 'codebreaker', label: 'Codebreaker', icon: '/images/codebreaker-icon.ico' },
+  { key: 'codechef', label: 'CodeChef', icon: '/images/codechef-icon.ico' },
+  { key: 'codedrills', label: 'Codedrills', icon: '/images/codedrills-icon.ico' },
+  { key: 'dmoj', label: 'DMOJ', icon: '/images/dmoj-icon.png' },
+  { key: 'szkopuł', label: 'Szkopuł', icon: '/images/szkopul-icon.png' },
+  { key: 'eolymp', label: 'Eolymp', icon: '/images/eolymp-icon.png' },
+  { key: 'kattis', label: 'Kattis', icon: '/images/dummy-icon.svg' },
+];
+function getPlatformInfo(key) {
+  return knownPlatforms.find((p) => p.key === key) || { key, label: key, icon: null };
+}
 function getPlatformFromLink(link) {
   if (!link) return 'Unknown';
   try {

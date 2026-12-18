@@ -1,9 +1,15 @@
 - name: Milk Scheduling
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=361
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=361
+  - https://qoj.ac/problem/21373
 - name: Vacation Planning
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=362
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=362
+  - https://qoj.ac/problem/21374
 - name: The Bessie Shuffle
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=363
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=363
+  - https://qoj.ac/problem/21375

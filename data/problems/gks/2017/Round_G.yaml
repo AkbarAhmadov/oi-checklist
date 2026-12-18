@@ -1,9 +1,15 @@
 - name: Huge Numbers
   number: 21
-  link: https://www.acmicpc.net/problem/24009
+  links:
+  - https://www.acmicpc.net/problem/24009
+  - https://qoj.ac/problem/24670
 - name: Cards Game
   number: 22
-  link: https://www.acmicpc.net/problem/24010
+  links:
+  - https://www.acmicpc.net/problem/24010
+  - https://qoj.ac/problem/24669
 - name: Matrix Cutting
   number: 23
-  link: https://www.acmicpc.net/problem/24011
+  links:
+  - https://www.acmicpc.net/problem/24011
+  - https://qoj.ac/problem/24671

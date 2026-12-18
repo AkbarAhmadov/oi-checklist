@@ -1,9 +1,15 @@
 - name: MooTube
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=789
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=789
+  - https://qoj.ac/problem/21033
 - name: Cow at Large
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=790
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=790
+  - https://qoj.ac/problem/21034
 - name: Stamp Painting
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=791
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=791
+  - https://qoj.ac/problem/21035

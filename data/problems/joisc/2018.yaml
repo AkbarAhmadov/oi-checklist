@@ -20,7 +20,9 @@
   - https://qoj.ac/problem/117
 - name: Road Service
   number: 5
-  link: https://qoj.ac/contest/363/problem/118
+  links:
+  - https://qoj.ac/contest/363/problem/118
+  - https://oj.uz/problem/view/JOI18_road
 - name: Worst Reporter 3
   number: 6
   links:

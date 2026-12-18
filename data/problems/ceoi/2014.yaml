@@ -1,18 +1,30 @@
 - name: Carnival
   number: 1
-  link: https://oj.uz/problem/view/CEOI14_carnival
+  links:
+  - https://oj.uz/problem/view/CEOI14_carnival
+  - https://qoj.ac/problem/13611
 - name: The Forest of Fangorn
   number: 2
-  link: https://oj.uz/problem/view/CEOI14_fangorn
+  links:
+  - https://oj.uz/problem/view/CEOI14_fangorn
+  - https://qoj.ac/problem/13612
 - name: Question
   number: 3
-  link: https://oj.uz/problem/view/CEOI14_question_grader
+  links:
+  - https://oj.uz/problem/view/CEOI14_question_grader
+  - https://qoj.ac/problem/13613
 - name: '007'
   number: 4
-  link: https://oj.uz/problem/view/CEOI14_007
+  links:
+  - https://oj.uz/problem/view/CEOI14_007
+  - https://qoj.ac/problem/13614
 - name: Cake
   number: 5
-  link: https://oj.uz/problem/view/CEOI14_cake
+  links:
+  - https://oj.uz/problem/view/CEOI14_cake
+  - https://qoj.ac/problem/13615
 - name: Wall
   number: 6
-  link: https://oj.uz/problem/view/CEOI14_wall
+  links:
+  - https://oj.uz/problem/view/CEOI14_wall
+  - https://qoj.ac/problem/13616

@@ -1,9 +1,15 @@
 - name: Lines
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/265564/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/265564/problem/A
+  - https://qoj.ac/problem/12107
 - name: Annoying Donchik
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/265564/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/265564/problem/B
+  - https://qoj.ac/problem/12108
 - name: Nasty Donchik
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/265564/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/265564/problem/C
+  - https://qoj.ac/problem/12109

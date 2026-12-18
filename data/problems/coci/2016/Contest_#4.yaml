@@ -1,18 +1,28 @@
 - name: Bridž
   number: 1
-  link: https://qoj.ac/contest/2476/problem/13726
+  links:
+  - https://qoj.ac/contest/2476/problem/13726
+  - https://oj.uz/problem/view/COCI17_bridz
 - name: Kartomat
   number: 2
-  link: https://qoj.ac/contest/2476/problem/13727
+  links:
+  - https://qoj.ac/contest/2476/problem/13727
+  - https://oj.uz/problem/view/COCI17_kartomat
 - name: Kas
   number: 3
-  link: https://qoj.ac/contest/2476/problem/13728
+  links:
+  - https://qoj.ac/contest/2476/problem/13728
+  - https://oj.uz/problem/view/COCI17_kas
 - name: Rekonstruiraj
   number: 4
   link: https://qoj.ac/contest/2476/problem/13729
 - name: Rima
   number: 5
-  link: https://qoj.ac/contest/2476/problem/13730
+  links:
+  - https://qoj.ac/contest/2476/problem/13730
+  - https://oj.uz/problem/view/COCI17_rima
 - name: Osmosmjerka
   number: 6
-  link: https://qoj.ac/contest/2476/problem/13731
+  links:
+  - https://qoj.ac/contest/2476/problem/13731
+  - https://oj.uz/problem/view/COCI17_osmosmjerka

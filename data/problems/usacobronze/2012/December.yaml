@@ -1,9 +1,15 @@
 - name: Meet and Greet
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=205
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=205
+  - https://qoj.ac/problem/21315
 - name: Scrambled Letters
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=206
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=206
+  - https://qoj.ac/problem/21316
 - name: Crazy Fences
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=207
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=207
+  - https://qoj.ac/problem/21317

@@ -1,15 +1,25 @@
 - name: ACM
   number: 1
-  link: https://qoj.ac/contest/2381/problem/13430
+  links:
+  - https://qoj.ac/contest/2381/problem/13430
+  - https://oj.uz/problem/view/COCI19_acm
 - name: Slagalica
   number: 2
-  link: https://qoj.ac/contest/2381/problem/13431
+  links:
+  - https://qoj.ac/contest/2381/problem/13431
+  - https://oj.uz/problem/view/COCI19_slagalica2
 - name: Checker
   number: 3
-  link: https://qoj.ac/contest/2381/problem/13432
+  links:
+  - https://qoj.ac/contest/2381/problem/13432
+  - https://oj.uz/problem/view/COCI19_checker
 - name: Popcount
   number: 4
-  link: https://qoj.ac/contest/2381/problem/13433
+  links:
+  - https://qoj.ac/contest/2381/problem/13433
+  - https://oj.uz/problem/view/COCI19_popcount
 - name: Zvijezda
   number: 5
-  link: https://qoj.ac/contest/2381/problem/13434
+  links:
+  - https://qoj.ac/contest/2381/problem/13434
+  - https://oj.uz/problem/view/COCI19_zvijezda

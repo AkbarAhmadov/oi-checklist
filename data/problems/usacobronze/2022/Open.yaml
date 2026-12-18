@@ -1,9 +1,15 @@
 - name: Photoshoot
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1227
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1227
+  - https://qoj.ac/problem/20797
 - name: Counting Liars
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1228
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1228
+  - https://qoj.ac/problem/20798
 - name: Alchemy
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1229
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1229
+  - https://qoj.ac/problem/20799

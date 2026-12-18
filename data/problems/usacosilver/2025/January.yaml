@@ -1,9 +1,15 @@
 - name: Cow Checkups
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1470
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1470
+  - https://qoj.ac/problem/20890
 - name: Farmer John's Favorite Operation
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1471
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1471
+  - https://qoj.ac/problem/20891
 - name: Table Recovery
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1472
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1472
+  - https://qoj.ac/problem/20892

@@ -1,9 +1,15 @@
 - name: Auto-Complete
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=397
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=397
+  - https://qoj.ac/problem/21075
 - name: Roadblock
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=398
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=398
+  - https://qoj.ac/problem/21076
 - name: Secret Code
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=399
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=399
+  - https://qoj.ac/problem/21077

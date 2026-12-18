@@ -3,7 +3,9 @@
   link: https://qoj.ac/problem/1409
 - name: Collecting Images is Fun
   number: 2
-  link: https://qoj.ac/problem/1410
+  links:
+  - https://qoj.ac/problem/1410
+  - https://oj.uz/problem/view/JOI13_collecting
 - name: Communication Jamming
   number: 3
   link: https://qoj.ac/problem/1411
@@ -12,22 +14,34 @@
   link: https://qoj.ac/problem/1412
 - name: Construction Project
   number: 5
-  link: https://qoj.ac/problem/1413
+  links:
+  - https://qoj.ac/problem/1413
+  - https://oj.uz/problem/view/JOI13_construction
 - name: Mascots
   number: 6
-  link: https://qoj.ac/problem/1414
+  links:
+  - https://qoj.ac/problem/1414
+  - https://oj.uz/problem/view/JOI13_mascots
 - name: Spy
   number: 7
-  link: https://qoj.ac/problem/1415
+  links:
+  - https://qoj.ac/problem/1415
+  - https://oj.uz/problem/view/JOI13_spy
 - name: Cake
   number: 8
-  link: https://qoj.ac/problem/1416
+  links:
+  - https://qoj.ac/problem/1416
+  - https://oj.uz/problem/view/JOI13_cake
 - name: Koala
   number: 9
-  link: https://qoj.ac/problem/1417
+  links:
+  - https://qoj.ac/problem/1417
+  - https://oj.uz/problem/view/JOI13_koala
 - name: Mountain Rescue Team
   number: 10
-  link: https://qoj.ac/problem/1418
+  links:
+  - https://qoj.ac/problem/1418
+  - https://oj.uz/problem/view/JOI13_mountain
 - name: Presents
   number: 11
   link: https://qoj.ac/problem/1420

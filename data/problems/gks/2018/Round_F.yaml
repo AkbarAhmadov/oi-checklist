@@ -1,9 +1,15 @@
 - name: Common Anagrams
   number: 16
-  link: https://www.acmicpc.net/problem/23980
+  links:
+  - https://www.acmicpc.net/problem/23980
+  - https://qoj.ac/problem/24687
 - name: Specializing Villages
   number: 17
-  link: https://www.acmicpc.net/problem/23981
+  links:
+  - https://www.acmicpc.net/problem/23981
+  - https://qoj.ac/problem/24689
 - name: Palindromic Sequence
   number: 18
-  link: https://www.acmicpc.net/problem/23982
+  links:
+  - https://www.acmicpc.net/problem/23982
+  - https://qoj.ac/problem/24688

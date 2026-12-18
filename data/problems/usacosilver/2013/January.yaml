@@ -1,9 +1,15 @@
 - name: Painting the Fence
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=226
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=226
+  - https://qoj.ac/problem/21327
 - name: Square Overlap
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=227
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=227
+  - https://qoj.ac/problem/21328
 - name: Party Invitations
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=228
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=228
+  - https://qoj.ac/problem/21329

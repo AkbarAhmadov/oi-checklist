@@ -1,9 +1,15 @@
 - name: Closest Cow Wins
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1158
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1158
+  - https://qoj.ac/problem/20773
 - name: Connecting Two Barns
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1159
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1159
+  - https://qoj.ac/problem/20774
 - name: Convoluted Intervals
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1160
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1160
+  - https://qoj.ac/problem/20775

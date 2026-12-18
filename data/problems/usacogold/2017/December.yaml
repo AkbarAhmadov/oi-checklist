@@ -1,9 +1,15 @@
 - name: A Pie for a Pie
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=765
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=765
+  - https://qoj.ac/problem/21024
 - name: Barn Painting
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=766
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=766
+  - https://qoj.ac/problem/21025
 - name: Haybale Feast
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=767
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=767
+  - https://qoj.ac/problem/21026

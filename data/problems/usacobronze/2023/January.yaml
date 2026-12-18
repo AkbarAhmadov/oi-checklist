@@ -1,9 +1,15 @@
 - name: Leaders
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1275
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1275
+  - https://qoj.ac/problem/20815
 - name: Air Cownditioning II
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1276
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1276
+  - https://qoj.ac/problem/20816
 - name: Moo Operations
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1277
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1277
+  - https://qoj.ac/problem/20817

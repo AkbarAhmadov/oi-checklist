@@ -1,9 +1,15 @@
 - name: Bessie's Function
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1497
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1497
+  - https://qoj.ac/problem/20902
 - name: The Best Subsequence
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1498
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1498
+  - https://qoj.ac/problem/20903
 - name: Friendship Editing
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1499
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1499
+  - https://qoj.ac/problem/20904

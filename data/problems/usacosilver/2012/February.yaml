@@ -1,9 +1,15 @@
 - name: Overplanting
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=115
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=115
+  - https://qoj.ac/problem/21269
 - name: Cow IDs
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=116
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=116
+  - https://qoj.ac/problem/21270
 - name: Relocation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=117
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=117
+  - https://qoj.ac/problem/21271

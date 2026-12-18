@@ -1,9 +1,15 @@
 - name: Board Game
   number: 13
-  link: https://www.acmicpc.net/problem/23965
+  links:
+  - https://www.acmicpc.net/problem/23965
+  - https://qoj.ac/problem/24684
 - name: Milk Tea
   number: 14
-  link: https://www.acmicpc.net/problem/23966
+  links:
+  - https://www.acmicpc.net/problem/23966
+  - https://qoj.ac/problem/24685
 - name: Yogurt
   number: 15
-  link: https://www.acmicpc.net/problem/23967
+  links:
+  - https://www.acmicpc.net/problem/23967
+  - https://qoj.ac/problem/24686

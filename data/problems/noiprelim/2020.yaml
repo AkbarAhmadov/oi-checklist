@@ -1,9 +1,15 @@
 - name: Mountains
   number: 1
-  link: https://oj.uz/problem/view/NOI20_mountains
+  links:
+  - https://oj.uz/problem/view/NOI20_mountains
+  - https://qoj.ac/problem/23111
 - name: Visiting Singapore
   number: 2
-  link: https://oj.uz/problem/view/NOI20_visitingsingapore
+  links:
+  - https://oj.uz/problem/view/NOI20_visitingsingapore
+  - https://qoj.ac/problem/23114
 - name: Solar Storm
   number: 3
-  link: https://oj.uz/problem/view/NOI20_solarstorm
+  links:
+  - https://oj.uz/problem/view/NOI20_solarstorm
+  - https://qoj.ac/problem/23113

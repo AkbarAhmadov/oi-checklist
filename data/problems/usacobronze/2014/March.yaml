@@ -1,9 +1,15 @@
 - name: Reordering the Cows
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=412
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=412
+  - https://qoj.ac/problem/21081
 - name: The Lazy Cow
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=413
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=413
+  - https://qoj.ac/problem/21082
 - name: Cow Art
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=414
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=414
+  - https://qoj.ac/problem/21083

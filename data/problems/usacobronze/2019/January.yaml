@@ -1,9 +1,15 @@
 - name: Shell Game
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=891
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=891
+  - https://qoj.ac/problem/20914
 - name: Sleepy Cow Sorting
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=892
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=892
+  - https://qoj.ac/problem/20915
 - name: Guess the Animal
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=893
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=893
+  - https://qoj.ac/problem/20916

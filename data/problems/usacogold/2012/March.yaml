@@ -1,9 +1,15 @@
 - name: Large Banner
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=127
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=127
+  - https://qoj.ac/problem/21281
 - name: Haybale Restacking
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=128
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=128
+  - https://qoj.ac/problem/21282
 - name: Cows in a Skyscraper
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=129
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=129
+  - https://qoj.ac/problem/21283

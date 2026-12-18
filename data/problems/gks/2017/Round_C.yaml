@@ -1,12 +1,20 @@
 - name: Ambiguous Cipher
   number: 7
-  link: https://www.acmicpc.net/problem/23995
+  links:
+  - https://www.acmicpc.net/problem/23995
+  - https://qoj.ac/problem/24655
 - name: X Squared
   number: 8
-  link: https://www.acmicpc.net/problem/23996
+  links:
+  - https://www.acmicpc.net/problem/23996
+  - https://qoj.ac/problem/24658
 - name: Magical Thinking v2
   number: 9
-  link: https://www.acmicpc.net/problem/23997
+  links:
+  - https://www.acmicpc.net/problem/23997
+  - https://qoj.ac/problem/24656
 - name: The 4M Corporation
   number: 10
-  link: https://www.acmicpc.net/problem/23998
+  links:
+  - https://www.acmicpc.net/problem/23998
+  - https://qoj.ac/problem/24657

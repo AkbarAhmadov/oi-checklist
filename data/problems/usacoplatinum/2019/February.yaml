@@ -1,9 +1,15 @@
 - name: Cow Dating
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=924
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=924
+  - https://qoj.ac/problem/1801
 - name: Moorio Kart
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=925
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=925
+  - https://qoj.ac/problem/1802
 - name: Mowing Mischief
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=926
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=926
+  - https://qoj.ac/problem/1803

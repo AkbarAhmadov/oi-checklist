@@ -1,9 +1,15 @@
 - name: Tractor
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=124
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=124
+  - https://qoj.ac/problem/21278
 - name: Flowerpot
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=125
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=125
+  - https://qoj.ac/problem/21279
 - name: Landscaping
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=126
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=126
+  - https://qoj.ac/problem/21280

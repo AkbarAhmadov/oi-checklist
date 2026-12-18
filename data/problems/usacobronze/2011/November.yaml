@@ -1,12 +1,20 @@
 - name: Contest Timing
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=84
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=84
+  - https://qoj.ac/problem/21238
 - name: Awkward Digits
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=85
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=85
+  - https://qoj.ac/problem/21239
 - name: Moo Sick
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=86
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=86
+  - https://qoj.ac/problem/21240
 - name: Cow Beauty Pageant
   number: 4
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=87
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=87
+  - https://qoj.ac/problem/21241

@@ -1,9 +1,15 @@
 - name: Farmer John has no Large Brown Cow
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=343
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=343
+  - https://qoj.ac/problem/21364
 - name: Crowded Cows
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=344
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=344
+  - https://qoj.ac/problem/21365
 - name: Pogo-Cow
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=345
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=345
+  - https://qoj.ac/problem/21366

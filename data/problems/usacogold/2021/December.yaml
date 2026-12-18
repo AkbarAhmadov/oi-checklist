@@ -1,9 +1,15 @@
 - name: Paired Up
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1161
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1161
+  - https://qoj.ac/problem/20776
 - name: HILO
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1162
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1162
+  - https://qoj.ac/problem/20777
 - name: Bracelet Crossings
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1163
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1163
+  - https://qoj.ac/problem/20778

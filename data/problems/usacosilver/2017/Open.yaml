@@ -1,9 +1,15 @@
 - name: Paired Up
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=738
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=738
+  - https://qoj.ac/problem/21013
 - name: Bovine Genomics
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=739
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=739
+  - https://qoj.ac/problem/21014
 - name: Where's Bessie?
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=740
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=740
+  - https://qoj.ac/problem/21015

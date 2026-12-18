@@ -2,11 +2,14 @@
   number: 4
   links:
       - https://qoj.ac/contest/950/problem/4271
+      - https://oj.uz/problem/view/CCO22_day2problem1
 - name: Phone Plans
   number: 5
   links:
       - https://qoj.ac/contest/950/problem/4272
+      - https://oj.uz/problem/view/CCO22_day2problem2
 - name: Good Game
   number: 6
   links:
       - https://qoj.ac/contest/950/problem/4273
+      - https://oj.uz/problem/view/CCO22_day2problem3

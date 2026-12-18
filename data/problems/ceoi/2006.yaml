@@ -1,15 +1,25 @@
 - name: Queue
   number: 1
-  link: https://oj.uz/problem/view/CEOI06_queue
+  links:
+  - https://oj.uz/problem/view/CEOI06_queue
+  - https://qoj.ac/problem/17235
 - name: Walk
   number: 2
-  link: https://oj.uz/problem/view/CEOI06_walk
+  links:
+  - https://oj.uz/problem/view/CEOI06_walk
+  - https://qoj.ac/problem/17236
 - name: Connect
   number: 4
-  link: https://oj.uz/problem/view/CEOI06_connect
+  links:
+  - https://oj.uz/problem/view/CEOI06_connect
+  - https://qoj.ac/problem/17237
 - name: Link
   number: 5
-  link: https://oj.uz/problem/view/CEOI06_link
+  links:
+  - https://oj.uz/problem/view/CEOI06_link
+  - https://qoj.ac/problem/17238
 - name: Meandian
   number: 6
-  link: https://oj.uz/problem/view/CEOI06_meandian
+  links:
+  - https://oj.uz/problem/view/CEOI06_meandian
+  - https://qoj.ac/problem/17239

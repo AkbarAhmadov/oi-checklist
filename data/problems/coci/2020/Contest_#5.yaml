@@ -1,15 +1,25 @@
 - name: Šifra
   number: 1
-  link: https://qoj.ac/contest/2334/problem/13415
+  links:
+  - https://qoj.ac/contest/2334/problem/13415
+  - https://oj.uz/problem/view/COCI21_sifra
 - name: Po
   number: 2
-  link: https://qoj.ac/contest/2334/problem/13416
+  links:
+  - https://qoj.ac/contest/2334/problem/13416
+  - https://oj.uz/problem/view/COCI21_po
 - name: Magenta
   number: 3
-  link: https://qoj.ac/contest/2334/problem/13417
+  links:
+  - https://qoj.ac/contest/2334/problem/13417
+  - https://oj.uz/problem/view/COCI21_magenta
 - name: Planine
   number: 4
-  link: https://qoj.ac/contest/2334/problem/13418
+  links:
+  - https://qoj.ac/contest/2334/problem/13418
+  - https://oj.uz/problem/view/COCI21_planine
 - name: Sjeckanje
   number: 5
-  link: https://qoj.ac/contest/2334/problem/13419
+  links:
+  - https://qoj.ac/contest/2334/problem/13419
+  - https://oj.uz/problem/view/COCI21_sjeckanje

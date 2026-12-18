@@ -1,12 +1,20 @@
 - name: Diwali lightings
   number: 17
-  link: https://www.acmicpc.net/problem/14291
+  links:
+  - https://www.acmicpc.net/problem/14291
+  - https://qoj.ac/problem/24646
 - name: Beautiful Numbers
   number: 18
-  link: https://www.acmicpc.net/problem/14293
+  links:
+  - https://www.acmicpc.net/problem/14293
+  - https://qoj.ac/problem/24645
 - name: Partioning Number
   number: 19
-  link: https://www.acmicpc.net/problem/14295
+  links:
+  - https://www.acmicpc.net/problem/14295
+  - https://qoj.ac/problem/24647
 - name: Sorting Array
   number: 20
-  link: https://www.acmicpc.net/problem/14297
+  links:
+  - https://www.acmicpc.net/problem/14297
+  - https://qoj.ac/problem/24648

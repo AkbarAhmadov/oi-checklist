@@ -1,9 +1,15 @@
 - name: Book Reading
   number: 19
-  link: https://www.acmicpc.net/problem/23947
+  links:
+  - https://www.acmicpc.net/problem/23947
+  - https://qoj.ac/problem/24717
 - name: The Equation
   number: 20
-  link: https://www.acmicpc.net/problem/23948
+  links:
+  - https://www.acmicpc.net/problem/23948
+  - https://qoj.ac/problem/24719
 - name: Shifts
   number: 21
-  link: https://www.acmicpc.net/problem/23949
+  links:
+  - https://www.acmicpc.net/problem/23949
+  - https://qoj.ac/problem/24718

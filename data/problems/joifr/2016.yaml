@@ -1,15 +1,25 @@
 - name: Oranges
   number: 1
-  link: https://qoj.ac/problem/3146
+  links:
+  - https://qoj.ac/problem/3146
+  - https://oj.uz/problem/view/JOI16_ho_t1
 - name: Collecting Stamps 2
   number: 2
-  link: https://qoj.ac/problem/3147
+  links:
+  - https://qoj.ac/problem/3147
+  - https://oj.uz/problem/view/JOI16_ho_t2
 - name: Train Fare
   number: 3
-  link: https://qoj.ac/problem/3148
+  links:
+  - https://qoj.ac/problem/3148
+  - https://oj.uz/problem/view/JOI16_ho_t3
 - name: Territory
   number: 4
-  link: https://qoj.ac/problem/3149
+  links:
+  - https://qoj.ac/problem/3149
+  - https://oj.uz/problem/view/JOI16_ho_t4
 - name: Geologic Fault
   number: 5
-  link: https://qoj.ac/problem/3150
+  links:
+  - https://qoj.ac/problem/3150
+  - https://oj.uz/problem/view/JOI16_ho_t5

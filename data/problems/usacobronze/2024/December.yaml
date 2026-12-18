@@ -1,9 +1,15 @@
 - name: Roundabout Rounding
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1443
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1443
+  - https://qoj.ac/problem/20878
 - name: Farmer John's Cheese Block
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1444
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1444
+  - https://qoj.ac/problem/20879
 - name: It's Mooin' Time
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1445
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1445
+  - https://qoj.ac/problem/20880

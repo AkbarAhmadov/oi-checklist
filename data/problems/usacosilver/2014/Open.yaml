@@ -1,9 +1,15 @@
 - name: Fair Photography
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=433
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=433
+  - https://qoj.ac/problem/21093
 - name: Dueling GPSs
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=434
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=434
+  - https://qoj.ac/problem/21094
 - name: Odometer
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=435
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=435
+  - https://qoj.ac/problem/21095

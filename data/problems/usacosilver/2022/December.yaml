@@ -1,9 +1,15 @@
 - name: Barn Tree
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1254
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1254
+  - https://qoj.ac/problem/20809
 - name: Circular Barn
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1255
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1255
+  - https://qoj.ac/problem/20810
 - name: Range Reconstruction
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1256
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1256
+  - https://qoj.ac/problem/20811

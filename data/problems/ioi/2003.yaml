@@ -6,7 +6,9 @@
   link: https://qoj.ac/problem/13809
 - name: Reverse
   number: 3
-  link: https://qoj.ac/problem/13810
+  links:
+  - https://qoj.ac/problem/13810
+  - https://oj.uz/problem/view/IOI03_reverse
 - name: Guess Which Cow
   number: 4
   link: https://qoj.ac/problem/13811

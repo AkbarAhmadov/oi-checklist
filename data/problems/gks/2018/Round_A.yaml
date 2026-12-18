@@ -1,9 +1,15 @@
 - name: Even Digits
   number: 1
-  link: https://www.acmicpc.net/problem/23953
+  links:
+  - https://www.acmicpc.net/problem/23953
+  - https://qoj.ac/problem/24672
 - name: Lucky Dip
   number: 2
-  link: https://www.acmicpc.net/problem/23954
+  links:
+  - https://www.acmicpc.net/problem/23954
+  - https://qoj.ac/problem/24673
 - name: Scrambled Words
   number: 3
-  link: https://www.acmicpc.net/problem/23955
+  links:
+  - https://www.acmicpc.net/problem/23955
+  - https://qoj.ac/problem/24674

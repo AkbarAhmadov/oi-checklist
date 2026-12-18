@@ -1,9 +1,15 @@
 - name: Logical Moos
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1419
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1419
+  - https://qoj.ac/problem/20869
 - name: Walking Along a Fence
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1420
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1420
+  - https://qoj.ac/problem/20870
 - name: Farmer John's Favorite Permutation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1421
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1421
+  - https://qoj.ac/problem/20871

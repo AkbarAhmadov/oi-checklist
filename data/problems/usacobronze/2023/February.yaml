@@ -1,9 +1,15 @@
 - name: Hungry Cow
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1299
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1299
+  - https://qoj.ac/problem/20824
 - name: Stamp Grid
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1300
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1300
+  - https://qoj.ac/problem/20825
 - name: Watching Mooloo
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1301
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1301
+  - https://qoj.ac/problem/20826

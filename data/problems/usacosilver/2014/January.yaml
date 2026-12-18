@@ -1,9 +1,15 @@
 - name: Bessie Slows Down
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=379
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=379
+  - https://qoj.ac/problem/21066
 - name: Cross Country Skiing
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=380
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=380
+  - https://qoj.ac/problem/21067
 - name: Recording the Moolympics
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=381
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=381
+  - https://qoj.ac/problem/21068

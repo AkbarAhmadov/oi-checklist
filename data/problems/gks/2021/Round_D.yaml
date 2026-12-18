@@ -1,12 +1,20 @@
 - name: Arithmetic Square
   number: 13
-  link: https://www.acmicpc.net/problem/23011
+  links:
+  - https://www.acmicpc.net/problem/23011
+  - https://qoj.ac/problem/24772
 - name: Cutting Intervals
   number: 14
-  link: https://www.acmicpc.net/problem/23012
+  links:
+  - https://www.acmicpc.net/problem/23012
+  - https://qoj.ac/problem/24773
 - name: Final Exam
   number: 15
-  link: https://www.acmicpc.net/problem/23013
+  links:
+  - https://www.acmicpc.net/problem/23013
+  - https://qoj.ac/problem/24774
 - name: Primes and Queries
   number: 16
-  link: https://www.acmicpc.net/problem/23014
+  links:
+  - https://www.acmicpc.net/problem/23014
+  - https://qoj.ac/problem/24775

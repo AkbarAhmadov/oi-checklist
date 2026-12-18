@@ -1,12 +1,20 @@
 - name: Monster Path
   number: 9
-  link: https://www.acmicpc.net/problem/14307
+  links:
+  - https://www.acmicpc.net/problem/14307
+  - https://qoj.ac/problem/24638
 - name: Safe Squares
   number: 10
-  link: https://www.acmicpc.net/problem/14309
+  links:
+  - https://www.acmicpc.net/problem/14309
+  - https://qoj.ac/problem/24639
 - name: Evaluation
   number: 11
-  link: https://www.acmicpc.net/problem/14311
+  links:
+  - https://www.acmicpc.net/problem/14311
+  - https://qoj.ac/problem/24637
 - name: Soldiers
   number: 12
-  link: https://www.acmicpc.net/problem/14313
+  links:
+  - https://www.acmicpc.net/problem/14313
+  - https://qoj.ac/problem/24640

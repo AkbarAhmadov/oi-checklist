@@ -2,23 +2,29 @@
   number: 1
   links:
   - https://acmicpc.net/problem/9896
+  - https://qoj.ac/problem/23092
 - name: Lamp
   number: 2
   links:
   - https://acmicpc.net/problem/9897
+  - https://qoj.ac/problem/23093
 - name: Domino
   number: 3
   links:
   - https://acmicpc.net/problem/9898
+  - https://qoj.ac/problem/23094
 - name: Train
   number: 4
   links:
   - https://acmicpc.net/problem/9899
+  - https://qoj.ac/problem/23095
 - name: Small
   number: 5
   links:
   - https://acmicpc.net/problem/9900
+  - https://qoj.ac/problem/23097
 - name: RNA
   number: 6
   links:
   - https://acmicpc.net/problem/9901
+  - https://qoj.ac/problem/23098

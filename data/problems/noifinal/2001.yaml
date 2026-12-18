@@ -2,27 +2,34 @@
   number: 1
   links:
   - https://acmicpc.net/problem/9913
+  - https://qoj.ac/problem/23017
 - name: Kansas
   number: 2
   links:
   - https://acmicpc.net/problem/9914
+  - https://qoj.ac/problem/23106
 - name: Cars
   number: 3
   links:
   - https://acmicpc.net/problem/9915
+  - https://qoj.ac/problem/23073
 - name: Zeros
   number: 4
   links:
   - https://acmicpc.net/problem/9916
+  - https://qoj.ac/problem/23027
 - name: Rank
   number: 5
   links:
   - https://acmicpc.net/problem/9917
+  - https://qoj.ac/problem/23099
 - name: Fax Problem
   number: 6
   links:
   - https://acmicpc.net/problem/2341
+  - https://qoj.ac/problem/23105
 - name: Cube
   number: 7
   links:
   - https://acmicpc.net/problem/9918
+  - https://qoj.ac/problem/23087

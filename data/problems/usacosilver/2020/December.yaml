@@ -1,9 +1,15 @@
 - name: Cowntagion
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1062
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1062
+  - https://qoj.ac/problem/20980
 - name: Rectangular Pasture
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1063
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1063
+  - https://qoj.ac/problem/20981
 - name: Stuck in a Rut
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1064
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1064
+  - https://qoj.ac/problem/20982

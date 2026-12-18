@@ -1,9 +1,15 @@
 - name: Cowdependence
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1449
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1449
+  - https://qoj.ac/problem/20884
 - name: Interstellar Intervals
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1450
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1450
+  - https://qoj.ac/problem/20885
 - name: Job Completion
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1451
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1451
+  - https://qoj.ac/problem/20886

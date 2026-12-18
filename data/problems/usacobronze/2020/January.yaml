@@ -1,9 +1,15 @@
 - name: Word Processor
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=987
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=987
+  - https://qoj.ac/problem/20950
 - name: Photoshoot
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=988
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=988
+  - https://qoj.ac/problem/20951
 - name: Race
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=989
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=989
+  - https://qoj.ac/problem/20952

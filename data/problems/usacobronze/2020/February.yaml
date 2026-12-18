@@ -1,9 +1,15 @@
 - name: Triangles
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1011
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1011
+  - https://qoj.ac/problem/20959
 - name: Mad Scientist
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1012
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1012
+  - https://qoj.ac/problem/20960
 - name: Swapity Swap
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1013
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1013
+  - https://qoj.ac/problem/20961

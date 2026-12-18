@@ -1,9 +1,15 @@
 - name: Streets in Kaskelen
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/369643/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/369643/problem/A
+  - https://qoj.ac/problem/3578
 - name: Challenges of urban planning
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/369643/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/369643/problem/B
+  - https://qoj.ac/problem/3579
 - name: Green Line
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/369643/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/369643/problem/C
+  - https://qoj.ac/problem/3580

@@ -1,18 +1,30 @@
 - name: Acronym
   number: 1
-  link: https://qoj.ac/contest/2012/problem/10881
+  links:
+  - https://qoj.ac/contest/2012/problem/10881
+  - https://oj.uz/problem/view/BOI25_boi
 - name: Tour
   number: 2
-  link: https://qoj.ac/contest/2012/problem/10882
+  links:
+  - https://qoj.ac/contest/2012/problem/10882
+  - https://oj.uz/problem/view/BOI25_tou
 - name: Tower
   number: 3
-  link: https://qoj.ac/contest/2012/problem/10883
+  links:
+  - https://qoj.ac/contest/2012/problem/10883
+  - https://oj.uz/problem/view/BOI25_tow
 - name: Developer
   number: 4
-  link: https://qoj.ac/contest/2013/problem/10884
+  links:
+  - https://qoj.ac/contest/2013/problem/10884
+  - https://oj.uz/problem/view/BOI25_dev
 - name: Exponents
   number: 5
-  link: https://qoj.ac/contest/2013/problem/10885
+  links:
+  - https://qoj.ac/contest/2013/problem/10885
+  - https://oj.uz/problem/view/BOI25_exp
 - name: Gingerbread
   number: 6
-  link: https://qoj.ac/contest/2013/problem/10886
+  links:
+  - https://qoj.ac/contest/2013/problem/10886
+  - https://oj.uz/problem/view/BOI25_gcd

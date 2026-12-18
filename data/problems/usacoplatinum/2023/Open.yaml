@@ -1,9 +1,15 @@
 - name: Pareidolia
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1332
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1332
+  - https://qoj.ac/problem/6265
 - name: Good Bitstrings
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1333
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1333
+  - https://qoj.ac/problem/6266
 - name: Triples of Cows
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1334
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1334
+  - https://qoj.ac/problem/6267

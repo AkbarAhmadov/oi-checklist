@@ -1,9 +1,15 @@
 - name: Bootfall
   number: 1
-  link: https://oj.uz/problem/view/IZhO17_bootfall
+  links:
+  - https://oj.uz/problem/view/IZhO17_bootfall
+  - https://qoj.ac/problem/102
 - name: Money
   number: 2
-  link: https://oj.uz/problem/view/IZhO17_money
+  links:
+  - https://oj.uz/problem/view/IZhO17_money
+  - https://qoj.ac/problem/103
 - name: Longest beautiful sequence
   number: 3
-  link: https://oj.uz/problem/view/IZhO17_subsequence
+  links:
+  - https://oj.uz/problem/view/IZhO17_subsequence
+  - https://qoj.ac/problem/104

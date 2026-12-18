@@ -3,7 +3,11 @@
   link: https://qoj.ac/contest/238/problem/6978
 - name: Awesome Arrowland Adventure
   number: 2
-  link: https://oj.uz/problem/view/eJOI19_adventure
+  links:
+  - https://oj.uz/problem/view/eJOI19_adventure
+  - https://qoj.ac/problem/6979
 - name: Colouring a rectangle
   number: 3
-  link: https://oj.uz/problem/view/eJOI19_colouring
+  links:
+  - https://oj.uz/problem/view/eJOI19_colouring
+  - https://qoj.ac/problem/6980

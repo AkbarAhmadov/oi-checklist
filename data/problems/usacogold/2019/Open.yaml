@@ -1,9 +1,15 @@
 - name: Snakes
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=945
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=945
+  - https://qoj.ac/problem/20938
 - name: I Would Walk 500 Miles
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=946
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=946
+  - https://qoj.ac/problem/20939
 - name: Balancing Inversions
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=947
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=947
+  - https://qoj.ac/problem/20940

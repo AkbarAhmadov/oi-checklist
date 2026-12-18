@@ -1,9 +1,15 @@
 - name: Modern Art
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=744
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=744
+  - https://qoj.ac/problem/3498
 - name: Switch Grass
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=745
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=745
+  - https://qoj.ac/problem/3499
 - name: COWBASIC
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=746
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=746
+  - https://qoj.ac/problem/3500

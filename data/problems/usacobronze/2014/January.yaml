@@ -1,9 +1,15 @@
 - name: Ski Course Design
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=376
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=376
+  - https://qoj.ac/problem/21063
 - name: Bessie Slows Down
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=377
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=377
+  - https://qoj.ac/problem/21064
 - name: Balanced Teams
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=378
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=378
+  - https://qoj.ac/problem/21065

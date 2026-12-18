@@ -1,9 +1,15 @@
 - name: Transmitter
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/581905/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/581905/problem/A
+  - https://qoj.ac/problem/12131
 - name: Christmas tree
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/581905/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/581905/problem/B
+  - https://qoj.ac/problem/12132
 - name: Stylemaxxing
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/581905/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/581905/problem/C
+  - https://qoj.ac/problem/12133

@@ -1,9 +1,15 @@
 - name: Median Heap
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1473
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1473
+  - https://qoj.ac/problem/20893
 - name: Reachable Pairs
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1474
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1474
+  - https://qoj.ac/problem/20894
 - name: Photo Op
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1475
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1475
+  - https://qoj.ac/problem/20895

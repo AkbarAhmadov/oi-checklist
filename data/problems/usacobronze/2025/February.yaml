@@ -1,9 +1,15 @@
 - name: Reflection
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1491
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1491
+  - https://qoj.ac/problem/20896
 - name: Making Mexes
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1492
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1492
+  - https://qoj.ac/problem/20897
 - name: Printing Sequences
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1493
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1493
+  - https://qoj.ac/problem/20898

@@ -1,15 +1,25 @@
 - name: Magnus
   number: 1
-  link: https://qoj.ac/contest/2388/problem/13573
+  links:
+  - https://qoj.ac/contest/2388/problem/13573
+  - https://oj.uz/problem/view/COCI18_magnus
 - name: Pismo
   number: 2
-  link: https://qoj.ac/contest/2388/problem/13574
+  links:
+  - https://qoj.ac/contest/2388/problem/13574
+  - https://oj.uz/problem/view/COCI18_pismo
 - name: Sajam
   number: 3
-  link: https://qoj.ac/contest/2388/problem/13575
+  links:
+  - https://qoj.ac/contest/2388/problem/13575
+  - https://oj.uz/problem/view/COCI18_sajam
 - name: NLO
   number: 4
-  link: https://qoj.ac/contest/2388/problem/13576
+  links:
+  - https://qoj.ac/contest/2388/problem/13576
+  - https://oj.uz/problem/view/COCI18_nlo
 - name: Praktični
   number: 5
-  link: https://qoj.ac/contest/2388/problem/13577
+  links:
+  - https://qoj.ac/contest/2388/problem/13577
+  - https://oj.uz/problem/view/COCI18_prakticni

@@ -1,9 +1,15 @@
 - name: Googol
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=552
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=552
+  - https://qoj.ac/problem/21135
 - name: Palindromic Paths
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=553
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=553
+  - https://qoj.ac/problem/21136
 - name: Trapped in the Haybales (Gold)
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=554
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=554
+  - https://qoj.ac/problem/21137

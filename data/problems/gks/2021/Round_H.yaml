@@ -1,12 +1,20 @@
 - name: Transform the String
   number: 29
-  link: https://www.acmicpc.net/problem/23716
+  links:
+  - https://www.acmicpc.net/problem/23716
+  - https://qoj.ac/problem/24791
 - name: Painter
   number: 30
-  link: https://www.acmicpc.net/problem/23717
+  links:
+  - https://www.acmicpc.net/problem/23717
+  - https://qoj.ac/problem/24789
 - name: Silly Substitutions
   number: 31
-  link: https://www.acmicpc.net/problem/23718
+  links:
+  - https://www.acmicpc.net/problem/23718
+  - https://qoj.ac/problem/24790
 - name: Dependent Events
   number: 32
-  link: https://www.acmicpc.net/problem/23719
+  links:
+  - https://www.acmicpc.net/problem/23719
+  - https://qoj.ac/problem/24788

@@ -1,9 +1,15 @@
 - name: Minimizing Haybales
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1188
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1188
+  - https://qoj.ac/problem/2471
 - name: Counting Haybales
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1189
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1189
+  - https://qoj.ac/problem/2472
 - name: Multiple Choice Test
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1190
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1190
+  - https://qoj.ac/problem/2473

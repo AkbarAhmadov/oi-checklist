@@ -1,9 +1,15 @@
 - name: Berry Picking
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=990
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=990
+  - https://qoj.ac/problem/20953
 - name: Loan Repayment
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=991
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=991
+  - https://qoj.ac/problem/20954
 - name: Wormhole Sort
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=992
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=992
+  - https://qoj.ac/problem/20955

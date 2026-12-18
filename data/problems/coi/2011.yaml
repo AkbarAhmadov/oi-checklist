@@ -1,15 +1,25 @@
 - name: Sort
   number: 1
-  link: https://dmoj.ca/problem/coi10p1
+  links:
+  - https://dmoj.ca/problem/coi10p1
+  - https://qoj.ac/problem/18848
 - name: Telka
   number: 2
-  link: https://dmoj.ca/problem/coi10p2
+  links:
+  - https://dmoj.ca/problem/coi10p2
+  - https://qoj.ac/problem/18849
 - name: Rijeka
   number: 3
-  link: https://dmoj.ca/problem/coi10p3
+  links:
+  - https://dmoj.ca/problem/coi10p3
+  - https://qoj.ac/problem/18850
 - name: Kamion
   number: 4
-  link: https://dmoj.ca/problem/coi10p4
+  links:
+  - https://dmoj.ca/problem/coi10p4
+  - https://qoj.ac/problem/18851
 - name: Lovci
   number: 5
-  link: https://dmoj.ca/problem/coi10p5
+  links:
+  - https://dmoj.ca/problem/coi10p5
+  - https://qoj.ac/problem/18852

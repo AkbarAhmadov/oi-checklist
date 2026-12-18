@@ -1,9 +1,15 @@
 - name: Acowdemia I
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1131
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1131
+  - https://qoj.ac/problem/20761
 - name: Acowdemia II
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1132
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1132
+  - https://qoj.ac/problem/20762
 - name: Acowdemia III
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1133
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1133
+  - https://qoj.ac/problem/20763

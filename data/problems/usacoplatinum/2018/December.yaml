@@ -1,9 +1,15 @@
 - name: Balance Beam
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=864
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=864
+  - https://qoj.ac/problem/1697
 - name: Sort It Out
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=865
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=865
+  - https://qoj.ac/problem/1698
 - name: The Cow Gathering
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=866
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=866
+  - https://qoj.ac/problem/1699

@@ -1,9 +1,15 @@
 - name: Vacation Planning (gold)
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=364
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=364
+  - https://qoj.ac/problem/21376
 - name: Optimal Milking
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=365
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=365
+  - https://qoj.ac/problem/21377
 - name: The Bessie Shuffle (gold)
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=366
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=366
+  - https://qoj.ac/problem/21378

@@ -1,9 +1,15 @@
 - name: Planet Distance
   number: 7
-  link: https://www.acmicpc.net/problem/23959
+  links:
+  - https://www.acmicpc.net/problem/23959
+  - https://qoj.ac/problem/24680
 - name: Fairies and Witches
   number: 8
-  link: https://www.acmicpc.net/problem/23960
+  links:
+  - https://www.acmicpc.net/problem/23960
+  - https://qoj.ac/problem/24678
 - name: Kickstart Alarm
   number: 9
-  link: https://www.acmicpc.net/problem/23961
+  links:
+  - https://www.acmicpc.net/problem/23961
+  - https://qoj.ac/problem/24679

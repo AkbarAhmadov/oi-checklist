@@ -1,9 +1,15 @@
 - name: Ostriches
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/581908/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/581908/problem/A
+  - https://qoj.ac/problem/12134
 - name: Hikers
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/581908/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/581908/problem/B
+  - https://qoj.ac/problem/12135
 - name: Approximation
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/581908/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/581908/problem/C
+  - https://qoj.ac/problem/12136

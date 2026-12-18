@@ -1,9 +1,15 @@
 - name: Clumsy Cows
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=190
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=190
+  - https://qoj.ac/problem/21297
 - name: Distant Pastures
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=191
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=191
+  - https://qoj.ac/problem/21298
 - name: Balanced Cow Breeds
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=192
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=192
+  - https://qoj.ac/problem/21299

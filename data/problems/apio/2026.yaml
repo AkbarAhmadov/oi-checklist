@@ -2,11 +2,14 @@
   number: 1
   links:
   - https://qoj.ac/problem/17643
+  - https://oj.uz/problem/view/APIO26_bike
 - name: Navigation
   number: 2
   links:
   - https://qoj.ac/problem/17644
+  - https://oj.uz/problem/view/APIO26_navigation
 - name: Scallion Pancake Party
   number: 3
   links:
   - https://qoj.ac/problem/17645
+  - https://oj.uz/problem/view/APIO26_party

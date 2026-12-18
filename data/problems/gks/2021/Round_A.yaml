@@ -1,12 +1,20 @@
 - name: K-Goodness String
   number: 1
-  link: https://www.acmicpc.net/problem/22999
+  links:
+  - https://www.acmicpc.net/problem/22999
+  - https://qoj.ac/problem/24761
 - name: L Shaped Plots
   number: 2
-  link: https://www.acmicpc.net/problem/23000
+  links:
+  - https://www.acmicpc.net/problem/23000
+  - https://qoj.ac/problem/24762
 - name: Rabbit House
   number: 3
-  link: https://www.acmicpc.net/problem/23001
+  links:
+  - https://www.acmicpc.net/problem/23001
+  - https://qoj.ac/problem/24763
 - name: Checksum
   number: 4
-  link: https://www.acmicpc.net/problem/23002
+  links:
+  - https://www.acmicpc.net/problem/23002
+  - https://qoj.ac/problem/24760

@@ -1,9 +1,15 @@
 - name: CF Duels
   number: 1
-  link: https://qoj.ac/contest/1910/problem/10069
+  links:
+  - https://qoj.ac/contest/1910/problem/10069
+  - https://oj.uz/problem/view/eJOI24_cfduels
 - name: Sweets
   number: 2
-  link: https://qoj.ac/contest/1910/problem/10070
+  links:
+  - https://qoj.ac/contest/1910/problem/10070
+  - https://oj.uz/problem/view/eJOI24_sweets
 - name: Hora
   number: 3
-  link: https://qoj.ac/contest/1910/problem/10071
+  links:
+  - https://qoj.ac/contest/1910/problem/10071
+  - https://oj.uz/problem/view/eJOI24_hora

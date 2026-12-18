@@ -1,9 +1,15 @@
 - name: Cow Photography
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=100
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=100
+  - https://qoj.ac/problem/21254
 - name: Simplifying the Farm
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=101
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=101
+  - https://qoj.ac/problem/21255
 - name: Grass Planting
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=102
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=102
+  - https://qoj.ac/problem/21256

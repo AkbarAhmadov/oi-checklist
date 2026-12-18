@@ -1,15 +1,25 @@
 - name: Kemija
   number: 1
-  link: https://qoj.ac/contest/2336/problem/13385
+  links:
+  - https://qoj.ac/contest/2336/problem/13385
+  - https://oj.uz/problem/view/COCI22_kemija
 - name: Dijamant
   number: 2
-  link: https://qoj.ac/contest/2336/problem/13386
+  links:
+  - https://qoj.ac/contest/2336/problem/13386
+  - https://oj.uz/problem/view/COCI22_dijamant
 - name: Fliper
   number: 3
-  link: https://qoj.ac/contest/2336/problem/13387
+  links:
+  - https://qoj.ac/contest/2336/problem/13387
+  - https://oj.uz/problem/view/COCI22_fliper
 - name: Radio
   number: 4
-  link: https://qoj.ac/contest/2336/problem/13388
+  links:
+  - https://qoj.ac/contest/2336/problem/13388
+  - https://oj.uz/problem/view/COCI22_radio
 - name: Usmjeravanje
   number: 5
-  link: https://qoj.ac/contest/2336/problem/13389
+  links:
+  - https://qoj.ac/contest/2336/problem/13389
+  - https://oj.uz/problem/view/COCI22_usmjeravanje

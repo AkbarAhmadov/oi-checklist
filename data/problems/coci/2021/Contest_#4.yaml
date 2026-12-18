@@ -1,15 +1,25 @@
 - name: Autici
   number: 1
-  link: https://qoj.ac/contest/826/problem/2466
+  links:
+  - https://qoj.ac/contest/826/problem/2466
+  - https://oj.uz/problem/view/COCI22_autici
 - name: Autobus
   number: 2
-  link: https://qoj.ac/contest/826/problem/2467
+  links:
+  - https://qoj.ac/contest/826/problem/2467
+  - https://oj.uz/problem/view/COCI22_autobus
 - name: Izbori
   number: 3
-  link: https://qoj.ac/contest/826/problem/2468
+  links:
+  - https://qoj.ac/contest/826/problem/2468
+  - https://oj.uz/problem/view/COCI22_izbori
 - name: Parkovi
   number: 4
-  link: https://qoj.ac/contest/826/problem/2469
+  links:
+  - https://qoj.ac/contest/826/problem/2469
+  - https://oj.uz/problem/view/COCI22_parkovi
 - name: Šarenlist
   number: 5
-  link: https://qoj.ac/contest/826/problem/2470
+  links:
+  - https://qoj.ac/contest/826/problem/2470
+  - https://oj.uz/problem/view/COCI22_sarenlist

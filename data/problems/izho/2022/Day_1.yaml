@@ -1,9 +1,15 @@
 - name: Where is the legend?
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/369641/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/369641/problem/A
+  - https://qoj.ac/problem/3575
 - name: Zhylan.io
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/369641/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/369641/problem/B
+  - https://qoj.ac/problem/3576
 - name: Mansur vs Tima
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/369641/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/369641/problem/C
+  - https://qoj.ac/problem/3577

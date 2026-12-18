@@ -1,12 +1,20 @@
 - name: CERN
   number: 1
-  link: https://qoj.ac/problem/8894
+  links:
+  - https://qoj.ac/problem/8894
+  - https://oj.uz/problem/view/COI24_cern
 - name: Koreografija
   number: 2
-  link: https://qoj.ac/problem/8895
+  links:
+  - https://qoj.ac/problem/8895
+  - https://oj.uz/problem/view/COI24_koreografija
 - name: Ministarstvo
   number: 3
-  link: https://qoj.ac/problem/8896
+  links:
+  - https://qoj.ac/problem/8896
+  - https://oj.uz/problem/view/COI24_ministarstvo
 - name: Sirologija
   number: 4
-  link: https://qoj.ac/problem/8897
+  links:
+  - https://qoj.ac/problem/8897
+  - https://oj.uz/problem/view/COI24_sirologija

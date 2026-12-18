@@ -794,6 +794,105 @@ function getProblemEntry(id) {
   if (!Number.isFinite(numericId)) return void 0;
   return problemLookup.get(numericId);
 }
+let linkPopupAnchor = null;
+function getProblemLinks(problem) {
+  if (problem.links && typeof problem.links === 'object') {
+    return Object.entries(problem.links).map(([platform, url]) => ({
+      platform,
+      url,
+    }));
+  }
+  return problem.link
+    ? [{ platform: getPlatformFromLink(problem.link), url: problem.link }]
+    : [];
+}
+function closeStatusPopup() {
+  const popup = document.getElementById('status-popup');
+  if (!popup || !popup.classList.contains('show')) return;
+  if (currentCell) handlePopupClose(currentCell);
+  popup.classList.remove('show');
+  currentCell = null;
+}
+function closeLinkPopup() {
+  const popup = document.getElementById('link-popup');
+  if (popup) popup.classList.remove('show');
+  if (linkPopupAnchor) linkPopupAnchor.setAttribute('aria-expanded', 'false');
+  linkPopupAnchor = null;
+}
+function openLinkPopup(anchor, problem, links) {
+  const popup = document.getElementById('link-popup');
+  const list = document.getElementById('link-popup-list');
+  if (!popup || !list) return;
+  closeStatusPopup();
+  closeLinkPopup();
+  document.getElementById('link-popup-title').textContent = problem.name;
+  list.innerHTML = '';
+  for (const { platform, url } of links) {
+    const info = getPlatformInfo(platform);
+    const item = document.createElement('a');
+    item.className = 'link-popup-item';
+    item.href = url;
+    item.target = '_blank';
+    item.rel = 'noopener';
+    item.title = url;
+    if (info.icon) {
+      const img = document.createElement('img');
+      img.src = info.icon;
+      img.alt = '';
+      img.className = 'platform-icon';
+      item.appendChild(img);
+    } else {
+      const spacer = document.createElement('span');
+      spacer.className = 'platform-icon-placeholder';
+      item.appendChild(spacer);
+    }
+    item.appendChild(document.createTextNode(info.label));
+    item.addEventListener('click', () => closeLinkPopup());
+    list.appendChild(item);
+  }
+  const rect = (anchor.closest('td') || anchor).getBoundingClientRect();
+  const width = popup.offsetWidth;
+  const minLeft = window.scrollX + 8;
+  const maxLeft =
+    window.scrollX + document.documentElement.clientWidth - width - 8;
+  const centered = window.scrollX + rect.left + rect.width / 2 - width / 2;
+  popup.style.top = `${window.scrollY + rect.bottom + 5}px`;
+  popup.style.left = `${Math.max(minLeft, Math.min(centered, maxLeft))}px`;
+  popup.classList.add('show');
+  anchor.setAttribute('aria-expanded', 'true');
+  linkPopupAnchor = anchor;
+  list.querySelector('a')?.focus({ preventScroll: true });
+}
+function createProblemLink(problem) {
+  const links = getProblemLinks(problem);
+  const link = document.createElement('a');
+  link.href = problem.link;
+  link.target = '_blank';
+  link.textContent = problem.name;
+  if (links.length > 1) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.setAttribute('aria-expanded', 'false');
+  }
+  link.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (links.length < 2 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)
+      return;
+    e.preventDefault();
+    if (linkPopupAnchor === link) closeLinkPopup();
+    else openLinkPopup(link, problem, links);
+  });
+  return link;
+}
+document.addEventListener('click', (e) => {
+  const popup = document.getElementById('link-popup');
+  if (linkPopupAnchor && popup && !popup.contains(e.target)) closeLinkPopup();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !linkPopupAnchor) return;
+  const anchor = linkPopupAnchor;
+  closeLinkPopup();
+  anchor.focus();
+});
 async function loadProblems(from) {
   const yearMap = cachedProblemsData[from] || {};
   const container = document.getElementById(`${from.toLowerCase()}-container`);
@@ -917,12 +1016,7 @@ async function loadProblems(from) {
             cell.dataset.score = String(scoreValue);
             const scoreColor = getScoreColor(scoreValue, statusValue);
             if (scoreColor) cell.style.backgroundColor = scoreColor;
-            const link = document.createElement('a');
-            link.href = problem.link;
-            link.target = '_blank';
-            link.textContent = problem.name;
-            link.addEventListener('click', (e) => e.stopPropagation());
-            cell.appendChild(link);
+            cell.appendChild(createProblemLink(problem));
             cell.addEventListener('click', (e) => {
               if (areNotesEnabled()) {
                 currentCellForNotes = cell;
@@ -964,12 +1058,7 @@ async function loadProblems(from) {
             cell.dataset.score = String(scoreValue);
             const scoreColor = getScoreColor(scoreValue, statusValue);
             if (scoreColor) cell.style.backgroundColor = scoreColor;
-            const link = document.createElement('a');
-            link.href = problem.link;
-            link.target = '_blank';
-            link.textContent = problem.name;
-            link.addEventListener('click', (e) => e.stopPropagation());
-            cell.appendChild(link);
+            cell.appendChild(createProblemLink(problem));
             cell.addEventListener('click', (e) => {
               if (areNotesEnabled()) {
                 currentCellForNotes = cell;
@@ -1012,14 +1101,7 @@ async function loadProblems(from) {
         cell.dataset.score = String(scoreValue);
         const scoreColor = getScoreColor(scoreValue, statusValue);
         if (scoreColor) cell.style.backgroundColor = scoreColor;
-        const link = document.createElement('a');
-        link.href = problem.link;
-        link.target = '_blank';
-        link.textContent = problem.name;
-        link.addEventListener('click', (e) => {
-          e.stopPropagation();
-        });
-        cell.appendChild(link);
+        cell.appendChild(createProblemLink(problem));
         cell.addEventListener('click', (e) => {
           if (areNotesEnabled()) {
             currentCellForNotes = cell;
@@ -1090,14 +1172,7 @@ function loadProblemsWithDay(source, numDays, problemsPerDay = 3) {
           cell.dataset.score = String(scoreValue);
           const scoreColor = getScoreColor(scoreValue, statusValue);
           if (scoreColor) cell.style.backgroundColor = scoreColor;
-          const link = document.createElement('a');
-          link.href = problem.link;
-          link.target = '_blank';
-          link.textContent = problem.name;
-          link.addEventListener('click', (e) => {
-            e.stopPropagation();
-          });
-          cell.appendChild(link);
+          cell.appendChild(createProblemLink(problem));
           cell.addEventListener('click', (e) => {
             if (areNotesEnabled()) {
               currentCellForNotes = cell;

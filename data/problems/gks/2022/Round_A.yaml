@@ -1,12 +1,20 @@
 - name: Speed Typing
   number: 1
-  link: https://www.acmicpc.net/problem/24839
+  links:
+  - https://www.acmicpc.net/problem/24839
+  - https://qoj.ac/problem/24810
 - name: Challenge Nine
   number: 2
-  link: https://www.acmicpc.net/problem/24840
+  links:
+  - https://www.acmicpc.net/problem/24840
+  - https://qoj.ac/problem/24807
 - name: Palindrome Free Strings
   number: 3
-  link: https://www.acmicpc.net/problem/24841
+  links:
+  - https://www.acmicpc.net/problem/24841
+  - https://qoj.ac/problem/24809
 - name: Interesting Integers
   number: 4
-  link: https://www.acmicpc.net/problem/24842
+  links:
+  - https://www.acmicpc.net/problem/24842
+  - https://qoj.ac/problem/24808

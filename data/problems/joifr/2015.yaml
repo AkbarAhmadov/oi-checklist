@@ -12,4 +12,6 @@
   link: https://qoj.ac/problem/3154
 - name: Rampart
   number: 5
-  link: https://qoj.ac/problem/3155
+  links:
+  - https://qoj.ac/problem/3155
+  - https://oj.uz/problem/view/JOI15_walls

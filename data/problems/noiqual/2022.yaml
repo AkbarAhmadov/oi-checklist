@@ -1,9 +1,15 @@
 - name: L-Board
   number: 1
-  link: https://codebreaker.xyz/problem/lboard
+  links:
+  - https://codebreaker.xyz/problem/lboard
+  - https://qoj.ac/problem/23014
 - name: Tree Cutting
   number: 2
-  link: https://codebreaker.xyz/problem/treecutting
+  links:
+  - https://codebreaker.xyz/problem/treecutting
+  - https://qoj.ac/problem/23015
 - name: Dragonfly
   number: 3
-  link: https://codebreaker.xyz/problem/dragonfly
+  links:
+  - https://codebreaker.xyz/problem/dragonfly
+  - https://qoj.ac/problem/23016

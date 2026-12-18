@@ -1,9 +1,15 @@
 - name: Sequence Construction
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1518
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1518
+  - https://qoj.ac/problem/20908
 - name: Compatible Pairs
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1519
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1519
+  - https://qoj.ac/problem/20909
 - name: Ski Slope
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1520
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1520
+  - https://qoj.ac/problem/20910

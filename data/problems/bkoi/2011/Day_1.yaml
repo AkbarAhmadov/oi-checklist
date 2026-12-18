@@ -3,12 +3,15 @@
   links:
     - https://oj.uz/problem/view/balkan11_2circles
     - https://www.acmicpc.net/problem/5255
+    - https://qoj.ac/problem/286
 - name: decrypt
   number: 2
   links: 
     - https://www.acmicpc.net/problem/16476
+    - https://qoj.ac/problem/287
 - name: medians
   number: 3
   links: 
     - https://oj.uz/problem/view/balkan11_medians
     - https://www.acmicpc.net/problem/5256
+    - https://qoj.ac/problem/288

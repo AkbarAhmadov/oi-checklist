@@ -1,18 +1,30 @@
 - name: Karte
   number: 1
-  link: https://qoj.ac/contest/2630/problem/13750
+  links:
+  - https://qoj.ac/contest/2630/problem/13750
+  - https://oj.uz/problem/view/COCI15_karte
 - name: Akcija
   number: 2
-  link: https://qoj.ac/contest/2630/problem/13751
+  links:
+  - https://qoj.ac/contest/2630/problem/13751
+  - https://oj.uz/problem/view/COCI15_akcija
 - name: Baloni
   number: 3
-  link: https://qoj.ac/contest/2630/problem/13752
+  links:
+  - https://qoj.ac/contest/2630/problem/13752
+  - https://oj.uz/problem/view/COCI15_baloni
 - name: Topovi
   number: 4
-  link: https://qoj.ac/contest/2630/problem/13753
+  links:
+  - https://qoj.ac/contest/2630/problem/13753
+  - https://oj.uz/problem/view/COCI15_topovi
 - name: Relativnost
   number: 5
-  link: https://qoj.ac/contest/2630/problem/13754
+  links:
+  - https://qoj.ac/contest/2630/problem/13754
+  - https://oj.uz/problem/view/COCI15_relativnost
 - name: Uzastopni
   number: 6
-  link: https://qoj.ac/contest/2630/problem/13755
+  links:
+  - https://qoj.ac/contest/2630/problem/13755
+  - https://oj.uz/problem/view/COCI15_uzastopni

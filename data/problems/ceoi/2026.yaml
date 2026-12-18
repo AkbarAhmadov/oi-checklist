@@ -1,18 +1,30 @@
 - name: Birdwatchers
   number: 1
-  link: https://qoj.ac/problem/18997
+  links:
+  - https://qoj.ac/problem/18997
+  - https://oj.uz/problem/view/CEOI26_birdwatchers
 - name: DFS
   number: 2
-  link: https://qoj.ac/problem/18998
+  links:
+  - https://qoj.ac/problem/18998
+  - https://oj.uz/problem/view/CEOI26_dfs
 - name: Treasure Hunt
   number: 3
-  link: https://qoj.ac/problem/18999
+  links:
+  - https://qoj.ac/problem/18999
+  - https://oj.uz/problem/view/CEOI26_hunt
 - name: Flower Cutting
   number: 4
-  link: https://qoj.ac/problem/19000
+  links:
+  - https://qoj.ac/problem/19000
+  - https://oj.uz/problem/view/CEOI26_flowers
 - name: Towers
   number: 5
-  link: https://qoj.ac/problem/19001
+  links:
+  - https://qoj.ac/problem/19001
+  - https://oj.uz/problem/view/CEOI26_towers
 - name: Vim
   number: 6
-  link: https://qoj.ac/problem/19002
+  links:
+  - https://qoj.ac/problem/19002
+  - https://oj.uz/problem/view/CEOI26_vim

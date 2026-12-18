@@ -1,9 +1,15 @@
 - name: Hill
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/425650/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/425650/problem/A
+  - https://qoj.ac/problem/12119
 - name: Two tree
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/425650/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/425650/problem/B
+  - https://qoj.ac/problem/12120
 - name: Golf
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/425650/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/425650/problem/C
+  - https://qoj.ac/problem/12121

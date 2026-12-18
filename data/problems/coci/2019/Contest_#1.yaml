@@ -1,15 +1,25 @@
 - name: Trol
   number: 1
-  link: https://qoj.ac/contest/2380/problem/13425
+  links:
+  - https://qoj.ac/contest/2380/problem/13425
+  - https://oj.uz/problem/view/COCI19_trol
 - name: Lutrija
   number: 2
-  link: https://qoj.ac/contest/2380/problem/13426
+  links:
+  - https://qoj.ac/contest/2380/problem/13426
+  - https://oj.uz/problem/view/COCI19_lutrija
 - name: Džumbus
   number: 3
-  link: https://qoj.ac/contest/2380/problem/13427
+  links:
+  - https://qoj.ac/contest/2380/problem/13427
+  - https://oj.uz/problem/view/COCI19_dzumbus
 - name: Trobojnica
   number: 4
-  link: https://qoj.ac/contest/2380/problem/13428
+  links:
+  - https://qoj.ac/contest/2380/problem/13428
+  - https://oj.uz/problem/view/COCI19_trobojnica
 - name: Zoo
   number: 5
-  link: https://qoj.ac/contest/2380/problem/13429
+  links:
+  - https://qoj.ac/contest/2380/problem/13429
+  - https://oj.uz/problem/view/COCI19_zoo

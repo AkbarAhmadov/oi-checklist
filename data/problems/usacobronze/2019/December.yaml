@@ -1,9 +1,15 @@
 - name: Cow Gymnastics
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=963
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=963
+  - https://qoj.ac/problem/20941
 - name: Where Am I?
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=964
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=964
+  - https://qoj.ac/problem/20942
 - name: Livestock Lineup
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=965
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=965
+  - https://qoj.ac/problem/20943

@@ -1,15 +1,25 @@
 - name: Patkice
   number: 1
-  link: https://qoj.ac/contest/2330/problem/13395
+  links:
+  - https://qoj.ac/contest/2330/problem/13395
+  - https://oj.uz/problem/view/COCI20_patkice
 - name: Bajka
   number: 2
-  link: https://qoj.ac/contest/2330/problem/13396
+  links:
+  - https://qoj.ac/contest/2330/problem/13396
+  - https://oj.uz/problem/view/COCI20_bajka
 - name: 3D Histogram
   number: 3
-  link: https://qoj.ac/contest/2330/problem/13397
+  links:
+  - https://qoj.ac/contest/2330/problem/13397
+  - https://oj.uz/problem/view/COCI20_histogram
 - name: Papričice
   number: 4
-  link: https://qoj.ac/contest/2330/problem/13398
+  links:
+  - https://qoj.ac/contest/2330/problem/13398
+  - https://oj.uz/problem/view/COCI20_papricice
 - name: Tenis
   number: 5
-  link: https://qoj.ac/contest/2330/problem/13399
+  links:
+  - https://qoj.ac/contest/2330/problem/13399
+  - https://oj.uz/problem/view/COCI20_tenis

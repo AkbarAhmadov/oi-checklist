@@ -1,9 +1,15 @@
 - name: 'Sprinklers 2: Return of the Alfalfa'
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1044
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1044
+  - https://qoj.ac/problem/1995
 - name: Exercise
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1045
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1045
+  - https://qoj.ac/problem/1996
 - name: Circus
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1046
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1046
+  - https://qoj.ac/problem/1997

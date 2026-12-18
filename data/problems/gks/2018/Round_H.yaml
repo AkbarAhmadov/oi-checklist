@@ -1,9 +1,15 @@
 - name: Big Buttons
   number: 22
-  link: https://www.acmicpc.net/problem/23986
+  links:
+  - https://www.acmicpc.net/problem/23986
+  - https://qoj.ac/problem/24693
 - name: Mural
   number: 23
-  link: https://www.acmicpc.net/problem/23987
+  links:
+  - https://www.acmicpc.net/problem/23987
+  - https://qoj.ac/problem/24695
 - name: Let Me Count The Ways
   number: 24
-  link: https://www.acmicpc.net/problem/23988
+  links:
+  - https://www.acmicpc.net/problem/23988
+  - https://qoj.ac/problem/24694

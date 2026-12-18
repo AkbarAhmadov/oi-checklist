@@ -1,9 +1,15 @@
 - name: Bessla Motors
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1401
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1401
+  - https://qoj.ac/problem/20866
 - name: Milk Exchange
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1402
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1402
+  - https://qoj.ac/problem/20867
 - name: Quantum Moochanics
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1403
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1403
+  - https://qoj.ac/problem/20868

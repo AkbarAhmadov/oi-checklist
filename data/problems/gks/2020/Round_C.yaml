@@ -1,12 +1,20 @@
 - name: Countdown
   number: 9
-  link: https://www.acmicpc.net/problem/23905
+  links:
+  - https://www.acmicpc.net/problem/23905
+  - https://qoj.ac/problem/24732
 - name: Stable Wall
   number: 10
-  link: https://www.acmicpc.net/problem/23906
+  links:
+  - https://www.acmicpc.net/problem/23906
+  - https://qoj.ac/problem/24734
 - name: Perfect Subarray
   number: 11
-  link: https://www.acmicpc.net/problem/23907
+  links:
+  - https://www.acmicpc.net/problem/23907
+  - https://qoj.ac/problem/24733
 - name: Candies
   number: 12
-  link: https://www.acmicpc.net/problem/23908
+  links:
+  - https://www.acmicpc.net/problem/23908
+  - https://qoj.ac/problem/24731

@@ -1,9 +1,15 @@
 - name: Slingshot
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=816
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=816
+  - https://qoj.ac/problem/1498
 - name: New Barns
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=817
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=817
+  - https://qoj.ac/problem/1499
 - name: Cow Gymnasts
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=818
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=818
+  - https://qoj.ac/problem/1500

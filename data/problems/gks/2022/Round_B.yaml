@@ -1,12 +1,20 @@
 - name: Infinity Area
   number: 5
-  link: https://www.acmicpc.net/problem/25084
+  links:
+  - https://www.acmicpc.net/problem/25084
+  - https://qoj.ac/problem/24812
 - name: Palindromic Factors
   number: 6
-  link: https://www.acmicpc.net/problem/25085
+  links:
+  - https://www.acmicpc.net/problem/25085
+  - https://qoj.ac/problem/24813
 - name: Unlock the Padlock
   number: 7
-  link: https://www.acmicpc.net/problem/25086
+  links:
+  - https://www.acmicpc.net/problem/25086
+  - https://qoj.ac/problem/24814
 - name: Hamiltonian Tour
   number: 8
-  link: https://www.acmicpc.net/problem/25087
+  links:
+  - https://www.acmicpc.net/problem/25087
+  - https://qoj.ac/problem/24811

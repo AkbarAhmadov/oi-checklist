@@ -1,9 +1,15 @@
 - name: The Lost Cow
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=735
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=735
+  - https://qoj.ac/problem/21010
 - name: Bovine Genomics
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=736
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=736
+  - https://qoj.ac/problem/21011
 - name: Modern Art
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=737
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=737
+  - https://qoj.ac/problem/21012

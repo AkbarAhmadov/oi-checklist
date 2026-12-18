@@ -1,18 +1,30 @@
 - name: Cezar
   number: 1
-  link: https://qoj.ac/contest/2404/problem/13666
+  links:
+  - https://qoj.ac/contest/2404/problem/13666
+  - https://oj.uz/problem/view/COCI17_cezar
 - name: Tetris
   number: 2
-  link: https://qoj.ac/contest/2404/problem/13667
+  links:
+  - https://qoj.ac/contest/2404/problem/13667
+  - https://oj.uz/problem/view/COCI17_tetris
 - name: Lozinke
   number: 3
-  link: https://qoj.ac/contest/2404/problem/13668
+  links:
+  - https://qoj.ac/contest/2404/problem/13668
+  - https://oj.uz/problem/view/COCI17_lozinke
 - name: Hokej
   number: 4
-  link: https://qoj.ac/contest/2404/problem/13669
+  links:
+  - https://qoj.ac/contest/2404/problem/13669
+  - https://oj.uz/problem/view/COCI17_hokej
 - name: Deda
   number: 5
-  link: https://qoj.ac/contest/2404/problem/13670
+  links:
+  - https://qoj.ac/contest/2404/problem/13670
+  - https://oj.uz/problem/view/COCI17_deda
 - name: Plahte
   number: 6
-  link: https://qoj.ac/contest/2404/problem/13671
+  links:
+  - https://qoj.ac/contest/2404/problem/13671
+  - https://oj.uz/problem/view/COCI17_plahte

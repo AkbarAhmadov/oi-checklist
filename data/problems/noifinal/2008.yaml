@@ -3,27 +3,33 @@
   links:
   - https://codebreaker.xyz/problem/nprime
   - https://acmicpc.net/problem/9842
+  - https://qoj.ac/problem/23072
 - name: LVM
   number: 2
   links:
   - https://codebreaker.xyz/problem/lvm
   - https://acmicpc.net/problem/9843
+  - https://qoj.ac/problem/23074
 - name: Gecko
   number: 3
   links:
   - https://codebreaker.xyz/problem/gecko
   - https://acmicpc.net/problem/9844
+  - https://qoj.ac/problem/23075
 - name: Housing
   number: 4
   links:
   - https://acmicpc.net/problem/9845
+  - https://qoj.ac/problem/23077
 - name: Rank
   number: 5
   links:
   - https://codebreaker.xyz/problem/rank
   - https://acmicpc.net/problem/9846
+  - https://qoj.ac/problem/23078
 - name: 4sum
   number: 6
   links:
   - https://codebreaker.xyz/problem/4sum
   - https://acmicpc.net/problem/9847
+  - https://qoj.ac/problem/23079

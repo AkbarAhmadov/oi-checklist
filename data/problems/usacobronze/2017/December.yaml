@@ -1,9 +1,15 @@
 - name: Blocked Billboard
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=759
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=759
+  - https://qoj.ac/problem/21018
 - name: The Bovine Shuffle
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=760
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=760
+  - https://qoj.ac/problem/21019
 - name: Milk Measurement
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=761
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=761
+  - https://qoj.ac/problem/21020

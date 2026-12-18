@@ -1,9 +1,15 @@
 - name: Hay Bales
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=94
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=94
+  - https://qoj.ac/problem/21248
 - name: Cow Photography
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=95
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=95
+  - https://qoj.ac/problem/21249
 - name: Escaping the Farm
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=96
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=96
+  - https://qoj.ac/problem/21250

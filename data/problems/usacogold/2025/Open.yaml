@@ -1,9 +1,15 @@
 - name: Moo Decomposition
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1521
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1521
+  - https://qoj.ac/problem/20911
 - name: Election Queries
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1522
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1522
+  - https://qoj.ac/problem/20912
 - name: OohMoo Milk
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1523
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1523
+  - https://qoj.ac/problem/20913

@@ -1,9 +1,15 @@
 - name: Segments
   number: 1
-  link: https://oj.uz/problem/view/IZhO18_segments
+  links:
+  - https://oj.uz/problem/view/IZhO18_segments
+  - https://qoj.ac/problem/507
 - name: Nice sequence
   number: 2
-  link: https://oj.uz/problem/view/IZhO18_sequence
+  links:
+  - https://oj.uz/problem/view/IZhO18_sequence
+  - https://qoj.ac/problem/508
 - name: Birthday gift
   number: 3
-  link: https://oj.uz/problem/view/IZhO18_treearray
+  links:
+  - https://oj.uz/problem/view/IZhO18_treearray
+  - https://qoj.ac/problem/509

@@ -1,12 +1,20 @@
 - name: Smaller Strings
   number: 9
-  link: https://www.acmicpc.net/problem/23007
+  links:
+  - https://www.acmicpc.net/problem/23007
+  - https://qoj.ac/problem/24771
 - name: Alien Generator
   number: 10
-  link: https://www.acmicpc.net/problem/23008
+  links:
+  - https://www.acmicpc.net/problem/23008
+  - https://qoj.ac/problem/24768
 - name: Rock Paper Scissors
   number: 11
-  link: https://www.acmicpc.net/problem/23009
+  links:
+  - https://www.acmicpc.net/problem/23009
+  - https://qoj.ac/problem/24770
 - name: Binary Operator
   number: 12
-  link: https://www.acmicpc.net/problem/23010
+  links:
+  - https://www.acmicpc.net/problem/23010
+  - https://qoj.ac/problem/24769

@@ -1,9 +1,15 @@
 - name: Cow Curling
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=382
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=382
+  - https://qoj.ac/problem/21069
 - name: Building a Ski Course
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=383
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=383
+  - https://qoj.ac/problem/21070
 - name: Ski Course Rating
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=384
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=384
+  - https://qoj.ac/problem/21071

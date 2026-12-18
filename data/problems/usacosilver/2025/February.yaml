@@ -1,9 +1,15 @@
 - name: The Best Lineup
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1494
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1494
+  - https://qoj.ac/problem/20899
 - name: Vocabulary Quiz
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1495
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1495
+  - https://qoj.ac/problem/20900
 - name: Transforming Pairs
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1496
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1496
+  - https://qoj.ac/problem/20901

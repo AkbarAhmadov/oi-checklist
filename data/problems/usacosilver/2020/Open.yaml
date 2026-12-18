@@ -1,9 +1,15 @@
 - name: Social Distancing
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1038
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1038
+  - https://qoj.ac/problem/20971
 - name: Cereal
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1039
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1039
+  - https://qoj.ac/problem/20972
 - name: The Moo Particle
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1040
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1040
+  - https://qoj.ac/problem/20973

@@ -1,6 +1,10 @@
 - name: Bovine Genomics
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=741
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=741
+  - https://qoj.ac/problem/21016
 - name: Modern Art 2
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=743
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=743
+  - https://qoj.ac/problem/21017

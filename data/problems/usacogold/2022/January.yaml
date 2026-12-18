@@ -1,9 +1,15 @@
 - name: Drought
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1185
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1185
+  - https://qoj.ac/problem/20785
 - name: Farm Updates
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1186
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1186
+  - https://qoj.ac/problem/20786
 - name: Tests for Haybales
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1187
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1187
+  - https://qoj.ac/problem/20787

@@ -1,9 +1,15 @@
 - name: Redistricting
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=900
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=900
+  - https://qoj.ac/problem/1700
 - name: Exercise Route
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=901
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=901
+  - https://qoj.ac/problem/1701
 - name: Train Tracking 2
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=902
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=902
+  - https://qoj.ac/problem/1702

@@ -1,12 +1,20 @@
 - name: Hiperprostor
   number: 1
-  link: https://dmoj.ca/problem/coi12p1
+  links:
+  - https://dmoj.ca/problem/coi12p1
+  - https://qoj.ac/problem/18840
 - name: Rotacije
   number: 2
-  link: https://dmoj.ca/problem/coi12p2
+  links:
+  - https://dmoj.ca/problem/coi12p2
+  - https://qoj.ac/problem/18841
 - name: Snjeguljica
   number: 3
-  link: https://dmoj.ca/problem/coi12p3
+  links:
+  - https://dmoj.ca/problem/coi12p3
+  - https://qoj.ac/problem/18842
 - name: Spijuni
   number: 4
-  link: https://dmoj.ca/problem/coi12p4
+  links:
+  - https://dmoj.ca/problem/coi12p4
+  - https://qoj.ac/problem/18843

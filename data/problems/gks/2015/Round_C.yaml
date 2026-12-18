@@ -1,12 +1,20 @@
 - name: gRanks
   number: 9
-  link: https://www.acmicpc.net/problem/12059
+  links:
+  - https://www.acmicpc.net/problem/12059
+  - https://qoj.ac/problem/24620
 - name: gFiles
   number: 10
-  link: https://www.acmicpc.net/problem/12061
+  links:
+  - https://www.acmicpc.net/problem/12061
+  - https://qoj.ac/problem/24617
 - name: gGames
   number: 11
-  link: https://www.acmicpc.net/problem/12063
+  links:
+  - https://www.acmicpc.net/problem/12063
+  - https://qoj.ac/problem/24618
 - name: gMatrix
   number: 12
-  link: https://www.acmicpc.net/problem/12065
+  links:
+  - https://www.acmicpc.net/problem/12065
+  - https://qoj.ac/problem/24619

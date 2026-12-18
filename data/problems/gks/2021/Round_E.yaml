@@ -1,12 +1,20 @@
 - name: Shuffled Anagrams
   number: 17
-  link: https://www.acmicpc.net/problem/23015
+  links:
+  - https://www.acmicpc.net/problem/23015
+  - https://qoj.ac/problem/24779
 - name: Birthday Cake
   number: 18
-  link: https://www.acmicpc.net/problem/23016
+  links:
+  - https://www.acmicpc.net/problem/23016
+  - https://qoj.ac/problem/24776
 - name: Palindromic Crossword
   number: 19
-  link: https://www.acmicpc.net/problem/23017
+  links:
+  - https://www.acmicpc.net/problem/23017
+  - https://qoj.ac/problem/24778
 - name: Increasing Sequence Card Game
   number: 20
-  link: https://www.acmicpc.net/problem/23018
+  links:
+  - https://www.acmicpc.net/problem/23018
+  - https://qoj.ac/problem/24777

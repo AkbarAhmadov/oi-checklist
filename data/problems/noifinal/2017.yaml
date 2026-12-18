@@ -3,23 +3,28 @@
   links:
   - https://oj.uz/problem/view/NOI17_bestplace
   - https://acmicpc.net/problem/19704
+  - https://qoj.ac/problem/13956
 - name: Roadside Advertisements
   number: 2
   links:
   - https://oj.uz/problem/view/NOI17_roadsideadverts
   - https://acmicpc.net/problem/19705
+  - https://qoj.ac/problem/13957
 - name: Hotspot
   number: 3
   links:
   - https://oj.uz/problem/view/NOI17_hotspot
   - https://acmicpc.net/problem/19706
+  - https://qoj.ac/problem/13958
 - name: RMQ
   number: 4
   links:
   - https://oj.uz/problem/view/NOI17_rmq
   - https://acmicpc.net/problem/19707
+  - https://qoj.ac/problem/13959
 - name: I want to be the very best too!
   number: 5
   links:
   - https://oj.uz/problem/view/NOI17_pokemonmaster
   - https://acmicpc.net/problem/19708
+  - https://qoj.ac/problem/13960

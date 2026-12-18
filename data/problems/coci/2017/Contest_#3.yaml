@@ -1,18 +1,30 @@
 - name: Aron
   number: 1
-  link: https://qoj.ac/contest/2406/problem/13678
+  links:
+  - https://qoj.ac/contest/2406/problem/13678
+  - https://oj.uz/problem/view/COCI17_aron
 - name: Programiranje
   number: 2
-  link: https://qoj.ac/contest/2406/problem/13679
+  links:
+  - https://qoj.ac/contest/2406/problem/13679
+  - https://oj.uz/problem/view/COCI17_programiranje
 - name: Retro
   number: 3
-  link: https://qoj.ac/contest/2406/problem/13680
+  links:
+  - https://qoj.ac/contest/2406/problem/13680
+  - https://oj.uz/problem/view/COCI17_retro
 - name: Portal
   number: 4
-  link: https://qoj.ac/contest/2406/problem/13681
+  links:
+  - https://qoj.ac/contest/2406/problem/13681
+  - https://oj.uz/problem/view/COCI17_portal
 - name: Dojave
   number: 5
-  link: https://qoj.ac/contest/2406/problem/13682
+  links:
+  - https://qoj.ac/contest/2406/problem/13682
+  - https://oj.uz/problem/view/COCI17_dojave
 - name: Sažetak
   number: 6
-  link: https://qoj.ac/contest/2406/problem/13683
+  links:
+  - https://qoj.ac/contest/2406/problem/13683
+  - https://oj.uz/problem/view/COCI17_sazetak

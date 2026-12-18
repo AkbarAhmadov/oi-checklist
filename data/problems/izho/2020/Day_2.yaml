@@ -1,9 +1,15 @@
 - name: DNA dictionary
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/265827/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/265827/problem/A
+  - https://qoj.ac/problem/12110
 - name: KazHackStan
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/265827/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/265827/problem/B
+  - https://qoj.ac/problem/12111
 - name: Queries
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/265827/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/265827/problem/C
+  - https://qoj.ac/problem/12112

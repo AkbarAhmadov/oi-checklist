@@ -1,9 +1,15 @@
 - name: MooBuzz
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=966
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=966
+  - https://qoj.ac/problem/20944
 - name: Meetings
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=967
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=967
+  - https://qoj.ac/problem/20945
 - name: Milk Visits
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=968
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=968
+  - https://qoj.ac/problem/20946

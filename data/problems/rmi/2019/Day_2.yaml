@@ -1,9 +1,15 @@
 - name: Fishing Game
   number: 1
-  link: https://qoj.ac/contest/28/problem/90
+  links:
+  - https://qoj.ac/contest/28/problem/90
+  - https://oj.uz/problem/view/RMI19_fishing
 - name: Secret Permutation
   number: 2
-  link: https://qoj.ac/contest/28/problem/91
+  links:
+  - https://qoj.ac/contest/28/problem/91
+  - https://oj.uz/problem/view/RMI19_permutation
 - name: Santa Claus
   number: 3
-  link: https://qoj.ac/contest/28/problem/92
+  links:
+  - https://qoj.ac/contest/28/problem/92
+  - https://oj.uz/problem/view/RMI19_santa

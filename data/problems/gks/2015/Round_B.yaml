@@ -1,12 +1,20 @@
 - name: Travel
   number: 5
-  link: https://www.acmicpc.net/problem/12067
+  links:
+  - https://www.acmicpc.net/problem/12067
+  - https://qoj.ac/problem/24616
 - name: gWheels
   number: 6
-  link: https://www.acmicpc.net/problem/12069
+  links:
+  - https://www.acmicpc.net/problem/12069
+  - https://qoj.ac/problem/24615
 - name: gNumbers
   number: 7
-  link: https://www.acmicpc.net/problem/12071
+  links:
+  - https://www.acmicpc.net/problem/12071
+  - https://qoj.ac/problem/24614
 - name: Albocede DNA
   number: 8
-  link: https://www.acmicpc.net/problem/12073
+  links:
+  - https://www.acmicpc.net/problem/12073
+  - https://qoj.ac/problem/24613

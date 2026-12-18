@@ -1,24 +1,38 @@
 - name: Ferris Wheel
   number: 1
-  link: https://qoj.ac/problem/18247
+  links:
+  - https://qoj.ac/problem/18247
+  - https://oj.uz/problem/view/EGOI26_ferriswheel
 - name: Ovenmasters
   number: 2
-  link: https://qoj.ac/problem/18248
+  links:
+  - https://qoj.ac/problem/18248
+  - https://oj.uz/problem/view/EGOI26_ovenmasters
 - name: Biscuits
   number: 3
-  link: https://qoj.ac/problem/18249
+  links:
+  - https://qoj.ac/problem/18249
+  - https://oj.uz/problem/view/EGOI26_biscuits
 - name: Census
   number: 4
   link: https://qoj.ac/problem/18250
 - name: Watering Plants
   number: 5
-  link: https://qoj.ac/problem/18251
+  links:
+  - https://qoj.ac/problem/18251
+  - https://oj.uz/problem/view/EGOI26_wateringplants
 - name: Cakes
   number: 6
-  link: https://qoj.ac/problem/18252
+  links:
+  - https://qoj.ac/problem/18252
+  - https://oj.uz/problem/view/EGOI26_cakes
 - name: Fox Families
   number: 7
-  link: https://qoj.ac/problem/18253
+  links:
+  - https://qoj.ac/problem/18253
+  - https://oj.uz/problem/view/EGOI26_foxfamilies
 - name: Seating Plan
   number: 8
-  link: https://qoj.ac/problem/18254
+  links:
+  - https://qoj.ac/problem/18254
+  - https://oj.uz/problem/view/EGOI26_seatingplan

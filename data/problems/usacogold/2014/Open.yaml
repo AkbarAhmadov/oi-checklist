@@ -1,9 +1,15 @@
 - name: Fair Photography
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=436
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=436
+  - https://qoj.ac/problem/21096
 - name: Cow Optics
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=437
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=437
+  - https://qoj.ac/problem/21097
 - name: Code Breaking
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=438
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=438
+  - https://qoj.ac/problem/21098

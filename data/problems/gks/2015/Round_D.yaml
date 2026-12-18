@@ -1,12 +1,20 @@
 - name: Dynamic Grid
   number: 13
-  link: https://www.acmicpc.net/problem/12051
+  links:
+  - https://www.acmicpc.net/problem/12051
+  - https://qoj.ac/problem/24621
 - name: gBalloon
   number: 14
-  link: https://www.acmicpc.net/problem/12053
+  links:
+  - https://www.acmicpc.net/problem/12053
+  - https://qoj.ac/problem/24622
 - name: IP Address Summarization
   number: 15
-  link: https://www.acmicpc.net/problem/12055
+  links:
+  - https://www.acmicpc.net/problem/12055
+  - https://qoj.ac/problem/24623
 - name: Virtual Rabbit
   number: 16
-  link: https://www.acmicpc.net/problem/12057
+  links:
+  - https://www.acmicpc.net/problem/12057
+  - https://qoj.ac/problem/24624

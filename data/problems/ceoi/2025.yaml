@@ -1,18 +1,30 @@
 - name: Boardgame Expo
   number: 1
-  link: https://qoj.ac/problem/14051
+  links:
+  - https://qoj.ac/problem/14051
+  - https://oj.uz/problem/view/CEOI25_boardgames
 - name: Highest
   number: 2
-  link: https://qoj.ac/problem/14052
+  links:
+  - https://qoj.ac/problem/14052
+  - https://oj.uz/problem/view/CEOI25_highest
 - name: Lawnmower
   number: 3
-  link: https://qoj.ac/problem/14053
+  links:
+  - https://qoj.ac/problem/14053
+  - https://oj.uz/problem/view/CEOI25_lawnmower
 - name: Equalmex
   number: 4
-  link: https://qoj.ac/problem/14054
+  links:
+  - https://qoj.ac/problem/14054
+  - https://oj.uz/problem/view/CEOI25_equalmex
 - name: Splits
   number: 5
-  link: https://qoj.ac/problem/14055
+  links:
+  - https://qoj.ac/problem/14055
+  - https://oj.uz/problem/view/CEOI25_splits
 - name: Theseus
   number: 6
-  link: https://qoj.ac/problem/14056
+  links:
+  - https://qoj.ac/problem/14056
+  - https://oj.uz/problem/view/CEOI25_theseus

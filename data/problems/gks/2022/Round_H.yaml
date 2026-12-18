@@ -1,12 +1,20 @@
 - name: Running in Circles
   number: 29
-  link: https://www.acmicpc.net/problem/26436
+  links:
+  - https://www.acmicpc.net/problem/26436
+  - https://qoj.ac/problem/24838
 - name: Magical Well Of Lilies
   number: 30
-  link: https://www.acmicpc.net/problem/26437
+  links:
+  - https://www.acmicpc.net/problem/26437
+  - https://qoj.ac/problem/24837
 - name: Electricity
   number: 31
-  link: https://www.acmicpc.net/problem/26438
+  links:
+  - https://www.acmicpc.net/problem/26438
+  - https://qoj.ac/problem/24835
 - name: Level Design
   number: 32
-  link: https://www.acmicpc.net/problem/26439
+  links:
+  - https://www.acmicpc.net/problem/26439
+  - https://qoj.ac/problem/24836

@@ -1,12 +1,20 @@
 - name: Super 2048
   number: 1
-  link: https://www.acmicpc.net/problem/12209
+  links:
+  - https://www.acmicpc.net/problem/12209
+  - https://qoj.ac/problem/24593
 - name: Seven-segment Display
   number: 2
-  link: https://www.acmicpc.net/problem/12207
+  links:
+  - https://www.acmicpc.net/problem/12207
+  - https://qoj.ac/problem/24592
 - name: Cut Tiles
   number: 3
-  link: https://www.acmicpc.net/problem/12213
+  links:
+  - https://www.acmicpc.net/problem/12213
+  - https://qoj.ac/problem/24591
 - name: Addition
   number: 4
-  link: https://www.acmicpc.net/problem/12211
+  links:
+  - https://www.acmicpc.net/problem/12211
+  - https://qoj.ac/problem/24590

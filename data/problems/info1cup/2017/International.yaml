@@ -2,15 +2,19 @@
   number: 1
   links:
       - https://oj.uz/problem/view/info1cup17_eastereggs
+      - https://qoj.ac/problem/4717
 - name: XOR Sum 
   number: 2
   links:
       - https://oj.uz/problem/view/info1cup17_xorsum
+      - https://qoj.ac/problem/4718
 - name: Binary Subsequences
   number: 3
   links:
       - https://oj.uz/problem/view/info1cup17_binary
+      - https://qoj.ac/problem/4719
 - name: Permutation Recovery
   number: 4
   links:
       - https://oj.uz/problem/view/info1cup17_permutation
+      - https://qoj.ac/problem/4720

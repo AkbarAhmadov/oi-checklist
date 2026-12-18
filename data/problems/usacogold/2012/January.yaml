@@ -1,9 +1,15 @@
 - name: Video Game
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=109
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=109
+  - https://qoj.ac/problem/21263
 - name: Cow Run
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=110
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=110
+  - https://qoj.ac/problem/21264
 - name: Bovine Alliance
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=111
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=111
+  - https://qoj.ac/problem/21265

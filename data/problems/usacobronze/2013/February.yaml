@@ -1,9 +1,15 @@
 - name: Message Relay
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=241
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=241
+  - https://qoj.ac/problem/21333
 - name: Cow Crossings
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=242
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=242
+  - https://qoj.ac/problem/21334
 - name: Perimeter
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=243
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=243
+  - https://qoj.ac/problem/21335

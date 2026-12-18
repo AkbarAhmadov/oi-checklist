@@ -1,9 +1,15 @@
 - name: United Cows of Farmer John
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1140
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1140
+  - https://qoj.ac/problem/2022
 - name: Routing Schemes
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1141
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1141
+  - https://qoj.ac/problem/2023
 - name: Balanced Subsets
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1142
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1142
+  - https://qoj.ac/problem/2024

@@ -1,9 +1,15 @@
 - name: Timeline
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1017
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1017
+  - https://qoj.ac/problem/20965
 - name: Help Yourself
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1018
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1018
+  - https://qoj.ac/problem/20966
 - name: Delegation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1019
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1019
+  - https://qoj.ac/problem/20967

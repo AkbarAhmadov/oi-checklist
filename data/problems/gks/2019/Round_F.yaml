@@ -1,9 +1,15 @@
 - name: Flattening
   number: 16
-  link: https://www.acmicpc.net/problem/23944
+  links:
+  - https://www.acmicpc.net/problem/23944
+  - https://qoj.ac/problem/24714
 - name: Teach Me
   number: 17
-  link: https://www.acmicpc.net/problem/23945
+  links:
+  - https://www.acmicpc.net/problem/23945
+  - https://qoj.ac/problem/24716
 - name: Spectating Villages
   number: 18
-  link: https://www.acmicpc.net/problem/23946
+  links:
+  - https://www.acmicpc.net/problem/23946
+  - https://qoj.ac/problem/24715

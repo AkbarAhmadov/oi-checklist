@@ -1,9 +1,13 @@
 - name: XOR Sort
   number: 1
-  link: https://oj.uz/problem/view/eJOI20_xorsort
+  links:
+  - https://oj.uz/problem/view/eJOI20_xorsort
+  - https://qoj.ac/problem/6984
 - name: Card Trick
   number: 2
   link: https://qoj.ac/contest/240/problem/6985
 - name: Dots and Boxes
   number: 3
-  link: https://oj.uz/problem/view/eJOI20_game
+  links:
+  - https://oj.uz/problem/view/eJOI20_game
+  - https://qoj.ac/problem/6986

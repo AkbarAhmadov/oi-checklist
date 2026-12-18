@@ -1,9 +1,15 @@
 - name: Redistributing Gifts
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1206
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1206
+  - https://qoj.ac/problem/20791
 - name: Robot Instructions
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1207
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1207
+  - https://qoj.ac/problem/20792
 - name: Email Filing
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1208
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1208
+  - https://qoj.ac/problem/20793

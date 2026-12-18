@@ -1,12 +1,20 @@
 - name: Cows in a Row
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=130
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=130
+  - https://qoj.ac/problem/21284
 - name: Three Lines
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=131
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=131
+  - https://qoj.ac/problem/21285
 - name: Islands
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=132
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=132
+  - https://qoj.ac/problem/21286
 - name: Unlocking Blocks
   number: 4
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=133
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=133
+  - https://qoj.ac/problem/21287

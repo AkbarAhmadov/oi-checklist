@@ -2,23 +2,29 @@
   number: 1
   links:
   - https://acmicpc.net/problem/9884
+  - https://qoj.ac/problem/23041
 - name: Claws
   number: 2
   links:
   - https://acmicpc.net/problem/9885
+  - https://qoj.ac/problem/23051
 - name: E-Casino
   number: 3
   links:
   - https://acmicpc.net/problem/9886
+  - https://qoj.ac/problem/23088
 - name: Genome
   number: 4
   links:
   - https://acmicpc.net/problem/9887
+  - https://qoj.ac/problem/23053
 - name: Fludtown
   number: 5
   links:
   - https://acmicpc.net/problem/9888
+  - https://qoj.ac/problem/23052
 - name: Heng
   number: 6
   links:
   - https://acmicpc.net/problem/9889
+  - https://qoj.ac/problem/23089

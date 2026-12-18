@@ -2,23 +2,29 @@
   number: 1
   links:
   - https://acmicpc.net/problem/9890
+  - https://qoj.ac/problem/23054
 - name: Rect
   number: 2
   links:
   - https://acmicpc.net/problem/9891
+  - https://qoj.ac/problem/23055
 - name: Width
   number: 3
   links:
   - https://acmicpc.net/problem/9892
+  - https://qoj.ac/problem/23056
 - name: Paths
   number: 4
   links:
   - https://acmicpc.net/problem/9893
+  - https://qoj.ac/problem/23057
 - name: Pair
   number: 5
   links:
   - https://acmicpc.net/problem/9894
+  - https://qoj.ac/problem/23058
 - name: Word
   number: 6
   links:
   - https://acmicpc.net/problem/9895
+  - https://qoj.ac/problem/23059

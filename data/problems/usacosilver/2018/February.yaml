@@ -1,9 +1,15 @@
 - name: Rest Stops
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=810
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=810
+  - https://qoj.ac/problem/21039
 - name: Snow Boots
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=811
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=811
+  - https://qoj.ac/problem/21040
 - name: Teleportation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=812
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=812
+  - https://qoj.ac/problem/21041

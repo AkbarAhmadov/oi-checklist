@@ -1,12 +1,24 @@
 - name: Čvenk
   number: 1
-  link: https://dmoj.ca/problem/coi14p1
+  links:
+  - https://dmoj.ca/problem/coi14p1
+  - https://oj.uz/problem/view/COI15_cvenk
+  - https://qoj.ac/problem/18832
 - name: Kovanice
   number: 2
-  link: https://dmoj.ca/problem/coi14p2
+  links:
+  - https://dmoj.ca/problem/coi14p2
+  - https://oj.uz/problem/view/COI15_kovanice
+  - https://qoj.ac/problem/18833
 - name: Ogledala
   number: 3
-  link: https://dmoj.ca/problem/coi14p3
+  links:
+  - https://dmoj.ca/problem/coi14p3
+  - https://oj.uz/problem/view/COI15_ogledala
+  - https://qoj.ac/problem/18834
 - name: Sir
   number: 4
-  link: https://dmoj.ca/problem/coi14p4
+  links:
+  - https://dmoj.ca/problem/coi14p4
+  - https://oj.uz/problem/view/COI15_sir
+  - https://qoj.ac/problem/18835

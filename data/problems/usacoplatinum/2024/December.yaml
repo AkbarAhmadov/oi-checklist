@@ -1,9 +1,15 @@
 - name: All Pairs Similarity
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1452
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1452
+  - https://qoj.ac/problem/10958
 - name: It's Mooin' Time
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1453
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1453
+  - https://qoj.ac/problem/10959
 - name: Maximize Minimum Difference
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1454
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1454
+  - https://qoj.ac/problem/10960

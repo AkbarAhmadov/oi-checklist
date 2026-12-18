@@ -1,9 +1,15 @@
 - name: Find and Replace
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1278
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1278
+  - https://qoj.ac/problem/20818
 - name: Following Directions
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1279
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1279
+  - https://qoj.ac/problem/20819
 - name: Moo Route
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1280
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1280
+  - https://qoj.ac/problem/20820

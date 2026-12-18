@@ -2,11 +2,14 @@
   number: 4
   links:
       - https://qoj.ac/contest/746/problem/2709
+      - https://oj.uz/problem/view/CCO21_day2problem1
 - name: Bread First Search
   number: 5
   links:
       - https://qoj.ac/contest/746/problem/2710
+      - https://oj.uz/problem/view/CCO21_day2problem2
 - name: Loop Town
   number: 6
   links:
       - https://qoj.ac/contest/746/problem/2711
+      - https://oj.uz/problem/view/CCO21_day2problem3

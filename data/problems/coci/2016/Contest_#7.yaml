@@ -1,18 +1,30 @@
 - name: Baza
   number: 1
-  link: https://qoj.ac/contest/2479/problem/13744
+  links:
+  - https://qoj.ac/contest/2479/problem/13744
+  - https://oj.uz/problem/view/COCI17_baza
 - name: Uzastopni
   number: 2
-  link: https://qoj.ac/contest/2479/problem/13745
+  links:
+  - https://qoj.ac/contest/2479/problem/13745
+  - https://oj.uz/problem/view/COCI17_uzastopni
 - name: Igra
   number: 3
-  link: https://qoj.ac/contest/2479/problem/13746
+  links:
+  - https://qoj.ac/contest/2479/problem/13746
+  - https://oj.uz/problem/view/COCI17_igra
 - name: Poklon
   number: 4
-  link: https://qoj.ac/contest/2479/problem/13747
+  links:
+  - https://qoj.ac/contest/2479/problem/13747
+  - https://oj.uz/problem/view/COCI17_poklon7
 - name: Paralelogrami
   number: 5
-  link: https://qoj.ac/contest/2479/problem/13748
+  links:
+  - https://qoj.ac/contest/2479/problem/13748
+  - https://oj.uz/problem/view/COCI17_paralelogrami
 - name: Klavir
   number: 6
-  link: https://qoj.ac/contest/2479/problem/13749
+  links:
+  - https://qoj.ac/contest/2479/problem/13749
+  - https://oj.uz/problem/view/COCI17_klavir

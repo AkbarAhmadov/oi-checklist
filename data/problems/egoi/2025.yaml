@@ -1,24 +1,40 @@
 - name: Gift Boxes
   number: 1
-  link: https://qoj.ac/contest/2343/problem/13165
+  links:
+  - https://qoj.ac/contest/2343/problem/13165
+  - https://oj.uz/problem/view/EGOI25_giftboxes
 - name: Dark Ride
   number: 2
-  link: https://qoj.ac/contest/2343/problem/13166
+  links:
+  - https://qoj.ac/contest/2343/problem/13166
+  - https://oj.uz/problem/view/EGOI25_darkride
 - name: Monster-Go
   number: 3
-  link: https://qoj.ac/contest/2343/problem/13167
+  links:
+  - https://qoj.ac/contest/2343/problem/13167
+  - https://oj.uz/problem/view/EGOI25_monstergo
 - name: Wind Turbines
   number: 4
-  link: https://qoj.ac/contest/2343/problem/13168
+  links:
+  - https://qoj.ac/contest/2343/problem/13168
+  - https://oj.uz/problem/view/EGOI25_windturbines
 - name: A String Problem
   number: 5
-  link: https://qoj.ac/contest/2344/problem/13169
+  links:
+  - https://qoj.ac/contest/2344/problem/13169
+  - https://oj.uz/problem/view/EGOI25_stringproblem
 - name: Currents
   number: 6
-  link: https://qoj.ac/contest/2344/problem/13170
+  links:
+  - https://qoj.ac/contest/2344/problem/13170
+  - https://oj.uz/problem/view/EGOI25_currents
 - name: IMO
   number: 7
-  link: https://qoj.ac/contest/2344/problem/13171
+  links:
+  - https://qoj.ac/contest/2344/problem/13171
+  - https://oj.uz/problem/view/EGOI25_imo
 - name: Laser Strike
   number: 8
-  link: https://qoj.ac/contest/2344/problem/13172
+  links:
+  - https://qoj.ac/contest/2344/problem/13172
+  - https://oj.uz/problem/view/EGOI25_laserstrike

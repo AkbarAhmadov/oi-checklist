@@ -1,9 +1,15 @@
 - name: Milk Pumping
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=969
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=969
+  - https://qoj.ac/problem/20947
 - name: Milk Visits
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=970
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=970
+  - https://qoj.ac/problem/20948
 - name: Moortal Cowmbat
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=971
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=971
+  - https://qoj.ac/problem/20949

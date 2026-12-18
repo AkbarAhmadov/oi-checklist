@@ -1,9 +1,15 @@
 - name: Sum Zero
   number: 1
-  link: https://qoj.ac/contest/169/problem/150
+  links:
+  - https://qoj.ac/contest/169/problem/150
+  - https://oj.uz/problem/view/RMI20_sumzero
 - name: Nice Lines
   number: 2
-  link: https://qoj.ac/contest/169/problem/151
+  links:
+  - https://qoj.ac/contest/169/problem/151
+  - https://oj.uz/problem/view/RMI20_nicelines
 - name: Arboras
   number: 3
-  link: https://qoj.ac/contest/169/problem/152
+  links:
+  - https://qoj.ac/contest/169/problem/152
+  - https://oj.uz/problem/view/RMI20_arboras

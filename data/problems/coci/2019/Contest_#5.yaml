@@ -1,15 +1,25 @@
 - name: Emacs
   number: 1
-  link: https://qoj.ac/contest/2384/problem/13490
+  links:
+  - https://qoj.ac/contest/2384/problem/13490
+  - https://oj.uz/problem/view/COCI20_emacs
 - name: Političari
   number: 2
-  link: https://qoj.ac/contest/2384/problem/13491
+  links:
+  - https://qoj.ac/contest/2384/problem/13491
+  - https://oj.uz/problem/view/COCI20_politicari
 - name: Matching
   number: 3
-  link: https://qoj.ac/contest/2384/problem/13492
+  links:
+  - https://qoj.ac/contest/2384/problem/13492
+  - https://oj.uz/problem/view/COCI20_matching
 - name: Putovanje
   number: 4
-  link: https://qoj.ac/contest/2384/problem/13493
+  links:
+  - https://qoj.ac/contest/2384/problem/13493
+  - https://oj.uz/problem/view/COCI20_putovanje
 - name: Zapina
   number: 5
-  link: https://qoj.ac/contest/2384/problem/13494
+  links:
+  - https://qoj.ac/contest/2384/problem/13494
+  - https://oj.uz/problem/view/COCI20_zapina

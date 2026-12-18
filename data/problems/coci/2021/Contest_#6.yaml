@@ -1,15 +1,25 @@
 - name: Med
   number: 1
-  link: https://qoj.ac/contest/2337/problem/13390
+  links:
+  - https://qoj.ac/contest/2337/problem/13390
+  - https://oj.uz/problem/view/COCI22_med
 - name: Zemljište
   number: 2
-  link: https://qoj.ac/contest/2337/problem/13391
+  links:
+  - https://qoj.ac/contest/2337/problem/13391
+  - https://oj.uz/problem/view/COCI22_zemljiste
 - name: Naboj
   number: 3
-  link: https://qoj.ac/contest/2337/problem/13392
+  links:
+  - https://qoj.ac/contest/2337/problem/13392
+  - https://oj.uz/problem/view/COCI22_naboj
 - name: Palindromi
   number: 4
-  link: https://qoj.ac/contest/2337/problem/13393
+  links:
+  - https://qoj.ac/contest/2337/problem/13393
+  - https://oj.uz/problem/view/COCI22_palindromi
 - name: Superpozicija
   number: 5
-  link: https://qoj.ac/contest/2337/problem/13394
+  links:
+  - https://qoj.ac/contest/2337/problem/13394
+  - https://oj.uz/problem/view/COCI22_superpozicija

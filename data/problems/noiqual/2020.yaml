@@ -1,12 +1,20 @@
 - name: Cryptography
   number: 1
-  link: https://oj.uz/problem/view/NOI20_crypto
+  links:
+  - https://oj.uz/problem/view/NOI20_crypto
+  - https://qoj.ac/problem/23115
 - name: Fuel Station
   number: 2
-  link: https://oj.uz/problem/view/NOI20_fuelstation
+  links:
+  - https://oj.uz/problem/view/NOI20_fuelstation
+  - https://qoj.ac/problem/23117
 - name: Relay Marathon
   number: 3
-  link: https://oj.uz/problem/view/NOI20_relaymarathon
+  links:
+  - https://oj.uz/problem/view/NOI20_relaymarathon
+  - https://qoj.ac/problem/23118
 - name: Firefighting
   number: 4
-  link: https://oj.uz/problem/view/NOI20_firefighting
+  links:
+  - https://oj.uz/problem/view/NOI20_firefighting
+  - https://qoj.ac/problem/23116

@@ -1,12 +1,20 @@
 - name: Lazy Spelling Bee
   number: 17
-  link: https://www.acmicpc.net/problem/12043
+  links:
+  - https://www.acmicpc.net/problem/12043
+  - https://qoj.ac/problem/24625
 - name: Robot Rock Band
   number: 18
-  link: https://www.acmicpc.net/problem/12045
+  links:
+  - https://www.acmicpc.net/problem/12045
+  - https://qoj.ac/problem/24627
 - name: Not So Random
   number: 19
-  link: https://www.acmicpc.net/problem/12047
+  links:
+  - https://www.acmicpc.net/problem/12047
+  - https://qoj.ac/problem/24626
 - name: Sums of Sums
   number: 20
-  link: https://www.acmicpc.net/problem/12049
+  links:
+  - https://www.acmicpc.net/problem/12049
+  - https://qoj.ac/problem/24628

@@ -1,9 +1,15 @@
 - name: Rope Folding
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=112
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=112
+  - https://qoj.ac/problem/21266
 - name: Overplanting
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=113
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=113
+  - https://qoj.ac/problem/21267
 - name: Moo
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=114
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=114
+  - https://qoj.ac/problem/21268

@@ -2,15 +2,19 @@
   number: 1
   links:
       - https://oj.uz/problem/view/info1cup18_maxcomp
+      - https://qoj.ac/problem/4726
 - name: DEL13
   number: 2
   links: 
     - https://oj.uz/problem/view/info1cup18_del13
+    - https://qoj.ac/problem/4727
 - name: Hidden Sequence
   number: 3
   links:
       - https://oj.uz/problem/view/info1cup18_hidden
+      - https://qoj.ac/problem/4728
 - name: Balanced Tree
   number: 4
   links:
       - https://oj.uz/problem/view/info1cup18_balancedtree
+      - https://qoj.ac/problem/4729

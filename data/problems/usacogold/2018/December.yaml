@@ -1,9 +1,15 @@
 - name: Fine Dining
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=861
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=861
+  - https://qoj.ac/problem/21060
 - name: Cowpatibility
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=862
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=862
+  - https://qoj.ac/problem/21061
 - name: Teamwork
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=863
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=863
+  - https://qoj.ac/problem/21062

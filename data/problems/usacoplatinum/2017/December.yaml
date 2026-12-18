@@ -1,9 +1,15 @@
 - name: Standing Out from the Herd
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=768
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=768
+  - https://qoj.ac/problem/1492
 - name: Push a Box
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=769
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=769
+  - https://qoj.ac/problem/1493
 - name: Greedy Gift Takers
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=770
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=770
+  - https://qoj.ac/problem/1494

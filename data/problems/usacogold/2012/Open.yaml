@@ -1,9 +1,15 @@
 - name: Tied Down
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=137
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=137
+  - https://qoj.ac/problem/21291
 - name: Bookshelf
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=138
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=138
+  - https://qoj.ac/problem/21292
 - name: Balanced Cow Subsets
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=139
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=139
+  - https://qoj.ac/problem/21293

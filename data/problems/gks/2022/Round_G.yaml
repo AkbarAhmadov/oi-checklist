@@ -1,12 +1,20 @@
 - name: Walktober
   number: 25
-  link: https://www.acmicpc.net/problem/26432
+  links:
+  - https://www.acmicpc.net/problem/26432
+  - https://qoj.ac/problem/24834
 - name: Curling
   number: 26
-  link: https://www.acmicpc.net/problem/26433
+  links:
+  - https://www.acmicpc.net/problem/26433
+  - https://qoj.ac/problem/24831
 - name: Happy Subarrays
   number: 27
-  link: https://www.acmicpc.net/problem/26434
+  links:
+  - https://www.acmicpc.net/problem/26434
+  - https://qoj.ac/problem/24833
 - name: Cute Little Butterfly
   number: 28
-  link: https://www.acmicpc.net/problem/26435
+  links:
+  - https://www.acmicpc.net/problem/26435
+  - https://qoj.ac/problem/24832

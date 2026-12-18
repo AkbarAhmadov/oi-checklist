@@ -1,9 +1,15 @@
 - name: Mirrors
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=223
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=223
+  - https://qoj.ac/problem/21324
 - name: Painting the Fence
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=224
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=224
+  - https://qoj.ac/problem/21325
 - name: Liars and Truth Tellers
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=225
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=225
+  - https://qoj.ac/problem/21326

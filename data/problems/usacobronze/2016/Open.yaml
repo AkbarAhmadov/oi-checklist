@@ -1,9 +1,15 @@
 - name: Diamond Collector
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=639
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=639
+  - https://qoj.ac/problem/21174
 - name: Bull in a China Shop
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=640
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=640
+  - https://qoj.ac/problem/21175
 - name: Field Reduction
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=641
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=641
+  - https://qoj.ac/problem/21176

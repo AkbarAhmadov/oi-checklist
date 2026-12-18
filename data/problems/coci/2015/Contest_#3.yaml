@@ -1,18 +1,28 @@
 - name: Pot
   number: 1
-  link: https://qoj.ac/contest/2632/problem/13762
+  links:
+  - https://qoj.ac/contest/2632/problem/13762
+  - https://oj.uz/problem/view/COCI15_pot
 - name: Esej
   number: 2
-  link: https://qoj.ac/contest/2632/problem/13763
+  links:
+  - https://qoj.ac/contest/2632/problem/13763
+  - https://oj.uz/problem/view/COCI15_esej
 - name: Molekule
   number: 3
   link: https://qoj.ac/contest/2632/problem/13764
 - name: Slon
   number: 4
-  link: https://qoj.ac/contest/2632/problem/13765
+  links:
+  - https://qoj.ac/contest/2632/problem/13765
+  - https://oj.uz/problem/view/COCI15_slon
 - name: Nekameleoni
   number: 5
-  link: https://qoj.ac/contest/2632/problem/13766
+  links:
+  - https://qoj.ac/contest/2632/problem/13766
+  - https://oj.uz/problem/view/COCI15_nekameleoni
 - name: Domino
   number: 6
-  link: https://qoj.ac/contest/2632/problem/13767
+  links:
+  - https://qoj.ac/contest/2632/problem/13767
+  - https://oj.uz/problem/view/COCI15_domino

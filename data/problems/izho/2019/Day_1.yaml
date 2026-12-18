@@ -1,9 +1,15 @@
 - name: Red-blue table
   number: 1
-  link: https://oj.uz/problem/view/IZhO19_stones
+  links:
+  - https://oj.uz/problem/view/IZhO19_stones
+  - https://qoj.ac/problem/12101
 - name: Hedgehog Daniyar and Algorithms
   number: 2
-  link: https://oj.uz/problem/view/IZhO19_sortbooks
+  links:
+  - https://oj.uz/problem/view/IZhO19_sortbooks
+  - https://qoj.ac/problem/12102
 - name: Intergalactic ship
   number: 3
-  link: https://oj.uz/problem/view/IZhO19_xorsum
+  links:
+  - https://oj.uz/problem/view/IZhO19_xorsum
+  - https://qoj.ac/problem/12103

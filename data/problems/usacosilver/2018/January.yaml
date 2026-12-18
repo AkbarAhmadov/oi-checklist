@@ -1,9 +1,15 @@
 - name: Lifeguards
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=786
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=786
+  - https://qoj.ac/problem/21030
 - name: Rental Service
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=787
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=787
+  - https://qoj.ac/problem/21031
 - name: MooTube
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=788
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=788
+  - https://qoj.ac/problem/21032

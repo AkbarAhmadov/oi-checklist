@@ -1,9 +1,15 @@
 - name: Empty Stalls
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=346
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=346
+  - https://qoj.ac/problem/21367
 - name: Line of Sight
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=347
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=347
+  - https://qoj.ac/problem/21368
 - name: No Change
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=348
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=348
+  - https://qoj.ac/problem/21369

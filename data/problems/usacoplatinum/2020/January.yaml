@@ -1,9 +1,15 @@
 - name: Cave Paintings
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=996
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=996
+  - https://qoj.ac/problem/1912
 - name: Non-Decreasing Subsequences
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=997
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=997
+  - https://qoj.ac/problem/1913
 - name: Falling Portals
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=998
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=998
+  - https://qoj.ac/problem/1914

@@ -1,9 +1,15 @@
 - name: X or What?
   number: 10
-  link: https://www.acmicpc.net/problem/23938
+  links:
+  - https://www.acmicpc.net/problem/23938
+  - https://qoj.ac/problem/24710
 - name: Latest Guests
   number: 11
-  link: https://www.acmicpc.net/problem/23939
+  links:
+  - https://www.acmicpc.net/problem/23939
+  - https://qoj.ac/problem/24709
 - name: Food Stalls
   number: 12
-  link: https://www.acmicpc.net/problem/23940
+  links:
+  - https://www.acmicpc.net/problem/23940
+  - https://qoj.ac/problem/24708

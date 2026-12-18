@@ -1,9 +1,15 @@
 - name: Paint by Rectangles
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1212
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1212
+  - https://qoj.ac/problem/2853
 - name: Sleeping in Class
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1213
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1213
+  - https://qoj.ac/problem/2854
 - name: Phone Numbers
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1214
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1214
+  - https://qoj.ac/problem/2855

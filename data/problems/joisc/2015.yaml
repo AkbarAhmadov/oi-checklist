@@ -1,6 +1,8 @@
 - name: Copy and Paste 2
   number: 1
-  link: https://qoj.ac/problem/1203
+  links:
+  - https://qoj.ac/problem/1203
+  - https://oj.uz/problem/view/JOI15_copypaste2
 - name: En-JOI-able Logo Design
   number: 2
   link: https://qoj.ac/problem/1204
@@ -12,19 +14,29 @@
   link: https://qoj.ac/problem/1206
 - name: Building 3
   number: 5
-  link: https://qoj.ac/problem/1207
+  links:
+  - https://qoj.ac/problem/1207
+  - https://oj.uz/problem/view/JOI15_building3
 - name: Keys
   number: 6
-  link: https://qoj.ac/problem/1208
+  links:
+  - https://qoj.ac/problem/1208
+  - https://oj.uz/problem/view/JOI15_keys
 - name: Road Development
   number: 7
-  link: https://qoj.ac/problem/1209
+  links:
+  - https://qoj.ac/problem/1209
+  - https://oj.uz/problem/view/JOI15_road_development
 - name: AAQQZ
   number: 8
-  link: https://qoj.ac/problem/1210
+  links:
+  - https://qoj.ac/problem/1210
+  - https://oj.uz/problem/view/JOI15_aaqqz
 - name: Card Game Is Great Fun
   number: 9
-  link: https://qoj.ac/problem/1211
+  links:
+  - https://qoj.ac/problem/1211
+  - https://oj.uz/problem/view/JOI15_cardgame2
 - name: Navigation
   number: 10
   link: https://qoj.ac/problem/1212
@@ -33,4 +45,6 @@
   link: https://qoj.ac/problem/1213
 - name: Limited Memory
   number: 12
-  link: https://qoj.ac/problem/1214
+  links:
+  - https://qoj.ac/problem/1214
+  - https://oj.uz/problem/view/JOI15_memory

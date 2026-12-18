@@ -1,9 +1,15 @@
 - name: Climbers
   number: 1
-  link: https://qoj.ac/contest/25/problem/193
+  links:
+  - https://qoj.ac/contest/25/problem/193
+  - https://oj.uz/problem/view/RMI18_climbers
 - name: Password
   number: 2
-  link: https://qoj.ac/contest/25/problem/194
+  links:
+  - https://qoj.ac/contest/25/problem/194
+  - https://oj.uz/problem/view/RMI18_password
 - name: Traffickers
   number: 3
-  link: https://qoj.ac/contest/25/problem/195
+  links:
+  - https://qoj.ac/contest/25/problem/195
+  - https://oj.uz/problem/view/RMI18_traffickers

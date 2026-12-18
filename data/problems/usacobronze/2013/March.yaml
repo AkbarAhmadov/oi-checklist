@@ -1,9 +1,15 @@
 - name: Cow Race
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=259
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=259
+  - https://qoj.ac/problem/21342
 - name: Breed Proximity
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=260
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=260
+  - https://qoj.ac/problem/21343
 - name: Breed Assignment
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=261
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=261
+  - https://qoj.ac/problem/21344

@@ -1,12 +1,20 @@
 - name: Retype
   number: 29
-  link: https://www.acmicpc.net/problem/23925
+  links:
+  - https://www.acmicpc.net/problem/23925
+  - https://qoj.ac/problem/24753
 - name: Boring Numbers
   number: 30
-  link: https://www.acmicpc.net/problem/23926
+  links:
+  - https://www.acmicpc.net/problem/23926
+  - https://qoj.ac/problem/24751
 - name: Rugby
   number: 31
-  link: https://www.acmicpc.net/problem/23927
+  links:
+  - https://www.acmicpc.net/problem/23927
+  - https://qoj.ac/problem/24754
 - name: Friends
   number: 32
-  link: https://www.acmicpc.net/problem/23928
+  links:
+  - https://www.acmicpc.net/problem/23928
+  - https://qoj.ac/problem/24752

@@ -1,9 +1,15 @@
 - name: Bucket Brigade
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=939
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=939
+  - https://qoj.ac/problem/20932
 - name: Milk Factory
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=940
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=940
+  - https://qoj.ac/problem/20933
 - name: Cow Evolution
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=941
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=941
+  - https://qoj.ac/problem/20934

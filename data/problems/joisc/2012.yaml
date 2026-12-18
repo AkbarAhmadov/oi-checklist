@@ -12,10 +12,14 @@
   link: https://qoj.ac/problem/12611
 - name: Constellation
   number: 5
-  link: https://qoj.ac/problem/12612
+  links:
+  - https://qoj.ac/problem/12612
+  - https://oj.uz/problem/view/JOI12_constellation
 - name: Rotate
   number: 6
-  link: https://qoj.ac/problem/12613
+  links:
+  - https://qoj.ac/problem/12613
+  - https://oj.uz/problem/view/JOI12_rotate
 - name: Fortune Telling
   number: 7
   link: https://qoj.ac/problem/12614
@@ -33,4 +37,6 @@
   link: https://qoj.ac/problem/12618
 - name: Invitation
   number: 12
-  link: https://qoj.ac/problem/12619
+  links:
+  - https://qoj.ac/problem/12619
+  - https://oj.uz/problem/view/JOI12_invitation

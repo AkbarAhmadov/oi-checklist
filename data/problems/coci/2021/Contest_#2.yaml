@@ -1,15 +1,25 @@
 - name: Kaučuk
   number: 1
-  link: https://qoj.ac/contest/2223/problem/13355
+  links:
+  - https://qoj.ac/contest/2223/problem/13355
+  - https://oj.uz/problem/view/COCI21_kaucuk
 - name: Kutije
   number: 2
-  link: https://qoj.ac/contest/2223/problem/13356
+  links:
+  - https://qoj.ac/contest/2223/problem/13356
+  - https://oj.uz/problem/view/COCI21_kutije
 - name: Hiperkocka
   number: 3
-  link: https://qoj.ac/contest/2223/problem/13357
+  links:
+  - https://qoj.ac/contest/2223/problem/13357
+  - https://oj.uz/problem/view/COCI21_hiperkocka
 - name: Magneti
   number: 4
-  link: https://qoj.ac/contest/2223/problem/13358
+  links:
+  - https://qoj.ac/contest/2223/problem/13358
+  - https://oj.uz/problem/view/COCI21_magneti
 - name: Osumnjičeni
   number: 5
-  link: https://qoj.ac/contest/2223/problem/13359
+  links:
+  - https://qoj.ac/contest/2223/problem/13359
+  - https://oj.uz/problem/view/COCI21_osumnjiceni

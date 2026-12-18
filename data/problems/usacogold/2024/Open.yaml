@@ -1,9 +1,15 @@
 - name: Cowreography
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1425
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1425
+  - https://qoj.ac/problem/20875
 - name: Grass Segments
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1426
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1426
+  - https://qoj.ac/problem/20876
 - name: Smaller Averages
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1427
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1427
+  - https://qoj.ac/problem/20877

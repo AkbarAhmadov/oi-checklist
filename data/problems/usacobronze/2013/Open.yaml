@@ -1,12 +1,20 @@
 - name: Bovine Ballet
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=278
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=278
+  - https://qoj.ac/problem/21351
 - name: Blink
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=279
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=279
+  - https://qoj.ac/problem/21352
 - name: Photo
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=280
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=280
+  - https://qoj.ac/problem/21353
 - name: Haywire
   number: 4
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=281
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=281
+  - https://qoj.ac/problem/21354

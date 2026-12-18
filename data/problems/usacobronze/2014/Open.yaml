@@ -1,9 +1,15 @@
 - name: Odometer
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=430
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=430
+  - https://qoj.ac/problem/21090
 - name: Fair Photography
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=431
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=431
+  - https://qoj.ac/problem/21091
 - name: Decorating the Pastures
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=432
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=432
+  - https://qoj.ac/problem/21092

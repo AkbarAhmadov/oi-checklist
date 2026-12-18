@@ -1,12 +1,20 @@
 - name: Image Labeler
   number: 13
-  link: https://www.acmicpc.net/problem/26420
+  links:
+  - https://www.acmicpc.net/problem/26420
+  - https://qoj.ac/problem/24819
 - name: Maximum Gain
   number: 14
-  link: https://www.acmicpc.net/problem/26421
+  links:
+  - https://www.acmicpc.net/problem/26421
+  - https://qoj.ac/problem/24820
 - name: Touchbar Typing
   number: 15
-  link: https://www.acmicpc.net/problem/26422
+  links:
+  - https://www.acmicpc.net/problem/26422
+  - https://qoj.ac/problem/24822
 - name: Suspects and Witnesses
   number: 16
-  link: https://www.acmicpc.net/problem/26423
+  links:
+  - https://www.acmicpc.net/problem/26423
+  - https://qoj.ac/problem/24821

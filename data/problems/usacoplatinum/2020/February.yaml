@@ -1,9 +1,15 @@
 - name: Delegation
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1020
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1020
+  - https://qoj.ac/problem/1992
 - name: Equilateral Triangles
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1021
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1021
+  - https://qoj.ac/problem/1993
 - name: Help Yourself
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1022
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1022
+  - https://qoj.ac/problem/1994

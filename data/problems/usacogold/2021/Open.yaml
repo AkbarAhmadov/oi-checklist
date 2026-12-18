@@ -1,9 +1,15 @@
 - name: United Cows of Farmer John
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1137
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1137
+  - https://qoj.ac/problem/20767
 - name: Portals
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1138
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1138
+  - https://qoj.ac/problem/20768
 - name: Permutation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1139
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1139
+  - https://qoj.ac/problem/20769

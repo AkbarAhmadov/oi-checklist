@@ -1,9 +1,15 @@
 - name: Lifeguards
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=792
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=792
+  - https://qoj.ac/problem/1495
 - name: Cow at Large
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=793
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=793
+  - https://qoj.ac/problem/1496
 - name: Sprinklers
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=794
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=794
+  - https://qoj.ac/problem/1497

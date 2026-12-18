@@ -1,9 +1,15 @@
 - name: Astral Superposition
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1467
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1467
+  - https://qoj.ac/problem/20887
 - name: It's Mooin' Time II
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1468
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1468
+  - https://qoj.ac/problem/20888
 - name: Cow Checkups
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1469
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1469
+  - https://qoj.ac/problem/20889

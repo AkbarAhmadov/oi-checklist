@@ -1,9 +1,15 @@
 - name: Walking in Manhattan
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1377
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1377
+  - https://qoj.ac/problem/20857
 - name: Cowmpetency
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1378
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1378
+  - https://qoj.ac/problem/20858
 - name: Nap Sort
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1379
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1379
+  - https://qoj.ac/problem/20859

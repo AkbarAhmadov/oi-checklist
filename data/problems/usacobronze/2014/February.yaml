@@ -1,9 +1,15 @@
 - name: Mirror Field
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=394
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=394
+  - https://qoj.ac/problem/21072
 - name: Auto-Complete
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=395
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=395
+  - https://qoj.ac/problem/21073
 - name: Secret Code
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=396
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=396
+  - https://qoj.ac/problem/21074

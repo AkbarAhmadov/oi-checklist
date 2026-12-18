@@ -1,9 +1,15 @@
 - name: Out of Sorts
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=840
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=840
+  - https://qoj.ac/problem/16863
 - name: Train Tracking
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=841
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=841
+  - https://qoj.ac/problem/16864
 - name: Disruption
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=842
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=842
+  - https://qoj.ac/problem/16865

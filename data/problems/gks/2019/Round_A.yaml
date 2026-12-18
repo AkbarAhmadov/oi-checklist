@@ -1,9 +1,15 @@
 - name: Training
   number: 1
-  link: https://www.acmicpc.net/problem/23929
+  links:
+  - https://www.acmicpc.net/problem/23929
+  - https://qoj.ac/problem/24701
 - name: Parcels
   number: 2
-  link: https://www.acmicpc.net/problem/23930
+  links:
+  - https://www.acmicpc.net/problem/23930
+  - https://qoj.ac/problem/24700
 - name: Contention
   number: 3
-  link: https://www.acmicpc.net/problem/23931
+  links:
+  - https://www.acmicpc.net/problem/23931
+  - https://qoj.ac/problem/24699

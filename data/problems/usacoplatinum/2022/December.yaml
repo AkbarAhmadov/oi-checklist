@@ -1,9 +1,15 @@
 - name: Breakdown
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1260
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1260
+  - https://qoj.ac/problem/5336
 - name: Making Friends
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1261
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1261
+  - https://qoj.ac/problem/5337
 - name: Palindromes
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1262
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1262
+  - https://qoj.ac/problem/5338

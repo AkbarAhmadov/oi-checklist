@@ -1,9 +1,15 @@
 - name: Atoms
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/425651/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/425651/problem/A
+  - https://qoj.ac/problem/12122
 - name: Tree game
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/425651/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/425651/problem/B
+  - https://qoj.ac/problem/12123
 - name: Researchers
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/425651/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/425651/problem/C
+  - https://qoj.ac/problem/12124

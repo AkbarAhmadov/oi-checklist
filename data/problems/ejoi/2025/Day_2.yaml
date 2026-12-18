@@ -3,7 +3,11 @@
   link: https://qoj.ac/contest/2518/problem/14298
 - name: Reactions
   number: 2
-  link: https://qoj.ac/contest/2518/problem/14299
+  links:
+  - https://qoj.ac/contest/2518/problem/14299
+  - https://oj.uz/problem/view/eJOI25_reactions
 - name: Vacation
   number: 3
-  link: https://qoj.ac/contest/2518/problem/14300
+  links:
+  - https://qoj.ac/contest/2518/problem/14300
+  - https://oj.uz/problem/view/eJOI25_vacation

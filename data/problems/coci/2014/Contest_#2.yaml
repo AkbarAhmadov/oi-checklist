@@ -1,15 +1,23 @@
 - name: Mobitel
   number: 1
-  link: https://qoj.ac/contest/2883/problem/16362
+  links:
+  - https://qoj.ac/contest/2883/problem/16362
+  - https://oj.uz/problem/view/COCI14_mobitel
 - name: Utrka
   number: 2
-  link: https://qoj.ac/contest/2883/problem/16363
+  links:
+  - https://qoj.ac/contest/2883/problem/16363
+  - https://oj.uz/problem/view/COCI14_utrka
 - name: Studentsko
   number: 3
-  link: https://qoj.ac/contest/2883/problem/16364
+  links:
+  - https://qoj.ac/contest/2883/problem/16364
+  - https://oj.uz/problem/view/COCI14_studentsko
 - name: Bob
   number: 4
-  link: https://qoj.ac/contest/2883/problem/16365
+  links:
+  - https://qoj.ac/contest/2883/problem/16365
+  - https://oj.uz/problem/view/COCI14_bob
 - name: Šuma
   number: 5
   link: https://qoj.ac/contest/2883/problem/16366

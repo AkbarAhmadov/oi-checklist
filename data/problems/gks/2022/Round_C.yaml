@@ -1,12 +1,20 @@
 - name: New Password
   number: 9
-  link: https://www.acmicpc.net/problem/26416
+  links:
+  - https://www.acmicpc.net/problem/26416
+  - https://qoj.ac/problem/24816
 - name: Range Partition
   number: 10
-  link: https://www.acmicpc.net/problem/26417
+  links:
+  - https://www.acmicpc.net/problem/26417
+  - https://qoj.ac/problem/24818
 - name: Ants on a Stick
   number: 11
-  link: https://www.acmicpc.net/problem/26418
+  links:
+  - https://www.acmicpc.net/problem/26418
+  - https://qoj.ac/problem/24815
 - name: Palindromic Deletions
   number: 12
-  link: https://www.acmicpc.net/problem/26419
+  links:
+  - https://www.acmicpc.net/problem/26419
+  - https://qoj.ac/problem/24817

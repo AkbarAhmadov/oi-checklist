@@ -1,9 +1,15 @@
 - name: Candies
   number: 10
-  link: https://www.acmicpc.net/problem/23962
+  links:
+  - https://www.acmicpc.net/problem/23962
+  - https://qoj.ac/problem/24681
 - name: Paragliding
   number: 11
-  link: https://www.acmicpc.net/problem/23963
+  links:
+  - https://www.acmicpc.net/problem/23963
+  - https://qoj.ac/problem/24683
 - name: Funniest Word Search
   number: 12
-  link: https://www.acmicpc.net/problem/23964
+  links:
+  - https://www.acmicpc.net/problem/23964
+  - https://qoj.ac/problem/24682

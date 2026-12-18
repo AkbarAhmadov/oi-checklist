@@ -1,9 +1,15 @@
 - name: Stone Game
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1113
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1113
+  - https://qoj.ac/problem/20758
 - name: Modern Art 3
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1114
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1114
+  - https://qoj.ac/problem/20759
 - name: Count the Cows
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1115
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1115
+  - https://qoj.ac/problem/20760

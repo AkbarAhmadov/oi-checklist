@@ -1,18 +1,30 @@
 - name: Imena
   number: 1
-  link: https://qoj.ac/contest/2475/problem/13720
+  links:
+  - https://qoj.ac/contest/2475/problem/13720
+  - https://oj.uz/problem/view/COCI16_imena
 - name: Pohlepko
   number: 2
-  link: https://qoj.ac/contest/2475/problem/13721
+  links:
+  - https://qoj.ac/contest/2475/problem/13721
+  - https://oj.uz/problem/view/COCI16_pohlepko
 - name: Kroničar
   number: 3
-  link: https://qoj.ac/contest/2475/problem/13722
+  links:
+  - https://qoj.ac/contest/2475/problem/13722
+  - https://oj.uz/problem/view/COCI16_kronican
 - name: Kvalitetni
   number: 4
-  link: https://qoj.ac/contest/2475/problem/13723
+  links:
+  - https://qoj.ac/contest/2475/problem/13723
+  - https://oj.uz/problem/view/COCI16_kvalitetni
 - name: Zoltan
   number: 5
-  link: https://qoj.ac/contest/2475/problem/13724
+  links:
+  - https://qoj.ac/contest/2475/problem/13724
+  - https://oj.uz/problem/view/COCI16_zoltan
 - name: Meksikanac
   number: 6
-  link: https://qoj.ac/contest/2475/problem/13725
+  links:
+  - https://qoj.ac/contest/2475/problem/13725
+  - https://oj.uz/problem/view/COCI16_meksikanac

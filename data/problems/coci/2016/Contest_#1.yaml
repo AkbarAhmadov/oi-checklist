@@ -1,18 +1,30 @@
 - name: Tarifa
   number: 1
-  link: https://qoj.ac/contest/2473/problem/13708
+  links:
+  - https://qoj.ac/contest/2473/problem/13708
+  - https://oj.uz/problem/view/COCI16_tarifa
 - name: Jetpack
   number: 2
-  link: https://qoj.ac/contest/2473/problem/13709
+  links:
+  - https://qoj.ac/contest/2473/problem/13709
+  - https://oj.uz/problem/view/COCI16_jetpack
 - name: Cezar
   number: 3
-  link: https://qoj.ac/contest/2473/problem/13710
+  links:
+  - https://qoj.ac/contest/2473/problem/13710
+  - https://oj.uz/problem/view/COCI16_cezar
 - name: Mag
   number: 4
-  link: https://qoj.ac/contest/2473/problem/13711
+  links:
+  - https://qoj.ac/contest/2473/problem/13711
+  - https://oj.uz/problem/view/COCI16_mag
 - name: Kralj
   number: 5
-  link: https://qoj.ac/contest/2473/problem/13712
+  links:
+  - https://qoj.ac/contest/2473/problem/13712
+  - https://oj.uz/problem/view/COCI16_kralj
 - name: Vještica
   number: 6
-  link: https://qoj.ac/contest/2473/problem/13713
+  links:
+  - https://qoj.ac/contest/2473/problem/13713
+  - https://oj.uz/problem/view/COCI16_vjestica

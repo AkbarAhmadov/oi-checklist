@@ -1,9 +1,15 @@
 - name: Uddered but not Herd
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1083
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1083
+  - https://qoj.ac/problem/20743
 - name: Even More Odd Photos
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1084
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1084
+  - https://qoj.ac/problem/20744
 - name: Just Stalling
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1085
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1085
+  - https://qoj.ac/problem/20745

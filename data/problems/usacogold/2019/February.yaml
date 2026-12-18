@@ -1,9 +1,15 @@
 - name: Cow Land
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=921
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=921
+  - https://qoj.ac/problem/20929
 - name: Dishwashing
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=922
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=922
+  - https://qoj.ac/problem/20930
 - name: Painting the Barn
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=923
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=923
+  - https://qoj.ac/problem/20931

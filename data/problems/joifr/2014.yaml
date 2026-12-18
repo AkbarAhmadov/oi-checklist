@@ -1,15 +1,25 @@
 - name: JOI Emblem
   number: 1
-  link: https://qoj.ac/problem/3156
+  links:
+  - https://qoj.ac/problem/3156
+  - https://oj.uz/problem/view/JOI14_ho_t1
 - name: IOI Manju
   number: 2
-  link: https://qoj.ac/problem/3157
+  links:
+  - https://qoj.ac/problem/3157
+  - https://oj.uz/problem/view/JOI14_ho_t2
 - name: Baumkuchen
   number: 3
-  link: https://qoj.ac/problem/3158
+  links:
+  - https://qoj.ac/problem/3158
+  - https://oj.uz/problem/view/JOI14_ho_t3
 - name: Sugar Glider
   number: 4
-  link: https://qoj.ac/problem/3159
+  links:
+  - https://qoj.ac/problem/3159
+  - https://oj.uz/problem/view/JOI14_ho_t4
 - name: Cutting
   number: 5
-  link: https://qoj.ac/problem/3160
+  links:
+  - https://qoj.ac/problem/3160
+  - https://oj.uz/problem/view/JOI14_ho_t5

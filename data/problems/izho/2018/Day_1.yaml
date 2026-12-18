@@ -1,9 +1,15 @@
 - name: Chessboard
   number: 1
-  link: https://oj.uz/problem/view/IZhO18_chessboard
+  links:
+  - https://oj.uz/problem/view/IZhO18_chessboard
+  - https://qoj.ac/problem/504
 - name: Evacuation plan
   number: 2
-  link: https://oj.uz/problem/view/IZhO18_plan
+  links:
+  - https://oj.uz/problem/view/IZhO18_plan
+  - https://qoj.ac/problem/505
 - name: Gift
   number: 3
-  link: https://oj.uz/problem/view/IZhO18_nicegift
+  links:
+  - https://oj.uz/problem/view/IZhO18_nicegift
+  - https://qoj.ac/problem/506

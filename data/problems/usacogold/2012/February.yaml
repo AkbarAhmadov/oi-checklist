@@ -1,9 +1,15 @@
 - name: Cow Coupons
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=118
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=118
+  - https://qoj.ac/problem/21272
 - name: Symmetry
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=119
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=119
+  - https://qoj.ac/problem/21273
 - name: Nearby Cows
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=120
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=120
+  - https://qoj.ac/problem/21274

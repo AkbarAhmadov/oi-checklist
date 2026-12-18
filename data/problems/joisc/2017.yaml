@@ -45,10 +45,16 @@
   - https://qoj.ac/problem/368
 - name: Abduction 2
   number: 10
-  link: https://qoj.ac/contest/355/problem/369
+  links:
+  - https://qoj.ac/contest/355/problem/369
+  - https://oj.uz/problem/view/JOI17_abduction2
 - name: City
   number: 11
-  link: https://qoj.ac/contest/355/problem/370
+  links:
+  - https://qoj.ac/contest/355/problem/370
+  - https://oj.uz/problem/view/JOI17_city
 - name: Dragon 2
   number: 12
-  link: https://qoj.ac/contest/355/problem/371
+  links:
+  - https://qoj.ac/contest/355/problem/371
+  - https://oj.uz/problem/view/JOI17_dragon2

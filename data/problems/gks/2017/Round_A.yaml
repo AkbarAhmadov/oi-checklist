@@ -1,9 +1,15 @@
 - name: Square Counting
   number: 1
-  link: https://www.acmicpc.net/problem/23989
+  links:
+  - https://www.acmicpc.net/problem/23989
+  - https://qoj.ac/problem/24650
 - name: Pattern Overlap
   number: 2
-  link: https://www.acmicpc.net/problem/23990
+  links:
+  - https://www.acmicpc.net/problem/23990
+  - https://qoj.ac/problem/24649
 - name: Two Cubes
   number: 3
-  link: https://www.acmicpc.net/problem/23991
+  links:
+  - https://www.acmicpc.net/problem/23991
+  - https://qoj.ac/problem/24651

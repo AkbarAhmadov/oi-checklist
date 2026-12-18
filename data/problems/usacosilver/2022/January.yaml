@@ -1,9 +1,15 @@
 - name: Searching for Soulmates
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1182
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1182
+  - https://qoj.ac/problem/20782
 - name: Cow Frisbee
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1183
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1183
+  - https://qoj.ac/problem/20783
 - name: Cereal 2
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1184
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1184
+  - https://qoj.ac/problem/20784

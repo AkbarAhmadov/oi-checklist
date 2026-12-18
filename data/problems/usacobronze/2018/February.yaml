@@ -1,9 +1,15 @@
 - name: Teleportation
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=807
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=807
+  - https://qoj.ac/problem/21036
 - name: Hoofball
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=808
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=808
+  - https://qoj.ac/problem/21037
 - name: Taming the Herd
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=809
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=809
+  - https://qoj.ac/problem/21038

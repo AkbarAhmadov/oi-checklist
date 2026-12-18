@@ -1,12 +1,20 @@
 - name: Moocryption
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=545
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=545
+  - https://qoj.ac/problem/21128
 - name: Bessie Gets Even
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=546
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=546
+  - https://qoj.ac/problem/21129
 - name: Trapped in the Haybales
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=547
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=547
+  - https://qoj.ac/problem/21130
 - name: Palindromic Paths
   number: 4
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=548
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=548
+  - https://qoj.ac/problem/21131

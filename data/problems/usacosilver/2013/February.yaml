@@ -1,9 +1,15 @@
 - name: Perimeter
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=244
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=244
+  - https://qoj.ac/problem/21336
 - name: Tractor
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=245
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=245
+  - https://qoj.ac/problem/21337
 - name: Milk Scheduling
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=246
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=246
+  - https://qoj.ac/problem/21338

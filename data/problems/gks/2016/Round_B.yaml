@@ -1,12 +1,20 @@
 - name: Sherlock and Parentheses
   number: 5
-  link: https://www.acmicpc.net/problem/14315
+  links:
+  - https://www.acmicpc.net/problem/14315
+  - https://qoj.ac/problem/24633
 - name: Sherlock and Watson Gym Secrets
   number: 6
-  link: https://www.acmicpc.net/problem/14317
+  links:
+  - https://www.acmicpc.net/problem/14317
+  - https://qoj.ac/problem/24635
 - name: Watson and Intervals
   number: 7
-  link: https://www.acmicpc.net/problem/14319
+  links:
+  - https://www.acmicpc.net/problem/14319
+  - https://qoj.ac/problem/24636
 - name: Sherlock and Permutation Sorting
   number: 8
-  link: https://www.acmicpc.net/problem/14321
+  links:
+  - https://www.acmicpc.net/problem/14321
+  - https://qoj.ac/problem/24634

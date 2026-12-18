@@ -1,9 +1,15 @@
 - name: Lonely Photo
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1155
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1155
+  - https://qoj.ac/problem/20770
 - name: Air Cownditioning
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1156
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1156
+  - https://qoj.ac/problem/20771
 - name: Walking Home
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1157
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1157
+  - https://qoj.ac/problem/20772

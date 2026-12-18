@@ -1,9 +1,15 @@
 - name: Haircut
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1041
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1041
+  - https://qoj.ac/problem/20974
 - name: Favorite Colors
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1042
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1042
+  - https://qoj.ac/problem/20975
 - name: Exercise
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1043
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1043
+  - https://qoj.ac/problem/20976

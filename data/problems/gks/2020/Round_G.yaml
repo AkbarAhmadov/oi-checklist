@@ -1,12 +1,20 @@
 - name: Kick_Start
   number: 25
-  link: https://www.acmicpc.net/problem/23921
+  links:
+  - https://www.acmicpc.net/problem/23921
+  - https://qoj.ac/problem/24748
 - name: Maximum Coins
   number: 26
-  link: https://www.acmicpc.net/problem/23922
+  links:
+  - https://www.acmicpc.net/problem/23922
+  - https://qoj.ac/problem/24749
 - name: Combination Lock
   number: 27
-  link: https://www.acmicpc.net/problem/23923
+  links:
+  - https://www.acmicpc.net/problem/23923
+  - https://qoj.ac/problem/24747
 - name: Merge Cards
   number: 28
-  link: https://www.acmicpc.net/problem/23924
+  links:
+  - https://www.acmicpc.net/problem/23924
+  - https://qoj.ac/problem/24750

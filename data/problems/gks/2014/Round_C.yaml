@@ -1,12 +1,20 @@
 - name: Minesweeper
   number: 9
-  link: https://www.acmicpc.net/problem/12191
+  links:
+  - https://www.acmicpc.net/problem/12191
+  - https://qoj.ac/problem/24599
 - name: Taking Metro
   number: 10
-  link: https://www.acmicpc.net/problem/12193
+  links:
+  - https://www.acmicpc.net/problem/12193
+  - https://qoj.ac/problem/24600
 - name: Broken Calculator
   number: 11
-  link: https://www.acmicpc.net/problem/12195
+  links:
+  - https://www.acmicpc.net/problem/12195
+  - https://qoj.ac/problem/24598
 - name: Tetris
   number: 12
-  link: https://www.acmicpc.net/problem/12197
+  links:
+  - https://www.acmicpc.net/problem/12197
+  - https://qoj.ac/problem/24601

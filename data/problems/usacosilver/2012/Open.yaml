@@ -1,9 +1,15 @@
 - name: Unlocking Blocks
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=134
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=134
+  - https://qoj.ac/problem/21288
 - name: Bookshelf
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=135
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=135
+  - https://qoj.ac/problem/21289
 - name: Running Laps
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=136
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=136
+  - https://qoj.ac/problem/21290

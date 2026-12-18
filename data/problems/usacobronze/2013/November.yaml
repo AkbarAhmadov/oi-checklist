@@ -1,9 +1,15 @@
 - name: Combination Lock
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=340
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=340
+  - https://qoj.ac/problem/21361
 - name: Goldilocks and the N Cows
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=341
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=341
+  - https://qoj.ac/problem/21362
 - name: Farmer John has no Large Brown Cow
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=342
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=342
+  - https://qoj.ac/problem/21363

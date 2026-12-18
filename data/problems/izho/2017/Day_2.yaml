@@ -1,9 +1,15 @@
 - name: Simple game
   number: 1
-  link: https://oj.uz/problem/view/IZhO17_game
+  links:
+  - https://oj.uz/problem/view/IZhO17_game
+  - https://qoj.ac/problem/105
 - name: Bomb
   number: 2
-  link: https://oj.uz/problem/view/IZhO17_bomb
+  links:
+  - https://oj.uz/problem/view/IZhO17_bomb
+  - https://qoj.ac/problem/106
 - name: Hard route
   number: 3
-  link: https://oj.uz/problem/view/IZhO17_road
+  links:
+  - https://oj.uz/problem/view/IZhO17_road
+  - https://qoj.ac/problem/107

@@ -2,11 +2,14 @@
   number: 1
   links:
       - https://qoj.ac/contest/745/problem/2706
+      - https://oj.uz/problem/view/CCO21_day1problem1
 - name: Weird Numeral System
   number: 2
   links:
       - https://qoj.ac/contest/745/problem/2707
+      - https://oj.uz/problem/view/CCO21_day1problem2
 - name: Through Another Maze Darkly
   number: 3
   links:
       - https://qoj.ac/contest/745/problem/2708
+      - https://oj.uz/problem/view/CCO21_day1problem3

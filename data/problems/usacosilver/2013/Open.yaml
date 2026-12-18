@@ -1,9 +1,15 @@
 - name: What's Up With Gravity
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=282
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=282
+  - https://qoj.ac/problem/21355
 - name: Fuel Economy
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=283
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=283
+  - https://qoj.ac/problem/21356
 - name: Luxury River Cruise
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=284
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=284
+  - https://qoj.ac/problem/21357

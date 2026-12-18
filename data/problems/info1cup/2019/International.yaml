@@ -3,18 +3,22 @@
   links:
       - https://kilonova.ro/problems/3443?list_id=1305
       - https://oj.uz/problem/view/info1cup19_cat
+      - https://qoj.ac/problem/4737
 - name: consul
   number: 2
   links:
       - https://kilonova.ro/problems/3444?list_id=1305
       - https://oj.uz/problem/view/info1cup19_consul
+      - https://qoj.ac/problem/4735
 - name: costinland
   number: 3
   links:
       - https://kilonova.ro/problems/3445?list_id=1305
       - https://oj.uz/problem/view/info1cup19_costinland
+      - https://qoj.ac/problem/4736
 - name: mouse
   number: 4
   links:
       - https://kilonova.ro/problems/3446?list_id=1305
       - https://oj.uz/problem/view/info1cup19_mouse
+      - https://qoj.ac/problem/4738

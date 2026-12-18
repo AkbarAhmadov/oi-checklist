@@ -1,12 +1,20 @@
 - name: Allocation
   number: 1
-  link: https://www.acmicpc.net/problem/23895
+  links:
+  - https://www.acmicpc.net/problem/23895
+  - https://qoj.ac/problem/24723
 - name: Plates
   number: 2
-  link: https://www.acmicpc.net/problem/23896
+  links:
+  - https://www.acmicpc.net/problem/23896
+  - https://qoj.ac/problem/24725
 - name: Workout
   number: 3
-  link: https://www.acmicpc.net/problem/23897
+  links:
+  - https://www.acmicpc.net/problem/23897
+  - https://qoj.ac/problem/24726
 - name: Bundling
   number: 4
-  link: https://www.acmicpc.net/problem/23898
+  links:
+  - https://www.acmicpc.net/problem/23898
+  - https://qoj.ac/problem/24724

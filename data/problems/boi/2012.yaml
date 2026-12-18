@@ -1,18 +1,30 @@
 - name: Brackets
   number: 1
-  link: https://www.acmicpc.net/problem/3345
+  links:
+  - https://www.acmicpc.net/problem/3345
+  - https://qoj.ac/problem/15960
 - name: Mobile
   number: 2
-  link: https://oj.uz/problem/view/BOI12_mobile
+  links:
+  - https://oj.uz/problem/view/BOI12_mobile
+  - https://qoj.ac/problem/15961
 - name: Peaks
   number: 3
-  link: https://www.acmicpc.net/problem/3347
+  links:
+  - https://www.acmicpc.net/problem/3347
+  - https://qoj.ac/problem/15962
 - name: Fireworks in RightAngleles
   number: 4
-  link: https://www.acmicpc.net/problem/3348
+  links:
+  - https://www.acmicpc.net/problem/3348
+  - https://qoj.ac/problem/15963
 - name: Melody
   number: 5
-  link: https://www.acmicpc.net/problem/3349
+  links:
+  - https://www.acmicpc.net/problem/3349
+  - https://qoj.ac/problem/15964
 - name: Tiny
   number: 6
-  link: https://www.acmicpc.net/problem/22205
+  links:
+  - https://www.acmicpc.net/problem/22205
+  - https://qoj.ac/problem/15965

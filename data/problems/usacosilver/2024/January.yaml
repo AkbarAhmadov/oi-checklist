@@ -1,9 +1,15 @@
 - name: Cowmpetency
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1374
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1374
+  - https://qoj.ac/problem/20854
 - name: Potion Farming
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1375
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1375
+  - https://qoj.ac/problem/20855
 - name: Cowlendar
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1376
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1376
+  - https://qoj.ac/problem/20856

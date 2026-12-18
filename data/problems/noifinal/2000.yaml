@@ -2,19 +2,24 @@
   number: 1
   links:
   - https://acmicpc.net/problem/9919
+  - https://qoj.ac/problem/23018
 - name: Image
   number: 2
   links:
   - https://acmicpc.net/problem/9920
+  - https://qoj.ac/problem/23019
 - name: Coin
   number: 3
   links:
   - https://acmicpc.net/problem/9921
+  - https://qoj.ac/problem/23020
 - name: Magic
   number: 4
   links:
   - https://acmicpc.net/problem/9922
+  - https://qoj.ac/problem/23043
 - name: Triple
   number: 5
   links:
   - https://acmicpc.net/problem/9923
+  - https://qoj.ac/problem/23021

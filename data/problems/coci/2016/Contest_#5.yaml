@@ -1,18 +1,28 @@
 - name: Tuna
   number: 1
-  link: https://qoj.ac/contest/2477/problem/13732
+  links:
+  - https://qoj.ac/contest/2477/problem/13732
+  - https://oj.uz/problem/view/COCI17_tuna
 - name: Pareto
   number: 2
-  link: https://qoj.ac/contest/2477/problem/13733
+  links:
+  - https://qoj.ac/contest/2477/problem/13733
+  - https://oj.uz/problem/view/COCI17_pareto
 - name: Unija
   number: 3
-  link: https://qoj.ac/contest/2477/problem/13734
+  links:
+  - https://qoj.ac/contest/2477/problem/13734
+  - https://oj.uz/problem/view/COCI17_unija
 - name: Ronald
   number: 4
-  link: https://qoj.ac/contest/2477/problem/13735
+  links:
+  - https://qoj.ac/contest/2477/problem/13735
+  - https://oj.uz/problem/view/COCI17_ronald
 - name: Poklon
   number: 5
-  link: https://qoj.ac/contest/2477/problem/13736
+  links:
+  - https://qoj.ac/contest/2477/problem/13736
+  - https://oj.uz/problem/view/COCI17_poklon
 - name: Strelice
   number: 6
   link: https://qoj.ac/contest/2477/problem/13737

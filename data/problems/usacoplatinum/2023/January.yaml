@@ -1,9 +1,15 @@
 - name: Tractor Paths
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1284
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1284
+  - https://qoj.ac/problem/5452
 - name: Mana Collection
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1285
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1285
+  - https://qoj.ac/problem/5453
 - name: Subtree Activation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1286
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1286
+  - https://qoj.ac/problem/5454

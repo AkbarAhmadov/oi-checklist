@@ -1,9 +1,15 @@
 - name: Snail
   number: 1
-  link: https://oj.uz/problem/view/NOI18_snail
+  links:
+  - https://oj.uz/problem/view/NOI18_snail
+  - https://qoj.ac/problem/23049
 - name: Knapsack
   number: 2
-  link: https://oj.uz/problem/view/NOI18_knapsack
+  links:
+  - https://oj.uz/problem/view/NOI18_knapsack
+  - https://qoj.ac/problem/23048
 - name: Island
   number: 3
-  link: https://oj.uz/problem/view/NOI18_island
+  links:
+  - https://oj.uz/problem/view/NOI18_island
+  - https://qoj.ac/problem/23047

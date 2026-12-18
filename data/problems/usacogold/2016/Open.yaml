@@ -1,9 +1,15 @@
 - name: Splitting the Field
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=645
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=645
+  - https://qoj.ac/problem/21180
 - name: Closing the Farm
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=646
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=646
+  - https://qoj.ac/problem/21181
 - name: '248'
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=647
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=647
+  - https://qoj.ac/problem/21182

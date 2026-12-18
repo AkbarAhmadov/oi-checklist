@@ -1,9 +1,15 @@
 - name: Candy Cane Feast
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1347
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1347
+  - https://qoj.ac/problem/20842
 - name: Cowntact Tracing 2
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1348
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1348
+  - https://qoj.ac/problem/20843
 - name: Farmer John Actually Farms
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1349
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1349
+  - https://qoj.ac/problem/20844

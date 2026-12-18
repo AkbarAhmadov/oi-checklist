@@ -1,12 +1,20 @@
 - name: Extraction of Radium
   number: 1
-  link: https://codeforces.com/gym/102147/problem/A
+  links:
+  - https://codeforces.com/gym/102147/problem/A
+  - https://qoj.ac/problem/24340
 - name: Viruses
   number: 2
-  link: https://codeforces.com/gym/102147/problem/D
+  links:
+  - https://codeforces.com/gym/102147/problem/D
+  - https://qoj.ac/problem/24341
 - name: Innophone
   number: 3
-  link: https://codeforces.com/gym/102147/problem/B
+  links:
+  - https://codeforces.com/gym/102147/problem/B
+  - https://qoj.ac/problem/24342
 - name: Quantum Teleportation
   number: 4
-  link: https://codeforces.com/gym/102147/problem/C
+  links:
+  - https://codeforces.com/gym/102147/problem/C
+  - https://qoj.ac/problem/24343

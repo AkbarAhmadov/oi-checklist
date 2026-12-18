@@ -1,15 +1,30 @@
 - name: Tourist
   number: 1
-  link: https://codebreaker.xyz/problem/tourist_noi
+  links:
+  - https://codebreaker.xyz/problem/tourist_noi
+  - https://oj.uz/problem/view/NOI24_tourist
+  - https://qoj.ac/problem/8585
 - name: Party
   number: 2
-  link: https://codebreaker.xyz/problem/party_noi
+  links:
+  - https://codebreaker.xyz/problem/party_noi
+  - https://oj.uz/problem/view/NOI24_party
+  - https://qoj.ac/problem/8586
 - name: School Photo
   number: 3
-  link: https://codebreaker.xyz/problem/photo
+  links:
+  - https://codebreaker.xyz/problem/photo
+  - https://oj.uz/problem/view/NOI24_photo
+  - https://qoj.ac/problem/8587
 - name: Amusement Park
   number: 4
-  link: https://codebreaker.xyz/problem/park
+  links:
+  - https://codebreaker.xyz/problem/park
+  - https://oj.uz/problem/view/NOI24_park
+  - https://qoj.ac/problem/8588
 - name: Explosives
   number: 5
-  link: https://codebreaker.xyz/problem/explosives
+  links:
+  - https://codebreaker.xyz/problem/explosives
+  - https://oj.uz/problem/view/NOI24_explosives
+  - https://qoj.ac/problem/8589

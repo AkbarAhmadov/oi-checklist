@@ -1,9 +1,15 @@
 - name: Out of Sorts
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=837
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=837
+  - https://qoj.ac/problem/21051
 - name: Milking Order
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=838
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=838
+  - https://qoj.ac/problem/21052
 - name: Talent Show
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=839
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=839
+  - https://qoj.ac/problem/21053

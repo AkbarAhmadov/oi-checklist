@@ -1,9 +1,15 @@
 - name: Hoof Paper Scissors Minus One
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1515
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1515
+  - https://qoj.ac/problem/20905
 - name: More Cow Photos
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1516
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1516
+  - https://qoj.ac/problem/20906
 - name: It's Mooin' Time III
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1517
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1517
+  - https://qoj.ac/problem/20907

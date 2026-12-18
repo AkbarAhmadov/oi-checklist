@@ -1,9 +1,15 @@
 - name: Wiggle Walk
   number: 7
-  link: https://www.acmicpc.net/problem/23935
+  links:
+  - https://www.acmicpc.net/problem/23935
+  - https://qoj.ac/problem/24707
 - name: Circuit Board
   number: 8
-  link: https://www.acmicpc.net/problem/23936
+  links:
+  - https://www.acmicpc.net/problem/23936
+  - https://qoj.ac/problem/24706
 - name: Catch Some
   number: 9
-  link: https://www.acmicpc.net/problem/23937
+  links:
+  - https://www.acmicpc.net/problem/23937
+  - https://qoj.ac/problem/24705

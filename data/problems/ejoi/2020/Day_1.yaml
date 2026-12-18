@@ -1,9 +1,13 @@
 - name: Fountain
   number: 1
-  link: https://oj.uz/problem/view/eJOI20_fountain
+  links:
+  - https://oj.uz/problem/view/eJOI20_fountain
+  - https://qoj.ac/problem/6981
 - name: Triangulation
   number: 2
   link: https://qoj.ac/contest/239/problem/6982
 - name: Exam
   number: 3
-  link: https://oj.uz/problem/view/eJOI20_exam
+  links:
+  - https://oj.uz/problem/view/eJOI20_exam
+  - https://qoj.ac/problem/6983

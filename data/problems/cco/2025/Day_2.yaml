@@ -2,12 +2,15 @@
   number: 4
   links:
       - https://qoj.ac/contest/2193/problem/12414
+      - https://oj.uz/problem/view/CCO25_day2problem1
 - name: Patrol Robot
   number: 5
   links:
       - https://qoj.ac/contest/2193/problem/12415
+      - https://oj.uz/problem/view/CCO25_day2problem2
 - name: Shopping Deals
   number: 6
   links:
       - https://qoj.ac/contest/2193/problem/12416
+      - https://oj.uz/problem/view/CCO25_day2problem3
 

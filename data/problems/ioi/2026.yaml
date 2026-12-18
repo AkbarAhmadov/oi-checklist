@@ -2,11 +2,29 @@
   number: 1
   links:
   - https://qoj.ac/contest/3952/problem/19101
+  - https://oj.uz/problem/view/IOI26_ballmachine
 - name: Monuments
   number: 2
   links:
   - https://qoj.ac/contest/3952/problem/19102
+  - https://oj.uz/problem/view/IOI26_monuments
 - name: Tiling Game
   number: 3
   links:
   - https://qoj.ac/contest/3952/problem/19103
+  - https://oj.uz/problem/view/IOI26_tiling
+- name: Classroom Game
+  number: 4
+  links:
+  - https://qoj.ac/contest/3952/problem/19104
+  - https://oj.uz/problem/view/IOI26_classroom
+- name: Magic City
+  number: 5
+  links:
+  - https://qoj.ac/contest/3952/problem/19105
+  - https://oj.uz/problem/view/IOI26_magiccity
+- name: Partition
+  number: 6
+  links:
+  - https://qoj.ac/contest/3952/problem/19106
+  - https://oj.uz/problem/view/IOI26_partition

@@ -1,9 +1,15 @@
 - name: Bribing Friends
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1257
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1257
+  - https://qoj.ac/problem/20812
 - name: Mountains
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1258
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1258
+  - https://qoj.ac/problem/20813
 - name: Strongest Friendship Group
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1259
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1259
+  - https://qoj.ac/problem/20814

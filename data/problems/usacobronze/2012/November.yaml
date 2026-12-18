@@ -1,9 +1,15 @@
 - name: Find the Cow!
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=187
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=187
+  - https://qoj.ac/problem/21294
 - name: Typo
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=188
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=188
+  - https://qoj.ac/problem/21295
 - name: Horseshoes
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=189
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=189
+  - https://qoj.ac/problem/21296

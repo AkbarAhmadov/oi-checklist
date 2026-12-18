@@ -1,18 +1,28 @@
 - name: Marko
   number: 1
-  link: https://qoj.ac/contest/2631/problem/13756
+  links:
+  - https://qoj.ac/contest/2631/problem/13756
+  - https://oj.uz/problem/view/COCI15_marko
 - name: Geppetto
   number: 2
-  link: https://qoj.ac/contest/2631/problem/13757
+  links:
+  - https://qoj.ac/contest/2631/problem/13757
+  - https://oj.uz/problem/view/COCI15_geppetto
 - name: Artur
   number: 3
   link: https://qoj.ac/contest/2631/problem/13758
 - name: Savez
   number: 4
-  link: https://qoj.ac/contest/2631/problem/13759
+  links:
+  - https://qoj.ac/contest/2631/problem/13759
+  - https://oj.uz/problem/view/COCI15_savez
 - name: Vudu
   number: 5
-  link: https://qoj.ac/contest/2631/problem/13760
+  links:
+  - https://qoj.ac/contest/2631/problem/13760
+  - https://oj.uz/problem/view/COCI15_vudu
 - name: Drzava
   number: 6
-  link: https://qoj.ac/contest/2631/problem/13761
+  links:
+  - https://qoj.ac/contest/2631/problem/13761
+  - https://oj.uz/problem/view/COCI15_drzava

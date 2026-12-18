@@ -1,15 +1,25 @@
 - name: Bold
   number: 1
-  link: https://qoj.ac/contest/2335/problem/13420
+  links:
+  - https://qoj.ac/contest/2335/problem/13420
+  - https://oj.uz/problem/view/COCI21_bold
 - name: Alias
   number: 2
-  link: https://qoj.ac/contest/2335/problem/13421
+  links:
+  - https://qoj.ac/contest/2335/problem/13421
+  - https://oj.uz/problem/view/COCI21_alias
 - name: Anagramistica
   number: 3
-  link: https://qoj.ac/contest/2335/problem/13422
+  links:
+  - https://qoj.ac/contest/2335/problem/13422
+  - https://oj.uz/problem/view/COCI21_anagramistica
 - name: Geometrija
   number: 4
-  link: https://qoj.ac/contest/2335/problem/13423
+  links:
+  - https://qoj.ac/contest/2335/problem/13423
+  - https://oj.uz/problem/view/COCI21_geometrija
 - name: Index
   number: 5
-  link: https://qoj.ac/contest/2335/problem/13424
+  links:
+  - https://qoj.ac/contest/2335/problem/13424
+  - https://oj.uz/problem/view/COCI21_index

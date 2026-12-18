@@ -3,23 +3,29 @@
   links:
   - https://codebreaker.xyz/problem/gift
   - https://acmicpc.net/problem/9848
+  - https://qoj.ac/problem/23065
 - name: Rect
   number: 2
   links:
   - https://acmicpc.net/problem/9849
+  - https://qoj.ac/problem/23067
 - name: Cipher
   number: 3
   links:
   - https://acmicpc.net/problem/9850
+  - https://qoj.ac/problem/23090
 - name: Hole
   number: 4
   links:
   - https://acmicpc.net/problem/9851
+  - https://qoj.ac/problem/23091
 - name: Jawbreak
   number: 5
   links:
   - https://acmicpc.net/problem/9852
+  - https://qoj.ac/problem/23096
 - name: Street
   number: 6
   links:
   - https://acmicpc.net/problem/9853
+  - https://qoj.ac/problem/23071

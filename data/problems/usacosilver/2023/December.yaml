@@ -1,9 +1,15 @@
 - name: Bovine Acrobatics
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1350
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1350
+  - https://qoj.ac/problem/20845
 - name: Cycle Correspondence
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1351
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1351
+  - https://qoj.ac/problem/20846
 - name: Target Practice
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1352
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1352
+  - https://qoj.ac/problem/20847

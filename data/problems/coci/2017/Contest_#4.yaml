@@ -1,18 +1,30 @@
 - name: Rasvjeta
   number: 1
-  link: https://qoj.ac/contest/2407/problem/13684
+  links:
+  - https://qoj.ac/contest/2407/problem/13684
+  - https://oj.uz/problem/view/COCI17_rasvjeta
 - name: Izbori
   number: 2
-  link: https://qoj.ac/contest/2407/problem/13685
+  links:
+  - https://qoj.ac/contest/2407/problem/13685
+  - https://oj.uz/problem/view/COCI17_izbori
 - name: Automobil
   number: 3
-  link: https://qoj.ac/contest/2407/problem/13686
+  links:
+  - https://qoj.ac/contest/2407/problem/13686
+  - https://oj.uz/problem/view/COCI17_automobil
 - name: Vođe
   number: 4
-  link: https://qoj.ac/contest/2407/problem/13687
+  links:
+  - https://qoj.ac/contest/2407/problem/13687
+  - https://oj.uz/problem/view/COCI17_vode
 - name: Krov
   number: 5
-  link: https://qoj.ac/contest/2407/problem/13688
+  links:
+  - https://qoj.ac/contest/2407/problem/13688
+  - https://oj.uz/problem/view/COCI17_krov
 - name: Ceste
   number: 6
-  link: https://qoj.ac/contest/2407/problem/13689
+  links:
+  - https://qoj.ac/contest/2407/problem/13689
+  - https://oj.uz/problem/view/COCI17_ceste

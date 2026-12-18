@@ -1,9 +1,15 @@
 - name: Lazy Cow
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1404
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1404
+  - https://qoj.ac/problem/8536
 - name: Minimum Sum of Maximums
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1405
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1405
+  - https://qoj.ac/problem/8537
 - name: Infinite Adventure
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1406
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1406
+  - https://qoj.ac/problem/8538

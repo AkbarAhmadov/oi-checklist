@@ -1,18 +1,30 @@
 - name: Prosjek
   number: 1
-  link: https://qoj.ac/contest/2410/problem/13702
+  links:
+  - https://qoj.ac/contest/2410/problem/13702
+  - https://oj.uz/problem/view/COCI18_prosjek
 - name: Timovi
   number: 2
-  link: https://qoj.ac/contest/2410/problem/13703
+  links:
+  - https://qoj.ac/contest/2410/problem/13703
+  - https://oj.uz/problem/view/COCI18_timovi
 - name: Go
   number: 3
-  link: https://qoj.ac/contest/2410/problem/13704
+  links:
+  - https://qoj.ac/contest/2410/problem/13704
+  - https://oj.uz/problem/view/COCI18_go
 - name: Clickbait
   number: 4
-  link: https://qoj.ac/contest/2410/problem/13705
+  links:
+  - https://qoj.ac/contest/2410/problem/13705
+  - https://oj.uz/problem/view/COCI18_clickbait
 - name: Dostavljač
   number: 5
-  link: https://qoj.ac/contest/2410/problem/13706
+  links:
+  - https://qoj.ac/contest/2410/problem/13706
+  - https://oj.uz/problem/view/COCI18_dostavljac
 - name: Priglavci
   number: 6
-  link: https://qoj.ac/contest/2410/problem/13707
+  links:
+  - https://qoj.ac/contest/2410/problem/13707
+  - https://oj.uz/problem/view/COCI18_priglavci

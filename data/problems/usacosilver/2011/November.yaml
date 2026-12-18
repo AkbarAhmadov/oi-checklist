@@ -1,9 +1,15 @@
 - name: Cow Beauty Pageant
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=88
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=88
+  - https://qoj.ac/problem/21242
 - name: Cow Lineup
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=89
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=89
+  - https://qoj.ac/problem/21243
 - name: Tile Exchanging
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=90
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=90
+  - https://qoj.ac/problem/21244

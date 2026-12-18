@@ -1,18 +1,30 @@
 - name: Astronomer
   number: 1
-  link: https://qoj.ac/contest/1527/problem/8266
+  links:
+  - https://qoj.ac/contest/1527/problem/8266
+  - https://oj.uz/problem/view/BOI23_astronomer
 - name: Staring Contest
   number: 2
-  link: https://qoj.ac/contest/1527/problem/8267
+  links:
+  - https://qoj.ac/contest/1527/problem/8267
+  - https://oj.uz/problem/view/BOI23_staringcontest
 - name: Tycho
   number: 3
-  link: https://qoj.ac/contest/1527/problem/8268
+  links:
+  - https://qoj.ac/contest/1527/problem/8268
+  - https://oj.uz/problem/view/BOI23_tycho
 - name: Minequake
   number: 4
-  link: https://qoj.ac/contest/1528/problem/8269
+  links:
+  - https://qoj.ac/contest/1528/problem/8269
+  - https://oj.uz/problem/view/BOI23_minequake
 - name: Mineral Deposits
   number: 5
-  link: https://qoj.ac/contest/1528/problem/8270
+  links:
+  - https://qoj.ac/contest/1528/problem/8270
+  - https://oj.uz/problem/view/BOI23_mineraldeposits
 - name: Sequence
   number: 6
-  link: https://qoj.ac/contest/1528/problem/8271
+  links:
+  - https://qoj.ac/contest/1528/problem/8271
+  - https://oj.uz/problem/view/BOI23_sequence

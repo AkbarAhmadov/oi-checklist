@@ -1,24 +1,40 @@
 - name: Inflation
   number: 1
-  link: https://qoj.ac/contest/1354/problem/7154
+  links:
+  - https://qoj.ac/contest/1354/problem/7154
+  - https://oj.uz/problem/view/EGOI23_inflation
 - name: Padel Prize Pursuit
   number: 2
-  link: https://qoj.ac/contest/1354/problem/7155
+  links:
+  - https://qoj.ac/contest/1354/problem/7155
+  - https://oj.uz/problem/view/EGOI23_ppp
 - name: Find the Box
   number: 3
-  link: https://qoj.ac/contest/1354/problem/7156
+  links:
+  - https://qoj.ac/contest/1354/problem/7156
+  - https://oj.uz/problem/view/EGOI23_findthebox
 - name: Bikes vs Cars
   number: 4
-  link: https://qoj.ac/contest/1354/problem/7157
+  links:
+  - https://qoj.ac/contest/1354/problem/7157
+  - https://oj.uz/problem/view/EGOI23_bikesvscars
 - name: Carnival General
   number: 5
-  link: https://qoj.ac/contest/1355/problem/7158
+  links:
+  - https://qoj.ac/contest/1355/problem/7158
+  - https://oj.uz/problem/view/EGOI23_carnival
 - name: Candy
   number: 6
-  link: https://qoj.ac/contest/1355/problem/7159
+  links:
+  - https://qoj.ac/contest/1355/problem/7159
+  - https://oj.uz/problem/view/EGOI23_candy
 - name: Sopsug
   number: 7
-  link: https://qoj.ac/contest/1355/problem/7160
+  links:
+  - https://qoj.ac/contest/1355/problem/7160
+  - https://oj.uz/problem/view/EGOI23_sopsug
 - name: Guessing Game
   number: 8
-  link: https://qoj.ac/contest/1355/problem/7161
+  links:
+  - https://qoj.ac/contest/1355/problem/7161
+  - https://oj.uz/problem/view/EGOI23_guessinggame

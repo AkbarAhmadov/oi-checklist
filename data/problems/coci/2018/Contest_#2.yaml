@@ -1,15 +1,25 @@
 - name: Preokret
   number: 1
-  link: https://qoj.ac/contest/2387/problem/13568
+  links:
+  - https://qoj.ac/contest/2387/problem/13568
+  - https://oj.uz/problem/view/COCI18_preokret
 - name: Kocka
   number: 2
-  link: https://qoj.ac/contest/2387/problem/13569
+  links:
+  - https://qoj.ac/contest/2387/problem/13569
+  - https://oj.uz/problem/view/COCI18_kocka
 - name: Deblo
   number: 3
-  link: https://qoj.ac/contest/2387/problem/13570
+  links:
+  - https://qoj.ac/contest/2387/problem/13570
+  - https://oj.uz/problem/view/COCI18_deblo
 - name: Maja
   number: 4
-  link: https://qoj.ac/contest/2387/problem/13571
+  links:
+  - https://qoj.ac/contest/2387/problem/13571
+  - https://oj.uz/problem/view/COCI18_maja
 - name: Sunčanje
   number: 5
-  link: https://qoj.ac/contest/2387/problem/13572
+  links:
+  - https://qoj.ac/contest/2387/problem/13572
+  - https://oj.uz/problem/view/COCI18_suncanje

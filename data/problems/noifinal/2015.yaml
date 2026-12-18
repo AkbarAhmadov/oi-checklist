@@ -2,15 +2,19 @@
   number: 1
   links:
   - https://codebreaker.xyz/problem/askonegetonefree
+  - https://qoj.ac/problem/23123
 - name: Sudoku
   number: 2
   links:
   - https://codebreaker.xyz/problem/sudoku
+  - https://qoj.ac/problem/23122
 - name: Radioactive
   number: 3
   links:
   - https://codebreaker.xyz/problem/radioactive
+  - https://qoj.ac/problem/23040
 - name: Banana Farm
   number: 4
   links:
   - https://codebreaker.xyz/problem/bananafarm
+  - https://qoj.ac/problem/23042

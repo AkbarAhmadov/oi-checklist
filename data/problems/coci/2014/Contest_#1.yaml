@@ -1,6 +1,8 @@
 - name: Prosjek
   number: 1
-  link: https://qoj.ac/contest/2882/problem/16356
+  links:
+  - https://qoj.ac/contest/2882/problem/16356
+  - https://oj.uz/problem/view/COCI14_prosjek
 - name: Klopka
   number: 2
   link: https://qoj.ac/contest/2882/problem/16357

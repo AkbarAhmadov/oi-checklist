@@ -1,9 +1,15 @@
 - name: Trapezoid Counting
   number: 14
-  link: https://www.acmicpc.net/problem/24002
+  links:
+  - https://www.acmicpc.net/problem/24002
+  - https://qoj.ac/problem/24664
 - name: Copy & Paste
   number: 15
-  link: https://www.acmicpc.net/problem/24003
+  links:
+  - https://www.acmicpc.net/problem/24003
+  - https://qoj.ac/problem/24663
 - name: Blackhole
   number: 16
-  link: https://www.acmicpc.net/problem/24004
+  links:
+  - https://www.acmicpc.net/problem/24004
+  - https://qoj.ac/problem/24662

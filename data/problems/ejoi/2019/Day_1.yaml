@@ -1,9 +1,15 @@
 - name: XORanges
   number: 1
-  link: https://oj.uz/problem/view/eJOI19_xoranges
+  links:
+  - https://oj.uz/problem/view/eJOI19_xoranges
+  - https://qoj.ac/problem/6975
 - name: Hanging Rack
   number: 2
-  link: https://oj.uz/problem/view/eJOI19_rack
+  links:
+  - https://oj.uz/problem/view/eJOI19_rack
+  - https://qoj.ac/problem/6976
 - name: T-Covering
   number: 3
-  link: https://oj.uz/problem/view/eJOI19_covering
+  links:
+  - https://oj.uz/problem/view/eJOI19_covering
+  - https://qoj.ac/problem/6977

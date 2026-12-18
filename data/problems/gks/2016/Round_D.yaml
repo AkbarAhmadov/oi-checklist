@@ -1,12 +1,20 @@
 - name: Vote
   number: 13
-  link: https://www.acmicpc.net/problem/14299
+  links:
+  - https://www.acmicpc.net/problem/14299
+  - https://qoj.ac/problem/24644
 - name: Sitting
   number: 14
-  link: https://www.acmicpc.net/problem/14301
+  links:
+  - https://www.acmicpc.net/problem/14301
+  - https://qoj.ac/problem/24642
 - name: Codejamon Cipher
   number: 15
-  link: https://www.acmicpc.net/problem/14303
+  links:
+  - https://www.acmicpc.net/problem/14303
+  - https://qoj.ac/problem/24641
 - name: Stretch Rope
   number: 16
-  link: https://www.acmicpc.net/problem/14305
+  links:
+  - https://www.acmicpc.net/problem/14305
+  - https://qoj.ac/problem/24643

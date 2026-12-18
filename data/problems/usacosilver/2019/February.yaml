@@ -1,9 +1,15 @@
 - name: Sleepy Cow Herding
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=918
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=918
+  - https://qoj.ac/problem/20926
 - name: Painting the Barn
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=919
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=919
+  - https://qoj.ac/problem/20927
 - name: The Great Revegetation
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=920
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=920
+  - https://qoj.ac/problem/20928

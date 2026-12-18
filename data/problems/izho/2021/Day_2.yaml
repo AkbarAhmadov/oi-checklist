@@ -1,9 +1,15 @@
 - name: Unstable town
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/311770/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/311770/problem/A
+  - https://qoj.ac/problem/12116
 - name: Rooms
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/311770/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/311770/problem/B
+  - https://qoj.ac/problem/12117
 - name: Dendrology
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/311770/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/311770/problem/C
+  - https://qoj.ac/problem/12118

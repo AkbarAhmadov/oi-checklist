@@ -1,9 +1,15 @@
 - name: Partitioning the Farm
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=247
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=247
+  - https://qoj.ac/problem/21339
 - name: Taxi
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=248
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=248
+  - https://qoj.ac/problem/21340
 - name: Route Design
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=249
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=249
+  - https://qoj.ac/problem/21341

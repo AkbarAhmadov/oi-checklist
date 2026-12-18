@@ -1,9 +1,15 @@
 - name: Herdle
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1179
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1179
+  - https://qoj.ac/problem/20779
 - name: Non-Transitive Dice
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1180
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1180
+  - https://qoj.ac/problem/20780
 - name: Drought
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1181
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1181
+  - https://qoj.ac/problem/20781

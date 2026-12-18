@@ -1,12 +1,20 @@
 - name: Garage
   number: 1
-  link: https://qoj.ac/problem/12789
+  links:
+  - https://qoj.ac/problem/12789
+  - https://oj.uz/problem/view/IOI09_garage
 - name: Mecho
   number: 2
-  link: https://qoj.ac/problem/12790
+  links:
+  - https://qoj.ac/problem/12790
+  - https://oj.uz/problem/view/IOI09_mecho
 - name: Regions
   number: 3
-  link: https://qoj.ac/problem/12791
+  links:
+  - https://qoj.ac/problem/12791
+  - https://oj.uz/problem/view/IOI09_regions
 - name: Salesman
   number: 4
-  link: https://qoj.ac/problem/12792
+  links:
+  - https://qoj.ac/problem/12792
+  - https://oj.uz/problem/view/IOI09_salesman

@@ -1,9 +1,15 @@
 - name: Snow Boots
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=813
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=813
+  - https://qoj.ac/problem/21042
 - name: Directory Traversal
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=814
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=814
+  - https://qoj.ac/problem/21043
 - name: Taming the Herd
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=815
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=815
+  - https://qoj.ac/problem/21044

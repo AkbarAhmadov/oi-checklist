@@ -1,12 +1,20 @@
 - name: Kampanja
   number: 1
-  link: https://dmoj.ca/problem/coi11p1
+  links:
+  - https://dmoj.ca/problem/coi11p1
+  - https://qoj.ac/problem/18844
 - name: Mjesec
   number: 2
-  link: https://dmoj.ca/problem/coi11p2
+  links:
+  - https://dmoj.ca/problem/coi11p2
+  - https://qoj.ac/problem/18845
 - name: Setnja
   number: 3
-  link: https://dmoj.ca/problem/coi11p3
+  links:
+  - https://dmoj.ca/problem/coi11p3
+  - https://qoj.ac/problem/18846
 - name: Trampolin
   number: 4
-  link: https://dmoj.ca/problem/coi11p4
+  links:
+  - https://dmoj.ca/problem/coi11p4
+  - https://qoj.ac/problem/18847

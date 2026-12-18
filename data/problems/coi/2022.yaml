@@ -1,12 +1,20 @@
 - name: Mađioničar
   number: 1
-  link: https://oj.uz/problem/view/COI22_madionicar
+  links:
+  - https://oj.uz/problem/view/COI22_madionicar
+  - https://qoj.ac/problem/13593
 - name: Mensza
   number: 2
-  link: https://oj.uz/problem/view/COI22_mensza
+  links:
+  - https://oj.uz/problem/view/COI22_mensza
+  - https://qoj.ac/problem/13594
 - name: Povjerenstvo
   number: 3
-  link: https://oj.uz/problem/view/COI22_povjerenstvo
+  links:
+  - https://oj.uz/problem/view/COI22_povjerenstvo
+  - https://qoj.ac/problem/13595
 - name: Vinjete
   number: 4
-  link: https://oj.uz/problem/view/COI22_vinjete
+  links:
+  - https://oj.uz/problem/view/COI22_vinjete
+  - https://qoj.ac/problem/13596

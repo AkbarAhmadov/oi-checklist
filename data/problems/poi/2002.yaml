@@ -1,15 +1,25 @@
 - name: Skiers
   number: 1
-  link: https://szkopul.edu.pl/problemset/problem/PUVCH73E4h3hU8UPiJqvvLmQ/site/?key=statement
+  links:
+  - https://szkopul.edu.pl/problemset/problem/PUVCH73E4h3hU8UPiJqvvLmQ/site/?key=statement
+  - https://qoj.ac/problem/11492
 - name: Balance
   number: 2
-  link: https://szkopul.edu.pl/problemset/problem/rM5z02XMy26GufAAAC03fjcB/site/?key=statement
+  links:
+  - https://szkopul.edu.pl/problemset/problem/rM5z02XMy26GufAAAC03fjcB/site/?key=statement
+  - https://qoj.ac/problem/11493
 - name: B-Smooth Numbers
   number: 3
-  link: https://szkopul.edu.pl/problemset/problem/VBw12Ev-eDIXnziDWIE9jqVX/site/?key=statement
+  links:
+  - https://szkopul.edu.pl/problemset/problem/VBw12Ev-eDIXnziDWIE9jqVX/site/?key=statement
+  - https://qoj.ac/problem/11494
 - name: Brackets
   number: 4
-  link: https://szkopul.edu.pl/problemset/problem/7LNEawgnHXLp1Vi7uVyfgEW4/site/?key=statement
+  links:
+  - https://szkopul.edu.pl/problemset/problem/7LNEawgnHXLp1Vi7uVyfgEW4/site/?key=statement
+  - https://qoj.ac/problem/11495
 - name: Cipher
   number: 5
-  link: https://szkopul.edu.pl/problemset/problem/cBNmbxNBhgroqh5J3-bDmd7J/site/?key=statement
+  links:
+  - https://szkopul.edu.pl/problemset/problem/cBNmbxNBhgroqh5J3-bDmd7J/site/?key=statement
+  - https://qoj.ac/problem/11496

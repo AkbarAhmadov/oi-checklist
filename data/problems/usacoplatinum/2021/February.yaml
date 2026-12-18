@@ -1,9 +1,15 @@
 - name: No Time to Dry
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1116
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1116
+  - https://qoj.ac/problem/2025
 - name: Minimizing Edges
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1117
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1117
+  - https://qoj.ac/problem/2026
 - name: Counting Graphs
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1118
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1118
+  - https://qoj.ac/problem/2027

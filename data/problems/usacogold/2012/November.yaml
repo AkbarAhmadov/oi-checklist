@@ -1,9 +1,15 @@
 - name: Balanced Cow Breeds
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=193
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=193
+  - https://qoj.ac/problem/21300
 - name: Concurrently Balanced Strings
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=194
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=194
+  - https://qoj.ac/problem/21301
 - name: Balanced Trees
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=195
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=195
+  - https://qoj.ac/problem/21302

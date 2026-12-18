@@ -1,9 +1,15 @@
 - name: Forklift Certified
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1524
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1524
+  - https://qoj.ac/problem/10967
 - name: Lazy Sort
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1525
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1525
+  - https://qoj.ac/problem/10968
 - name: Package Pickup
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1526
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1526
+  - https://qoj.ac/problem/10969

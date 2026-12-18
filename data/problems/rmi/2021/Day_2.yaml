@@ -1,9 +1,15 @@
 - name: NoM
   number: 1
-  link: https://qoj.ac/contest/841/problem/2811
+  links:
+  - https://qoj.ac/contest/841/problem/2811
+  - https://oj.uz/problem/view/RMI21_nom
 - name: Paths
   number: 2
-  link: https://qoj.ac/contest/841/problem/2812
+  links:
+  - https://qoj.ac/contest/841/problem/2812
+  - https://oj.uz/problem/view/RMI21_paths
 - name: Weirdtree
   number: 3
-  link: https://qoj.ac/contest/841/problem/2813
+  links:
+  - https://qoj.ac/contest/841/problem/2813
+  - https://oj.uz/problem/view/RMI21_weirdtree

@@ -1,9 +1,15 @@
 - name: Gardening
   number: 1
-  link: https://qoj.ac/contest/840/problem/2808
+  links:
+  - https://qoj.ac/contest/840/problem/2808
+  - https://oj.uz/problem/view/RMI21_gardening
 - name: Present
   number: 2
-  link: https://qoj.ac/contest/840/problem/2809
+  links:
+  - https://qoj.ac/contest/840/problem/2809
+  - https://oj.uz/problem/view/RMI21_present
 - name: Speedrun
   number: 3
-  link: https://qoj.ac/contest/840/problem/2810
+  links:
+  - https://qoj.ac/contest/840/problem/2810
+  - https://oj.uz/problem/view/RMI21_speedrun

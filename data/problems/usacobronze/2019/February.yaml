@@ -1,9 +1,15 @@
 - name: Sleepy Cow Herding
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=915
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=915
+  - https://qoj.ac/problem/20923
 - name: The Great Revegetation
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=916
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=916
+  - https://qoj.ac/problem/20924
 - name: Measuring Traffic
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=917
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=917
+  - https://qoj.ac/problem/20925

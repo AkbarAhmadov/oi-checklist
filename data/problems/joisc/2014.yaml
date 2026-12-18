@@ -1,36 +1,60 @@
 - name: Bus
   number: 1
-  link: https://qoj.ac/problem/1396
+  links:
+  - https://qoj.ac/problem/1396
+  - https://oj.uz/problem/view/JOI14_bus
 - name: Growing Vegetables is Fun
   number: 2
-  link: https://qoj.ac/problem/1397
+  links:
+  - https://qoj.ac/problem/1397
+  - https://oj.uz/problem/view/JOI14_growing
 - name: Historical Research
   number: 3
-  link: https://qoj.ac/problem/1398
+  links:
+  - https://qoj.ac/problem/1398
+  - https://oj.uz/problem/view/JOI14_historical
 - name: Ramen
   number: 4
-  link: https://qoj.ac/problem/1399
+  links:
+  - https://qoj.ac/problem/1399
+  - https://oj.uz/problem/view/JOI14_ramen
 - name: Water Bottle
   number: 5
-  link: https://qoj.ac/problem/1400
+  links:
+  - https://qoj.ac/problem/1400
+  - https://oj.uz/problem/view/JOI14_bottle
 - name: Making Friends is Fun
   number: 6
-  link: https://qoj.ac/problem/1401
+  links:
+  - https://qoj.ac/problem/1401
+  - https://oj.uz/problem/view/JOI14_friends
 - name: Collecting Stamps
   number: 7
-  link: https://qoj.ac/problem/1402
+  links:
+  - https://qoj.ac/problem/1402
+  - https://oj.uz/problem/view/JOI14_stamps
 - name: JOIOJI
   number: 8
-  link: https://qoj.ac/problem/1403
+  links:
+  - https://qoj.ac/problem/1403
+  - https://oj.uz/problem/view/JOI14_joioji
 - name: Scarecrows
   number: 9
-  link: https://qoj.ac/problem/1404
+  links:
+  - https://qoj.ac/problem/1404
+  - https://oj.uz/problem/view/JOI14_scarecrows
 - name: Voltage
   number: 10
-  link: https://qoj.ac/problem/1405
+  links:
+  - https://qoj.ac/problem/1405
+  - https://oj.uz/problem/view/JOI14_voltage
 - name: Constellation 2
   number: 11
-  link: https://qoj.ac/problem/1406
+  links:
+  - https://qoj.ac/problem/1406
+  - https://oj.uz/problem/view/JOI14_constellation2
 - name: Kanji Shiritori
   number: 12
-  link: https://qoj.ac/problem/1407
+  links:
+  - https://qoj.ac/problem/1407
+  - https://oj.uz/problem/view/JOI14_kanji

@@ -1,9 +1,15 @@
 - name: Photo
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=285
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=285
+  - https://qoj.ac/problem/21358
 - name: Yin and Yang
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=286
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=286
+  - https://qoj.ac/problem/21359
 - name: Figure Eight
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=287
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=287
+  - https://qoj.ac/problem/21360

@@ -1,9 +1,15 @@
 - name: Cake Game
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1446
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1446
+  - https://qoj.ac/problem/20881
 - name: Deforestation
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1447
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1447
+  - https://qoj.ac/problem/20882
 - name: 2D Conveyor Belt
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1448
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1448
+  - https://qoj.ac/problem/20883

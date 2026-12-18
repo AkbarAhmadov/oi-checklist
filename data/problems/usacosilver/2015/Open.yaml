@@ -1,9 +1,15 @@
 - name: Bessie Goes Moo
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=549
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=549
+  - https://qoj.ac/problem/21132
 - name: Trapped in the Haybales
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=550
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=550
+  - https://qoj.ac/problem/21133
 - name: Bessie's Birthday Buffet
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=551
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=551
+  - https://qoj.ac/problem/21134

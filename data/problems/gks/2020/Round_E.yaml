@@ -1,12 +1,20 @@
 - name: Longest Arithmetic
   number: 17
-  link: https://www.acmicpc.net/problem/23913
+  links:
+  - https://www.acmicpc.net/problem/23913
+  - https://qoj.ac/problem/24741
 - name: High Buildings
   number: 18
-  link: https://www.acmicpc.net/problem/23914
+  links:
+  - https://www.acmicpc.net/problem/23914
+  - https://qoj.ac/problem/24740
 - name: Toys
   number: 19
-  link: https://www.acmicpc.net/problem/23915
+  links:
+  - https://www.acmicpc.net/problem/23915
+  - https://qoj.ac/problem/24742
 - name: Golden Stone
   number: 20
-  link: https://www.acmicpc.net/problem/23916
+  links:
+  - https://www.acmicpc.net/problem/23916
+  - https://qoj.ac/problem/24739

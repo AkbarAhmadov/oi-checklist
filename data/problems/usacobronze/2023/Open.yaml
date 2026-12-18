@@ -1,9 +1,15 @@
 - name: FEB
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1323
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1323
+  - https://qoj.ac/problem/20833
 - name: Moo Language
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1324
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1324
+  - https://qoj.ac/problem/20834
 - name: Rotate and Shift
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1325
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1325
+  - https://qoj.ac/problem/20835

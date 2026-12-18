@@ -1,9 +1,15 @@
 - name: Grass Planting
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=894
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=894
+  - https://qoj.ac/problem/20917
 - name: Icy Perimeter
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=895
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=895
+  - https://qoj.ac/problem/20918
 - name: Mountain View
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=896
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=896
+  - https://qoj.ac/problem/20919

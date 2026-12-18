@@ -1,9 +1,15 @@
 - name: Blocked Billboard II
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=783
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=783
+  - https://qoj.ac/problem/21027
 - name: Lifeguards
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=784
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=784
+  - https://qoj.ac/problem/21028
 - name: Out of Place
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=785
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=785
+  - https://qoj.ac/problem/21029

@@ -1,9 +1,15 @@
 - name: Competition
   number: 1
-  link: https://codebreaker.xyz/problem/competition
+  links:
+  - https://codebreaker.xyz/problem/competition
+  - https://qoj.ac/problem/23119
 - name: Departure
   number: 2
-  link: https://codebreaker.xyz/problem/departure
+  links:
+  - https://codebreaker.xyz/problem/departure
+  - https://qoj.ac/problem/23120
 - name: Truck
   number: 3
-  link: https://codebreaker.xyz/problem/truck
+  links:
+  - https://codebreaker.xyz/problem/truck
+  - https://qoj.ac/problem/23121

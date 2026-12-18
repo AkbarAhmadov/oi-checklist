@@ -1,15 +1,25 @@
 - name: Titlovi
   number: 1
-  link: https://qoj.ac/contest/2390/problem/13583
+  links:
+  - https://qoj.ac/contest/2390/problem/13583
+  - https://oj.uz/problem/view/COCI19_titlovi
 - name: Jarvis
   number: 2
-  link: https://qoj.ac/contest/2390/problem/13584
+  links:
+  - https://qoj.ac/contest/2390/problem/13584
+  - https://oj.uz/problem/view/COCI19_jarvis
 - name: Ispit
   number: 3
-  link: https://qoj.ac/contest/2390/problem/13585
+  links:
+  - https://qoj.ac/contest/2390/problem/13585
+  - https://oj.uz/problem/view/COCI19_ispit
 - name: Parametriziran
   number: 4
-  link: https://qoj.ac/contest/2390/problem/13586
+  links:
+  - https://qoj.ac/contest/2390/problem/13586
+  - https://oj.uz/problem/view/COCI19_parametriziran
 - name: Transport
   number: 5
-  link: https://qoj.ac/contest/2390/problem/13587
+  links:
+  - https://qoj.ac/contest/2390/problem/13587
+  - https://oj.uz/problem/view/COCI19_transport

@@ -1,18 +1,30 @@
 - name: Olivander
   number: 1
-  link: https://qoj.ac/contest/2408/problem/13690
+  links:
+  - https://qoj.ac/contest/2408/problem/13690
+  - https://oj.uz/problem/view/COCI18_olivander
 - name: Spirale
   number: 2
-  link: https://qoj.ac/contest/2408/problem/13691
+  links:
+  - https://qoj.ac/contest/2408/problem/13691
+  - https://oj.uz/problem/view/COCI18_spirale
 - name: Birokracija
   number: 3
-  link: https://qoj.ac/contest/2408/problem/13692
+  links:
+  - https://qoj.ac/contest/2408/problem/13692
+  - https://oj.uz/problem/view/COCI18_birokracija
 - name: Karte
   number: 4
-  link: https://qoj.ac/contest/2408/problem/13693
+  links:
+  - https://qoj.ac/contest/2408/problem/13693
+  - https://oj.uz/problem/view/COCI18_karte
 - name: Pictionary
   number: 5
-  link: https://qoj.ac/contest/2408/problem/13694
+  links:
+  - https://qoj.ac/contest/2408/problem/13694
+  - https://oj.uz/problem/view/COCI18_pictionary
 - name: Planinarenje
   number: 6
-  link: https://qoj.ac/contest/2408/problem/13695
+  links:
+  - https://qoj.ac/contest/2408/problem/13695
+  - https://oj.uz/problem/view/COCI18_planinarenje

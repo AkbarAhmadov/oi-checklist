@@ -1,9 +1,15 @@
 - name: Convention
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=858
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=858
+  - https://qoj.ac/problem/21057
 - name: Convention II
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=859
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=859
+  - https://qoj.ac/problem/21058
 - name: Mooyo Mooyo
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=860
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=860
+  - https://qoj.ac/problem/21059

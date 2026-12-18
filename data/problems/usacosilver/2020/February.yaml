@@ -1,9 +1,15 @@
 - name: Swapity Swapity Swap
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1014
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1014
+  - https://qoj.ac/problem/20962
 - name: Triangles
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1015
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1015
+  - https://qoj.ac/problem/20963
 - name: Clock Tree
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1016
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1016
+  - https://qoj.ac/problem/20964

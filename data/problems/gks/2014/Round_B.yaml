@@ -1,12 +1,20 @@
 - name: Password Attacker
   number: 5
-  link: https://www.acmicpc.net/problem/12199
+  links:
+  - https://www.acmicpc.net/problem/12199
+  - https://qoj.ac/problem/24597
 - name: New Years Eve
   number: 6
-  link: https://www.acmicpc.net/problem/12201
+  links:
+  - https://www.acmicpc.net/problem/12201
+  - https://qoj.ac/problem/24595
 - name: Card Game
   number: 7
-  link: https://www.acmicpc.net/problem/12203
+  links:
+  - https://www.acmicpc.net/problem/12203
+  - https://qoj.ac/problem/24594
 - name: Parentheses Order
   number: 8
-  link: https://www.acmicpc.net/problem/12205
+  links:
+  - https://www.acmicpc.net/problem/12205
+  - https://qoj.ac/problem/24596

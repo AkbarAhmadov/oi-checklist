@@ -2,11 +2,14 @@
   number: 4
   links:
       - https://qoj.ac/contest/1702/problem/8807
+      - https://oj.uz/problem/view/CCO24_day2problem1
 - name: Heavy Light Decomposition
   number: 5
   links:
       - https://qoj.ac/contest/1702/problem/8808
+      - https://oj.uz/problem/view/CCO24_day2problem2
 - name: Telephone Plans
   number: 6
   links:
       - https://qoj.ac/contest/1702/problem/8809
+      - https://oj.uz/problem/view/CCO24_day2problem3

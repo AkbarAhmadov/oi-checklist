@@ -1,9 +1,15 @@
 - name: Roadblock
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=400
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=400
+  - https://qoj.ac/problem/21078
 - name: Cow Decathlon
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=401
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=401
+  - https://qoj.ac/problem/21079
 - name: Airplane Boarding
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=402
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=402
+  - https://qoj.ac/problem/21080

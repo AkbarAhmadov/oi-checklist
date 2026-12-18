@@ -1,12 +1,20 @@
 - name: Ili
   number: 1
-  link: https://oj.uz/problem/view/COI17_ili
+  links:
+  - https://oj.uz/problem/view/COI17_ili
+  - https://qoj.ac/problem/18598
 - name: Raspad
   number: 2
-  link: https://oj.uz/problem/view/COI17_raspad
+  links:
+  - https://oj.uz/problem/view/COI17_raspad
+  - https://qoj.ac/problem/18599
 - name: Trapezi
   number: 3
-  link: https://oj.uz/problem/view/COI17_trapezi
+  links:
+  - https://oj.uz/problem/view/COI17_trapezi
+  - https://qoj.ac/problem/18600
 - name: Zagrade
   number: 4
-  link: https://oj.uz/problem/view/COI17_zagrade
+  links:
+  - https://oj.uz/problem/view/COI17_zagrade
+  - https://qoj.ac/problem/18601

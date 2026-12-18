@@ -1,12 +1,20 @@
 - name: ATM Queue
   number: 21
-  link: https://www.acmicpc.net/problem/23917
+  links:
+  - https://www.acmicpc.net/problem/23917
+  - https://qoj.ac/problem/24743
 - name: Metal Harvest
   number: 22
-  link: https://www.acmicpc.net/problem/23918
+  links:
+  - https://www.acmicpc.net/problem/23918
+  - https://qoj.ac/problem/24744
 - name: Painters' Duel
   number: 23
-  link: https://www.acmicpc.net/problem/23919
+  links:
+  - https://www.acmicpc.net/problem/23919
+  - https://qoj.ac/problem/24745
 - name: Yeetzhee
   number: 24
-  link: https://www.acmicpc.net/problem/23920
+  links:
+  - https://www.acmicpc.net/problem/23920
+  - https://qoj.ac/problem/24746

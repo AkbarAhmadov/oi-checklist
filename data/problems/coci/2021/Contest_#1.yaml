@@ -1,15 +1,25 @@
 - name: Ljeto
   number: 1
-  link: https://qoj.ac/contest/2222/problem/13350
+  links:
+  - https://qoj.ac/contest/2222/problem/13350
+  - https://oj.uz/problem/view/COCI21_ljeto
 - name: Kamenčići
   number: 2
-  link: https://qoj.ac/contest/2222/problem/13351
+  links:
+  - https://qoj.ac/contest/2222/problem/13351
+  - https://oj.uz/problem/view/COCI21_kamencici
 - name: Logičari
   number: 3
-  link: https://qoj.ac/contest/2222/problem/13352
+  links:
+  - https://qoj.ac/contest/2222/problem/13352
+  - https://oj.uz/problem/view/COCI21_logicari
 - name: Set
   number: 4
-  link: https://qoj.ac/contest/2222/problem/13353
+  links:
+  - https://qoj.ac/contest/2222/problem/13353
+  - https://oj.uz/problem/view/COCI21_set
 - name: Volontiranje
   number: 5
-  link: https://qoj.ac/contest/2222/problem/13354
+  links:
+  - https://qoj.ac/contest/2222/problem/13354
+  - https://oj.uz/problem/view/COCI21_volontiranje

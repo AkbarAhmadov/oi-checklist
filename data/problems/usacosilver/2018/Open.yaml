@@ -1,9 +1,15 @@
 - name: Out of Sorts
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=834
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=834
+  - https://qoj.ac/problem/21048
 - name: Lemonade Line
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=835
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=835
+  - https://qoj.ac/problem/21049
 - name: Multiplayer Moo
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=836
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=836
+  - https://qoj.ac/problem/21050

@@ -1,9 +1,15 @@
 - name: Colors
   number: 1
-  link: https://qoj.ac/contest/26/problem/196
+  links:
+  - https://qoj.ac/contest/26/problem/196
+  - https://oj.uz/problem/view/RMI18_colors
 - name: Squirrel
   number: 2
-  link: https://qoj.ac/contest/26/problem/197
+  links:
+  - https://qoj.ac/contest/26/problem/197
+  - https://oj.uz/problem/view/RMI18_squirrel
 - name: W
   number: 3
-  link: https://qoj.ac/contest/26/problem/198
+  links:
+  - https://qoj.ac/contest/26/problem/198
+  - https://oj.uz/problem/view/RMI18_w

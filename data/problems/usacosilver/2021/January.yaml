@@ -1,9 +1,15 @@
 - name: Dance Mooves
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1086
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1086
+  - https://qoj.ac/problem/20746
 - name: No Time to Paint
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1087
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1087
+  - https://qoj.ac/problem/20747
 - name: Spaced Out
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1088
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1088
+  - https://qoj.ac/problem/20748

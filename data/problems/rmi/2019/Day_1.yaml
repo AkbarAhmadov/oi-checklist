@@ -1,9 +1,15 @@
 - name: Devil's Share
   number: 1
-  link: https://qoj.ac/contest/27/problem/87
+  links:
+  - https://qoj.ac/contest/27/problem/87
+  - https://oj.uz/problem/view/RMI19_devil
 - name: Lucky Numbers
   number: 2
-  link: https://qoj.ac/contest/27/problem/88
+  links:
+  - https://qoj.ac/contest/27/problem/88
+  - https://oj.uz/problem/view/RMI19_lucky
 - name: Restore Array
   number: 3
-  link: https://qoj.ac/contest/27/problem/89
+  links:
+  - https://qoj.ac/contest/27/problem/89
+  - https://oj.uz/problem/view/RMI19_restore

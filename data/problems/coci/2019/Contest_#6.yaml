@@ -1,15 +1,25 @@
 - name: Datum
   number: 1
-  link: https://qoj.ac/contest/2385/problem/13495
+  links:
+  - https://qoj.ac/contest/2385/problem/13495
+  - https://oj.uz/problem/view/COCI20_datum
 - name: Birmingham
   number: 2
-  link: https://qoj.ac/contest/2385/problem/13496
+  links:
+  - https://qoj.ac/contest/2385/problem/13496
+  - https://oj.uz/problem/view/COCI20_birmingham
 - name: Konstrukcija
   number: 3
-  link: https://qoj.ac/contest/2385/problem/13497
+  links:
+  - https://qoj.ac/contest/2385/problem/13497
+  - https://oj.uz/problem/view/COCI20_konstrukcija
 - name: Skandi
   number: 4
-  link: https://qoj.ac/contest/2385/problem/13498
+  links:
+  - https://qoj.ac/contest/2385/problem/13498
+  - https://oj.uz/problem/view/COCI20_skandi
 - name: Trener
   number: 5
-  link: https://qoj.ac/contest/2385/problem/13499
+  links:
+  - https://qoj.ac/contest/2385/problem/13499
+  - https://oj.uz/problem/view/COCI20_trener

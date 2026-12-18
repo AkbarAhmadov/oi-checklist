@@ -1,9 +1,15 @@
 - name: H-index
   number: 22
-  link: https://www.acmicpc.net/problem/23950
+  links:
+  - https://www.acmicpc.net/problem/23950
+  - https://qoj.ac/problem/24722
 - name: Diagonal Puzzle
   number: 23
-  link: https://www.acmicpc.net/problem/23951
+  links:
+  - https://www.acmicpc.net/problem/23951
+  - https://qoj.ac/problem/24720
 - name: Elevanagram
   number: 24
-  link: https://www.acmicpc.net/problem/23952
+  links:
+  - https://www.acmicpc.net/problem/23952
+  - https://qoj.ac/problem/24721

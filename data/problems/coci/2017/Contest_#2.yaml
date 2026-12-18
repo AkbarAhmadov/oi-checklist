@@ -1,18 +1,30 @@
 - name: Košnja
   number: 1
-  link: https://qoj.ac/contest/2405/problem/13672
+  links:
+  - https://qoj.ac/contest/2405/problem/13672
+  - https://oj.uz/problem/view/COCI17_kosnja
 - name: ZigZag
   number: 2
-  link: https://qoj.ac/contest/2405/problem/13673
+  links:
+  - https://qoj.ac/contest/2405/problem/13673
+  - https://oj.uz/problem/view/COCI17_zigzag
 - name: Doktor
   number: 3
-  link: https://qoj.ac/contest/2405/problem/13674
+  links:
+  - https://qoj.ac/contest/2405/problem/13674
+  - https://oj.uz/problem/view/COCI17_doktor
 - name: San
   number: 4
-  link: https://qoj.ac/contest/2405/problem/13675
+  links:
+  - https://qoj.ac/contest/2405/problem/13675
+  - https://oj.uz/problem/view/COCI17_san
 - name: Usmjeri
   number: 5
-  link: https://qoj.ac/contest/2405/problem/13676
+  links:
+  - https://qoj.ac/contest/2405/problem/13676
+  - https://oj.uz/problem/view/COCI17_usmjeri
 - name: Garaža
   number: 6
-  link: https://qoj.ac/contest/2405/problem/13677
+  links:
+  - https://qoj.ac/contest/2405/problem/13677
+  - https://oj.uz/problem/view/COCI17_garaza

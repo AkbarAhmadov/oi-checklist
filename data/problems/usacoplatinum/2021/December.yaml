@@ -1,9 +1,15 @@
 - name: Tickets
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1164
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1164
+  - https://qoj.ac/problem/2151
 - name: Paired Up
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1165
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1165
+  - https://qoj.ac/problem/2152
 - name: HILO
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1166
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1166
+  - https://qoj.ac/problem/2153

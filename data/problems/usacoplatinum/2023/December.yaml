@@ -1,9 +1,15 @@
 - name: Cowntact Tracing
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1356
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1356
+  - https://qoj.ac/problem/8530
 - name: A Graph Problem
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1357
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1357
+  - https://qoj.ac/problem/8531
 - name: Train Scheduling
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1358
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1358
+  - https://qoj.ac/problem/8532

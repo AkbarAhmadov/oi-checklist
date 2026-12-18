@@ -1,9 +1,15 @@
 - name: Year of the Cow
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1107
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1107
+  - https://qoj.ac/problem/20752
 - name: Comfortable Cows
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1108
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1108
+  - https://qoj.ac/problem/20753
 - name: Clockwise Fence
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1109
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1109
+  - https://qoj.ac/problem/20754

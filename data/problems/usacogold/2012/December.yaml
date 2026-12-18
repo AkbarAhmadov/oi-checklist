@@ -1,9 +1,15 @@
 - name: Gangs of Instanbull/Cowstantinople
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=211
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=211
+  - https://qoj.ac/problem/21321
 - name: First!
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=212
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=212
+  - https://qoj.ac/problem/21322
 - name: Running Away From the Barn
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=213
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=213
+  - https://qoj.ac/problem/21323

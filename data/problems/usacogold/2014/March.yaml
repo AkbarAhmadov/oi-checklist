@@ -1,9 +1,15 @@
 - name: The Lazy Cow
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=418
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=418
+  - https://qoj.ac/problem/21087
 - name: Sabotage
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=419
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=419
+  - https://qoj.ac/problem/21088
 - name: Counting Friends
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=420
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=420
+  - https://qoj.ac/problem/21089

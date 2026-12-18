@@ -1,9 +1,15 @@
 - name: Times 17
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=121
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=121
+  - https://qoj.ac/problem/21275
 - name: Connect the Cows
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=122
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=122
+  - https://qoj.ac/problem/21276
 - name: Wrong Directions
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=123
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=123
+  - https://qoj.ac/problem/21277

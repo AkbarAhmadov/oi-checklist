@@ -1,9 +1,15 @@
 - name: Replication
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1065
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1065
+  - https://qoj.ac/problem/20983
 - name: Bovine Genetics
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1066
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1066
+  - https://qoj.ac/problem/20984
 - name: Square Pasture
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1067
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1067
+  - https://qoj.ac/problem/20985

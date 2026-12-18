@@ -1,9 +1,15 @@
 - name: Watering the Fields
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=415
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=415
+  - https://qoj.ac/problem/21084
 - name: The Lazy Cow
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=416
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=416
+  - https://qoj.ac/problem/21085
 - name: Mooo Moo
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=417
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=417
+  - https://qoj.ac/problem/21086

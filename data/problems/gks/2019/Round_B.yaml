@@ -1,9 +1,15 @@
 - name: Building Palindromes
   number: 4
-  link: https://www.acmicpc.net/problem/23932
+  links:
+  - https://www.acmicpc.net/problem/23932
+  - https://qoj.ac/problem/24702
 - name: Energy Stones
   number: 5
-  link: https://www.acmicpc.net/problem/23933
+  links:
+  - https://www.acmicpc.net/problem/23933
+  - https://qoj.ac/problem/24704
 - name: Diverse Subarray
   number: 6
-  link: https://www.acmicpc.net/problem/23934
+  links:
+  - https://www.acmicpc.net/problem/23934
+  - https://qoj.ac/problem/24703

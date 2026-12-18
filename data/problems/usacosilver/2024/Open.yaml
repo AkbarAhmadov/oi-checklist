@@ -1,9 +1,15 @@
 - name: Bessie's Interview
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1422
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1422
+  - https://qoj.ac/problem/20872
 - name: Painting Fence Posts
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1423
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1423
+  - https://qoj.ac/problem/20873
 - name: The 'Winning' Gene
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1424
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1424
+  - https://qoj.ac/problem/20874

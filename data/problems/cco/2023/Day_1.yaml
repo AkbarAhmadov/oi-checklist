@@ -2,11 +2,14 @@
   number: 1
   links:
       - https://qoj.ac/contest/1255/problem/6625
+      - https://oj.uz/problem/view/CCO23_day1problem1
 - name: Real Mountains
   number: 2
   links:
       - https://qoj.ac/contest/1255/problem/6626
+      - https://oj.uz/problem/view/CCO23_day1problem2
 - name: Line Town
   number: 3
   links:
       - https://qoj.ac/contest/1255/problem/6627
+      - https://oj.uz/problem/view/CCO23_day1problem3

@@ -1,15 +1,25 @@
 - name: Preokret
   number: 1
-  link: https://qoj.ac/contest/2382/problem/13435
+  links:
+  - https://qoj.ac/contest/2382/problem/13435
+  - https://oj.uz/problem/view/COCI19_preokret
 - name: Grudanje
   number: 2
-  link: https://qoj.ac/contest/2382/problem/13436
+  links:
+  - https://qoj.ac/contest/2382/problem/13436
+  - https://oj.uz/problem/view/COCI19_grudanje
 - name: Drvca
   number: 3
-  link: https://qoj.ac/contest/2382/problem/13437
+  links:
+  - https://qoj.ac/contest/2382/problem/13437
+  - https://oj.uz/problem/view/COCI19_drvca
 - name: Lampice
   number: 4
-  link: https://qoj.ac/contest/2382/problem/13438
+  links:
+  - https://qoj.ac/contest/2382/problem/13438
+  - https://oj.uz/problem/view/COCI19_lampice
 - name: Sob
   number: 5
-  link: https://qoj.ac/contest/2382/problem/13439
+  links:
+  - https://qoj.ac/contest/2382/problem/13439
+  - https://oj.uz/problem/view/COCI19_sob

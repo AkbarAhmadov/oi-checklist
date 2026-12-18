@@ -1,9 +1,15 @@
 - name: Gifts
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=103
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=103
+  - https://qoj.ac/problem/21257
 - name: Haybale Stacking
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=104
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=104
+  - https://qoj.ac/problem/21258
 - name: Grazing Patterns
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=105
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=105
+  - https://qoj.ac/problem/21259

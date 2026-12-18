@@ -1,9 +1,15 @@
 - name: Milk Sum
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1326
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1326
+  - https://qoj.ac/problem/20836
 - name: Field Day
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1327
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1327
+  - https://qoj.ac/problem/20837
 - name: Pareidolia
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1328
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1328
+  - https://qoj.ac/problem/20838

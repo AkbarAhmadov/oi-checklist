@@ -1,9 +1,15 @@
 - name: Maze Tac Toe
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1134
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1134
+  - https://qoj.ac/problem/20764
 - name: Do You Know Your ABCs?
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1135
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1135
+  - https://qoj.ac/problem/20765
 - name: Acowdemia
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1136
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1136
+  - https://qoj.ac/problem/20766

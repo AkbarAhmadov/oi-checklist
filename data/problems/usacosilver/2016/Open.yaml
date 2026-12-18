@@ -1,9 +1,15 @@
 - name: Field Reduction
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=642
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=642
+  - https://qoj.ac/problem/21177
 - name: Diamond Collector
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=643
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=643
+  - https://qoj.ac/problem/21178
 - name: Closing the Farm
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=644
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=644
+  - https://qoj.ac/problem/21179

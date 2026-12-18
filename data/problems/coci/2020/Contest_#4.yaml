@@ -1,15 +1,25 @@
 - name: Pizza
   number: 1
-  link: https://qoj.ac/contest/2333/problem/13410
+  links:
+  - https://qoj.ac/contest/2333/problem/13410
+  - https://oj.uz/problem/view/COCI21_pizza
 - name: Vepar
   number: 2
-  link: https://qoj.ac/contest/2333/problem/13411
+  links:
+  - https://qoj.ac/contest/2333/problem/13411
+  - https://oj.uz/problem/view/COCI21_vepar
 - name: Hop
   number: 3
-  link: https://qoj.ac/contest/2333/problem/13412
+  links:
+  - https://qoj.ac/contest/2333/problem/13412
+  - https://oj.uz/problem/view/COCI21_hop
 - name: Janjetina
   number: 4
-  link: https://qoj.ac/contest/2333/problem/13413
+  links:
+  - https://qoj.ac/contest/2333/problem/13413
+  - https://oj.uz/problem/view/COCI21_janjetina
 - name: Patkice II
   number: 5
-  link: https://qoj.ac/contest/2333/problem/13414
+  links:
+  - https://qoj.ac/contest/2333/problem/13414
+  - https://oj.uz/problem/view/COCI21_patkice2

@@ -1,12 +1,23 @@
 - name: CSS
   number: 1
-  link: https://dmoj.ca/problem/coi13p1
+  links:
+  - https://dmoj.ca/problem/coi13p1
+  - https://oj.uz/problem/view/COI14_css
+  - https://qoj.ac/problem/18836
 - name: Histogrami
   number: 2
-  link: https://dmoj.ca/problem/coi13p2
+  links:
+  - https://dmoj.ca/problem/coi13p2
+  - https://qoj.ac/problem/18837
 - name: Mostovi
   number: 3
-  link: https://dmoj.ca/problem/coi13p3
+  links:
+  - https://dmoj.ca/problem/coi13p3
+  - https://oj.uz/problem/view/COI14_mostovi
+  - https://qoj.ac/problem/18838
 - name: Nizovi
   number: 4
-  link: https://dmoj.ca/problem/coi13p4
+  links:
+  - https://dmoj.ca/problem/coi13p4
+  - https://oj.uz/problem/view/COI14_nizovi
+  - https://qoj.ac/problem/18839

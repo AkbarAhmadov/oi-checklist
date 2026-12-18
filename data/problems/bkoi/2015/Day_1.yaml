@@ -2,10 +2,12 @@
   number: 1
   links:
     - https://www.acmicpc.net/problem/12017
+    - https://oj.uz/problem/view/Balkan15_CIRCUS
 - name: Happiness
   number: 2
   links: 
     - https://www.acmicpc.net/problem/11783
+    - https://oj.uz/problem/view/Balkan15_HAPPINESS
 - name: The Ultimate TTT
   number: 3
   links: 

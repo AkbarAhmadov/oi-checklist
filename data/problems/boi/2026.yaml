@@ -1,18 +1,30 @@
 - name: Blocks
   number: 1
-  link: https://qoj.ac/contest/3717/problem/17626
+  links:
+  - https://qoj.ac/contest/3717/problem/17626
+  - https://oj.uz/problem/view/BOI26_blocks
 - name: Island
   number: 2
-  link: https://qoj.ac/contest/3717/problem/17627
+  links:
+  - https://qoj.ac/contest/3717/problem/17627
+  - https://oj.uz/problem/view/BOI26_island
 - name: Tourist's Journey
   number: 3
-  link: https://qoj.ac/contest/3717/problem/17628
+  links:
+  - https://qoj.ac/contest/3717/problem/17628
+  - https://oj.uz/problem/view/BOI26_journey
 - name: Distances
   number: 4
-  link: https://qoj.ac/contest/3718/problem/17629
+  links:
+  - https://qoj.ac/contest/3718/problem/17629
+  - https://oj.uz/problem/view/BOI26_distances
 - name: Hamilton
   number: 5
-  link: https://qoj.ac/contest/3718/problem/17630
+  links:
+  - https://qoj.ac/contest/3718/problem/17630
+  - https://oj.uz/problem/view/BOI26_hamilton
 - name: Sort
   number: 6
-  link: https://qoj.ac/contest/3718/problem/17631
+  links:
+  - https://qoj.ac/contest/3718/problem/17631
+  - https://oj.uz/problem/view/BOI26_sort

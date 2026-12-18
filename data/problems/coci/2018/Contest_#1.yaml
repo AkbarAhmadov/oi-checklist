@@ -1,15 +1,25 @@
 - name: Nadan
   number: 1
-  link: https://qoj.ac/contest/2386/problem/13563
+  links:
+  - https://qoj.ac/contest/2386/problem/13563
+  - https://oj.uz/problem/view/COCI18_nadan
 - name: Zamjena
   number: 2
-  link: https://qoj.ac/contest/2386/problem/13564
+  links:
+  - https://qoj.ac/contest/2386/problem/13564
+  - https://oj.uz/problem/view/COCI18_zamjena
 - name: Cipele
   number: 3
-  link: https://qoj.ac/contest/2386/problem/13565
+  links:
+  - https://qoj.ac/contest/2386/problem/13565
+  - https://oj.uz/problem/view/COCI18_cipele
 - name: Strah
   number: 4
-  link: https://qoj.ac/contest/2386/problem/13566
+  links:
+  - https://qoj.ac/contest/2386/problem/13566
+  - https://oj.uz/problem/view/COCI18_strah
 - name: Teoretičar
   number: 5
-  link: https://qoj.ac/contest/2386/problem/13567
+  links:
+  - https://qoj.ac/contest/2386/problem/13567
+  - https://oj.uz/problem/view/COCI18_teoreticar

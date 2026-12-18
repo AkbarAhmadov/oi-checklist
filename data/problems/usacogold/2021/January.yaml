@@ -1,9 +1,15 @@
 - name: Uddered but not Herd
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1089
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1089
+  - https://qoj.ac/problem/20749
 - name: Telephone
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1090
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1090
+  - https://qoj.ac/problem/20750
 - name: Dance Mooves
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1091
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1091
+  - https://qoj.ac/problem/20751

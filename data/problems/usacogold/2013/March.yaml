@@ -1,9 +1,15 @@
 - name: The Cow Run
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=265
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=265
+  - https://qoj.ac/problem/21348
 - name: Hill Walk
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=266
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=266
+  - https://qoj.ac/problem/21349
 - name: Necklace
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=267
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=267
+  - https://qoj.ac/problem/21350

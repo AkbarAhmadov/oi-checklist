@@ -1,9 +1,15 @@
 - name: Left Out
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=942
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=942
+  - https://qoj.ac/problem/20935
 - name: Cow Steeplechase II
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=943
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=943
+  - https://qoj.ac/problem/20936
 - name: Fence Planning
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=944
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=944
+  - https://qoj.ac/problem/20937

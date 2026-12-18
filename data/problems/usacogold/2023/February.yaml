@@ -1,9 +1,15 @@
 - name: Equal Sum Subarrays
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1305
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1305
+  - https://qoj.ac/problem/20830
 - name: Fertilizing Pastures
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1306
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1306
+  - https://qoj.ac/problem/20831
 - name: Piling Papers
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1307
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1307
+  - https://qoj.ac/problem/20832

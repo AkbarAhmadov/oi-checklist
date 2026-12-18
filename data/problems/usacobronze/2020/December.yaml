@@ -1,9 +1,15 @@
 - name: Do You Know Your ABCs?
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1059
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1059
+  - https://qoj.ac/problem/20977
 - name: Daisy Chains
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1060
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1060
+  - https://qoj.ac/problem/20978
 - name: Stuck in a Rut
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1061
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1061
+  - https://qoj.ac/problem/20979

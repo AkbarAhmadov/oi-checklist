@@ -1,9 +1,15 @@
 - name: Comfortable Cows
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1110
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1110
+  - https://qoj.ac/problem/20755
 - name: Year of the Cow
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1111
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1111
+  - https://qoj.ac/problem/20756
 - name: Just Green Enough
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1112
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1112
+  - https://qoj.ac/problem/20757

@@ -1,9 +1,15 @@
 - name: Mixing Milk
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=855
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=855
+  - https://qoj.ac/problem/21054
 - name: The Bucket List
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=856
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=856
+  - https://qoj.ac/problem/21055
 - name: Back and Forth
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=857
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=857
+  - https://qoj.ac/problem/21056

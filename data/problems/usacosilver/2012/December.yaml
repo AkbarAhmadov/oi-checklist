@@ -1,9 +1,15 @@
 - name: Crazy Fences
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=208
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=208
+  - https://qoj.ac/problem/21318
 - name: Wifi Setup
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=209
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=209
+  - https://qoj.ac/problem/21319
 - name: Milk Routing
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=210
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=210
+  - https://qoj.ac/problem/21320

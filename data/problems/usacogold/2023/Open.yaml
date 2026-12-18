@@ -1,9 +1,15 @@
 - name: Custodial Cleanup
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1329
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1329
+  - https://qoj.ac/problem/20839
 - name: Pareidolia
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1330
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1330
+  - https://qoj.ac/problem/20840
 - name: Tree Merging
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1331
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1331
+  - https://qoj.ac/problem/20841

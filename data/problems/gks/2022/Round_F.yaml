@@ -1,12 +1,20 @@
 - name: Sort the Fabrics
   number: 21
-  link: https://www.acmicpc.net/problem/26428
+  links:
+  - https://www.acmicpc.net/problem/26428
+  - https://qoj.ac/problem/24828
 - name: Water Container System
   number: 22
-  link: https://www.acmicpc.net/problem/26429
+  links:
+  - https://www.acmicpc.net/problem/26429
+  - https://qoj.ac/problem/24830
 - name: Story of Seasons
   number: 23
-  link: https://www.acmicpc.net/problem/26430
+  links:
+  - https://www.acmicpc.net/problem/26430
+  - https://qoj.ac/problem/24829
 - name: Scheduling a Meeting
   number: 24
-  link: https://www.acmicpc.net/problem/26431
+  links:
+  - https://www.acmicpc.net/problem/26431
+  - https://qoj.ac/problem/24827

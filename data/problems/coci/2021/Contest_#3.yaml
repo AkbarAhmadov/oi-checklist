@@ -1,15 +1,25 @@
 - name: Lampice
   number: 1
-  link: https://qoj.ac/contest/809/problem/2534
+  links:
+  - https://qoj.ac/contest/809/problem/2534
+  - https://oj.uz/problem/view/COCI21_lampice
 - name: Cijanobakterije
   number: 2
-  link: https://qoj.ac/contest/809/problem/2535
+  links:
+  - https://qoj.ac/contest/809/problem/2535
+  - https://oj.uz/problem/view/COCI21_cijanobakterije
 - name: Akcija
   number: 3
-  link: https://qoj.ac/contest/809/problem/2536
+  links:
+  - https://qoj.ac/contest/809/problem/2536
+  - https://oj.uz/problem/view/COCI21_akcija
 - name: Ekoeko
   number: 4
-  link: https://qoj.ac/contest/809/problem/2537
+  links:
+  - https://qoj.ac/contest/809/problem/2537
+  - https://oj.uz/problem/view/COCI21_ekoeko
 - name: Kućice
   number: 5
-  link: https://qoj.ac/contest/809/problem/2538
+  links:
+  - https://qoj.ac/contest/809/problem/2538
+  - https://oj.uz/problem/view/COCI21_kucice

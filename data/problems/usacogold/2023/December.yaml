@@ -1,9 +1,15 @@
 - name: Flight Routes
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1353
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1353
+  - https://qoj.ac/problem/20848
 - name: Minimum Longest Trip
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1354
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1354
+  - https://qoj.ac/problem/20849
 - name: Haybale Distribution
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1355
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1355
+  - https://qoj.ac/problem/20850

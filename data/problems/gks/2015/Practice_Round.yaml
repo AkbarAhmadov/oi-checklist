@@ -1,9 +1,15 @@
 - name: Moist
   number: 21
-  link: https://www.acmicpc.net/problem/12086
+  links:
+  - https://www.acmicpc.net/problem/12086
+  - https://qoj.ac/problem/24608
 - name: Captain Hammer
   number: 22
-  link: https://www.acmicpc.net/problem/12084
+  links:
+  - https://www.acmicpc.net/problem/12084
+  - https://qoj.ac/problem/24607
 - name: Bad Horse
   number: 23
-  link: https://www.acmicpc.net/problem/12083
+  links:
+  - https://www.acmicpc.net/problem/12083
+  - https://qoj.ac/problem/24606

@@ -1,18 +1,30 @@
 - name: Balloons
   number: 1
-  link: https://oj.uz/problem/view/CEOI11_bal
+  links:
+  - https://oj.uz/problem/view/CEOI11_bal
+  - https://qoj.ac/problem/14953
 - name: Matching
   number: 2
-  link: https://oj.uz/problem/view/CEOI11_mat
+  links:
+  - https://oj.uz/problem/view/CEOI11_mat
+  - https://qoj.ac/problem/14954
 - name: Treasure Hunt
   number: 3
-  link: https://oj.uz/problem/view/CEOI11_tre
+  links:
+  - https://oj.uz/problem/view/CEOI11_tre
+  - https://qoj.ac/problem/14955
 - name: Hotel
   number: 4
-  link: https://oj.uz/problem/view/CEOI11_hot
+  links:
+  - https://oj.uz/problem/view/CEOI11_hot
+  - https://qoj.ac/problem/14956
 - name: Teams
   number: 5
-  link: https://oj.uz/problem/view/CEOI11_tea
+  links:
+  - https://oj.uz/problem/view/CEOI11_tea
+  - https://qoj.ac/problem/14957
 - name: Traffic
   number: 6
-  link: https://oj.uz/problem/view/CEOI11_tra
+  links:
+  - https://oj.uz/problem/view/CEOI11_tra
+  - https://qoj.ac/problem/14958

@@ -1,9 +1,15 @@
 - name: Cow College
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1251
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1251
+  - https://qoj.ac/problem/20806
 - name: Feeding the Cows
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1252
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1252
+  - https://qoj.ac/problem/20807
 - name: Reverse Engineering
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1253
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1253
+  - https://qoj.ac/problem/20808

@@ -1,9 +1,15 @@
 - name: Sum of Distances
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1092
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1092
+  - https://qoj.ac/problem/2028
 - name: Minimum Cost Paths
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1093
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1093
+  - https://qoj.ac/problem/2029
 - name: Paint by Letters
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1094
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1094
+  - https://qoj.ac/problem/2030

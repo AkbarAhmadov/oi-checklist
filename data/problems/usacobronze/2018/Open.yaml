@@ -1,9 +1,15 @@
 - name: Team Tic Tac Toe
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=831
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=831
+  - https://qoj.ac/problem/21045
 - name: Milking Order
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=832
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=832
+  - https://qoj.ac/problem/21046
 - name: Family Tree
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=833
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=833
+  - https://qoj.ac/problem/21047

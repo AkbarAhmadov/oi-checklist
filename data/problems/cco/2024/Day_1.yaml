@@ -2,11 +2,14 @@
   number: 1
   links:
       - https://qoj.ac/contest/1701/problem/8804
+      - https://oj.uz/problem/view/CCO24_day1problem1
 - name: Pizza Party
   number: 2
   links:
       - https://qoj.ac/contest/1701/problem/8805
+      - https://oj.uz/problem/view/CCO24_day1problem2
 - name: Summer Driving
   number: 3
   links:
       - https://qoj.ac/contest/1701/problem/8806
+      - https://oj.uz/problem/view/CCO24_day1problem3

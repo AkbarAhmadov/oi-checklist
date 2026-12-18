@@ -1,9 +1,15 @@
 - name: Sleeping in Class
   number: 1
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1203
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1203
+  - https://qoj.ac/problem/20788
 - name: Photoshoot 2
   number: 2
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1204
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1204
+  - https://qoj.ac/problem/20789
 - name: Blocks
   number: 3
-  link: https://usaco.org/index.php?page=viewproblem2&cpid=1205
+  links:
+  - https://usaco.org/index.php?page=viewproblem2&cpid=1205
+  - https://qoj.ac/problem/20790

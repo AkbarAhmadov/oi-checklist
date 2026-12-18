@@ -1,9 +1,15 @@
 - name: Watermelons
   number: 1
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/502052/problem/A
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/502052/problem/A
+  - https://qoj.ac/problem/12128
 - name: Candies
   number: 2
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/502052/problem/B
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/502052/problem/B
+  - https://qoj.ac/problem/12129
 - name: Alikhan and studying
   number: 3
-  link: https://codeforces.com/group/Uo1lq8ZyWf/contest/502052/problem/C
+  links:
+  - https://codeforces.com/group/Uo1lq8ZyWf/contest/502052/problem/C
+  - https://qoj.ac/problem/12130
