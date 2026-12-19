@@ -1,0 +1,18 @@
+name: IZHO 2022
+location: Almaty, Kazakhstan
+duration: 300
+website: https://izho.kz
+link: https://qoj.ac/contest/2124
+problems:
+- source: izho
+  year: 2022
+  number: 1
+  extra: Day 1
+- source: izho
+  year: 2022
+  number: 2
+  extra: Day 1
+- source: izho
+  year: 2022
+  number: 3
+  extra: Day 1
